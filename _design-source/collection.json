@@ -1,0 +1,590 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#f6eee2"
+  }
+ },
+ "announcement-bar": {
+  "colors": {
+   "E": "#24647b",
+   "F": "#ffffff"
+  }
+ },
+ "announcement-text": {
+  "text": "Complimentary shipping on orders over $150 · The high summer edit is here",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "collection-description": {
+  "text": "Twelve expressive pieces with confident support, adjustable details, and a fit that feels like it was made for your body.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "collection-eyebrow": {
+  "text": "The collection",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a94e39"
+  }
+ },
+ "collection-title": {
+  "text": "Made for salt, sun & soft landings.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "copyright": {
+  "text": "© 2026 Solenne Coast. Fictional brand concept.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#e9d6c4"
+  }
+ },
+ "editorial-copy": {
+  "text": "Meet the art of the separate: colour-forward, endlessly pairable, unmistakably yours.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf3"
+  }
+ },
+ "editorial-cta": {
+  "text": "Shop Separates",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#fffaf3",
+   "F": "#2d211d"
+  }
+ },
+ "editorial-image": {},
+ "editorial-kicker": {
+  "text": "Build your own horizon",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf3"
+  }
+ },
+ "editorial-panel": {
+  "colors": {
+   "E": "#dd6b52"
+  }
+ },
+ "editorial-title": {
+  "text": "One top. Three moods.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "fit-copy": {
+  "text": "Our swim is engineered to hold, move, and soften with wear. Use our detailed measurements to find your most natural fit.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "fit-link": {
+  "text": "Explore the fit guide",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "fit-panel": {
+  "colors": {
+   "E": "#e9d6c4"
+  }
+ },
+ "fit-title": {
+  "text": "Fit, without the guesswork.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "footer-care-heading": {
+  "text": "Customer care",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "footer-panel": {
+  "colors": {
+   "E": "#2d211d",
+   "F": "#fffaf3"
+  }
+ },
+ "footer-shop-heading": {
+  "text": "Shop",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "footer-social-heading": {
+  "text": "Follow along",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "footer-tagline": {
+  "text": "For long, luminous days by the water.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#e9d6c4"
+  }
+ },
+ "footer-wordmark": {
+  "text": "Solenne Coast",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "hero-copy": {
+  "text": "Sun-washed silhouettes, sculpting fabrics, and separates designed to follow every horizon.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf3"
+  }
+ },
+ "hero-cta": {
+  "text": "Shop New Arrivals",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#fffaf3",
+   "F": "#2d211d"
+  }
+ },
+ "hero-cutout-image": {},
+ "hero-image": {},
+ "hero-kicker": {
+  "text": "High summer / 2026",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf3"
+  }
+ },
+ "hero-panel": {
+  "colors": {
+   "E": "#2d211d"
+  }
+ },
+ "hero-title": {
+  "text": "The Swim Edit",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "payment-badges": {
+  "text": "Visa · Mastercard · Amex · Apple Pay",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#e9d6c4"
+  }
+ },
+ "product-1-badge": {
+  "text": "Bestseller",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#dd6b52",
+   "F": "#ffffff"
+  }
+ },
+ "product-1-image": {},
+ "product-1-name": {
+  "text": "Soleil Triangle Top",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-1-price": {
+  "text": "$78",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-1-rating": {
+  "text": "★★★★★ 4.9 (84)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-10-image": {},
+ "product-10-name": {
+  "text": "Soleil Kaftan",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-10-price": {
+  "text": "$145",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-10-rating": {
+  "text": "★★★★★ 4.9 (29)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-11-image": {},
+ "product-11-name": {
+  "text": "Pearl Bandeau",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-11-price": {
+  "text": "$79",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-11-rating": {
+  "text": "★★★★★ 4.6 (31)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-12-image": {},
+ "product-12-name": {
+  "text": "Mare Sunglasses",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-12-price": {
+  "text": "$54",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-12-rating": {
+  "text": "★★★★★ 4.8 (48)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-2-badge": {
+  "text": "New",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#24647b",
+   "F": "#ffffff"
+  }
+ },
+ "product-2-image": {},
+ "product-2-name": {
+  "text": "Terra Plunge One-piece",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-2-price": {
+  "text": "$128",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-2-rating": {
+  "text": "★★★★★ 4.8 (52)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-3-badge": {
+  "text": "Limited",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#c49b68",
+   "F": "#ffffff"
+  }
+ },
+ "product-3-image": {},
+ "product-3-name": {
+  "text": "Salt Crochet Set",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-3-price": {
+  "text": "$84",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-3-rating": {
+  "text": "★★★★★ 4.7 (39)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-4-badge": {
+  "text": "New",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#24647b",
+   "F": "#ffffff"
+  }
+ },
+ "product-4-image": {},
+ "product-4-name": {
+  "text": "Dune Linen Shirt",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-4-price": {
+  "text": "$112",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-4-rating": {
+  "text": "★★★★★ 4.8 (27)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-5-image": {},
+ "product-5-name": {
+  "text": "Azure Tie Bottom",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-5-price": {
+  "text": "$62",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-5-rating": {
+  "text": "★★★★★ 4.6 (41)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-6-image": {},
+ "product-6-name": {
+  "text": "Sienna Halter Top",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-6-price": {
+  "text": "$76",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-6-rating": {
+  "text": "★★★★★ 4.9 (66)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-7-image": {},
+ "product-7-name": {
+  "text": "Cacao Rib One-piece",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-7-price": {
+  "text": "$134",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-7-rating": {
+  "text": "★★★★★ 4.8 (58)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-8-image": {},
+ "product-8-name": {
+  "text": "Palma Woven Tote",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-8-price": {
+  "text": "$68",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-8-rating": {
+  "text": "★★★★★ 4.7 (34)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "product-9-image": {},
+ "product-9-name": {
+  "text": "Poppy High Waist Bottom",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-9-price": {
+  "text": "$65",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "product-9-rating": {
+  "text": "★★★★★ 4.7 (45)",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "recommended-1-image": {},
+ "recommended-1-name": {
+  "text": "Noir Sculpt One-piece",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "recommended-2-image": {},
+ "recommended-2-name": {
+  "text": "Mira Textured Top",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "recommended-3-image": {},
+ "recommended-3-name": {
+  "text": "Coastline Weekend Kit",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "recommended-4-image": {},
+ "recommended-4-name": {
+  "text": "Vermilion Pool Suit",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "recommended-kicker": {
+  "text": "Continue the escape",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a94e39"
+  }
+ },
+ "recommended-title": {
+  "text": "More to love",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "review-author": {
+  "text": "— Alina R., verified customer",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#765e52"
+  }
+ },
+ "review-kicker": {
+  "text": "Worn & adored",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a94e39"
+  }
+ },
+ "review-quote": {
+  "text": "“The fit is impossibly good: supportive without ever feeling restrictive. It made me feel like myself, only sunlit.”",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ },
+ "signup-button": {
+  "text": "Join us",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#dd6b52",
+   "F": "#ffffff"
+  }
+ },
+ "signup-copy": {
+  "text": "A little escape in your inbox: new drops, considered travel notes, and first access to seasonal edits.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf3"
+  }
+ },
+ "signup-panel": {
+  "colors": {
+   "E": "#24647b"
+  }
+ },
+ "signup-title": {
+  "text": "Postcards from the coast.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "wordmark": {
+  "text": "Solenne Coast",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d211d"
+  }
+ }
+}

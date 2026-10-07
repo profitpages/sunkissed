@@ -1,0 +1,53 @@
+{%- comment -%}
+  Promo panel — Canva home "Meet the set that does the most": a large rounded colour panel with a sun orb in the
+  corner, copy and a light pill button on the left, and a tilted photo that breaks out of the bottom edge on desktop.
+  Optionally features a product: its image, title and link fill any blanks.
+{%- endcomment -%}
+{{ 'section-sunkissed.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign p = s.product
+  assign img = s.image | default: p.featured_media.preview_image
+  assign link = s.button_link | default: p.url | default: routes.all_products_collection_url
+-%}
+<section class="section color-{{ s.section_scheme }}">
+  <div class="page-width">
+    <div class="promo-panel color-{{ s.color_scheme }}{% if s.tilt %} promo-panel--tilt{% endif %}">
+      <span class="promo-panel__bg" aria-hidden="true">{%- if s.show_orb -%}<span class="promo-panel__orb"></span>{%- endif -%}</span>
+      <div class="promo-panel__copy">
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="promo-panel__text rte">{{ s.text }}</div>{%- endif -%}
+        {%- if s.button_label != blank -%}<a class="btn btn--light-pill" href="{{ link }}">{{ s.button_label | escape }}</a>{%- endif -%}
+      </div>
+      <div class="promo-panel__media" data-reveal>
+        {%- if img != blank -%}
+          {%- render 'responsive-image', image: img, max: 1000, sizes: '(min-width: 750px) 40vw, 100vw', class: 'promo-panel__img' -%}
+        {%- else -%}
+          <div class="art-fallback promo-panel__img">{%- render 'cosmetic-art', name: 'top' -%}</div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Promo panel",
+  "class": "section-promo-panel",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Product (optional)", "info": "Supplies the image and link when they are left blank." },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "checkbox", "id": "tilt", "label": "Tilt the photo out of the panel", "default": true },
+    { "type": "checkbox", "id": "show_orb", "label": "Show sun orb", "default": true },
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "A matching moment" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Meet the set that does the most" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Pair a sculpted top with a clean high-cut bottom for an easy silhouette in our coast-to-cocktail palette.</p>" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop the coordinated set" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Panel color scheme", "default": "scheme-5" },
+    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-2" }
+  ],
+  "presets": [{ "name": "Promo panel" }]
+}
+{% endschema %}

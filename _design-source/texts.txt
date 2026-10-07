@@ -1,0 +1,225 @@
+===== home
+announcement-text | Free shipping on orders over $120 · The high summer edit is here
+benefit-one-copy | Our core swim fabric gives rescued nylon a beautifully resilient second life.
+benefit-one-title | Recycled stretch
+benefit-three-copy | Timeless shapes, considered construction, and fewer pieces you will reach for longer.
+benefit-three-title | Designed to stay
+benefit-two-copy | Sun-washed hues are developed with reduced-water processes wherever possible.
+benefit-two-title | Lower-impact dyes
+best-kicker | The tried-and-true
+best-title | Best sellers
+category-kicker | Find your shape
+category-title | Shop by category
+collection-bikinis-title | Bikinis
+collection-onepiece-title | One-pieces
+collection-panties-title | Panties
+collections-kicker | Meet your new ritual
+collections-title | Made for the shoreline
+fit-copy | A little guidance goes a long way. Use three soft measurements to find the shape that feels most like you.
+fit-cta | Open size guide
+fit-kicker | Feel-good fit
+fit-title | A fit guide made for real bodies
+footer-copy | Swim, intimates, and easy resort layers for days that begin with the sea.
+footer-logo | Sunkissed
+gallery-kicker | From the coast
+gallery-title | The Sunkissed journal
+hero-cta | Shop Swim
+hero-kicker | High summer 2026
+hero-subtitle | Thoughtful swim, seamless layers, and sun-ready pieces designed for every shade of escape.
+hero-title | Sun-kissed essentials, made to move
+logo-wordmark | Sunkissed
+new-kicker | Just landed
+new-title | New arrivals
+promo-copy | Pair the Solis top with the Dune bottom for a clean, sculpted silhouette in our signature coast-to-cocktail palette.
+promo-cta | Shop the coordinated set
+promo-kicker | A matching moment
+promo-title | Meet the set that does the most
+reviews-kicker | Love notes
+reviews-title | Worn, loved, repeated
+signup-button | Unlock 15%
+signup-copy | Sign up for first looks, fit notes, and coastal dispatches. No noise, just the good part.
+signup-kicker | A little something for your inbox
+signup-title | Take 15% off your first sun-soaked order
+story-copy | We make sun-ready layers for slow starts, long swims, and last-light dinners. Every cut is considered for a confident, effortless fit.
+story-cta | Discover our fit philosophy
+story-kicker | The Sunkissed mood
+story-title | Less fuss. More salt on your skin.
+sustainability-kicker | Made with more care
+sustainability-title | Good for your drawer, gentler on the shore
+===== product
+accordion-care-copy | Rinse after saltwater or chlorine, hand wash cool with gentle detergent, and dry flat in shade. Avoid rough surfaces and rolled-up damp storage.
+accordion-care-title | Care
+accordion-description-copy | Solara Tide balances a classic triangle neckline with a clean, lightly cheeky brief. The silky matte surface catches the light without shine and dries quickly between swi
+accordion-description-title | Description
+accordion-fit-copy | Moderate coverage with customisable shoulder and back ties. If you prefer more coverage through the bust, choose the larger of two sizes.
+accordion-fit-title | Fit & sizing
+accordion-materials-copy | Shell: 78% recycled nylon, 22% elastane. Lining: 82% recycled polyester, 18% elastane. Made in small runs with recycled ocean-bound fibre.
+accordion-materials-title | Materials
+accordion-shipping-copy | Orders ship within 1–2 business days. Try-on is easy: unworn items with hygiene liners intact may be returned within 30 days of delivery.
+accordion-shipping-title | Shipping & returns
+add-cart-button | Add to cart
+announcement-season | High summer, softly arriving
+announcement-shipping | Complimentary shipping on orders over $150
+benefit-chlorine | Chlorine-resistant finish
+benefit-cups | Removable soft cups
+benefit-recycled | 78% recycled nylon
+benefit-straps | Fully adjustable straps
+brand-wordmark | MAREA SOL
+buy-now-button | Buy it now
+cart-checkout | Continue to checkout
+cart-empty | Your basket is still waiting for something sunlit.
+cart-product-name | Solara Tide Triangle Bikini Set
+cart-subtotal-label | Subtotal
+cart-title | Your sun basket
+color-label | Colour — Coral Glow
+coverup-name | Maris Sheer Cover-Up
+coverup-price | $112.00
+coverup-type | Resort layer
+crumb-bikinis | Bikinis
+crumb-home | Home
+crumb-product | Solara Tide Triangle Bikini Set
+crumb-swim | Swim
+details-heading | Built for the long swim
+details-kicker | The finer details
+fit-note | True to size with adjustable ties. Our model wears size S.
+footer-copy | Swim and intimates imagined for golden hours, held close.
+footer-fit | Fit guide
+footer-follow-copy | Slow mornings, saltwater, and pieces made to live in.
+footer-follow-title | Follow the sun
+footer-help-title | Help
+footer-legal | © 2026 Marea Sol. A fictional resortwear studio created for demonstration.
+footer-lingerie | Lingerie
+footer-resort | Resortwear
+footer-returns | Returns
+footer-shipping | Shipping
+footer-shop-title | Shop
+footer-swim | Swim
+footer-wordmark | MAREA SOL
+gallery-caption | A sun-warmed triangle silhouette, made for saltwater afternoons.
+materials-badge | Made for salt, sun, and a second life.
+materials-copy | Our swim fabric starts with regenerated nylon yarn, then is engineered for recovery, long wear, and a rich matte hand-feel. Every Solara piece is cut in considered quanti
+materials-heading | The material story is softer on skin — and shore.
+materials-kicker | Made with intention
+materials-stat-one | 78%
+materials-stat-one-copy | recycled nylon shell
+materials-stat-two | UPF 50+
+materials-stat-two-copy | sun-smart fabric protection
+nav-journal | Journal
+nav-lingerie | Lingerie
+nav-resort | Resort
+nav-swim | Swim
+newsletter-button | Join the list
+newsletter-copy | New drops, faraway places, and a little sun in your inbox — occasionally, and always beautifully.
+newsletter-heading | A note from the coast
+pairing-copy | Layer your holiday wardrobe with pieces that feel as effortless as the tide.
+pairing-heading | A little extra sun
+pairing-kicker | Wear it with
+panty-name | Second Skin Seamless Brief
+panty-price | $34.00
+panty-type | Everyday softness
+product-description | A luminous triangle set with a barely-there feel and a quietly sculpting fit. Designed to move from first swim to late aperitivo.
+product-kicker | The Solara Edit
+product-name | Solara Tide Triangle Bikini Set
+product-price | $148.00
+related-heading | More to meet the tide
+related-kicker | Continue the story
+related-name-four | Dune Woven Sarong
+related-name-one | Cala Halter Set
+related-name-three | Siena Sculpt One-Piece
+related-name-two | Azul High-Rise Brief
+related-price-four | $88.00
+related-price-one | $136.00
+related-price-three | $168.00
+related-price-two | $72.00
+review-count | 4.9 · 126 glowing reviews
+review-list-heading | What they’re saying
+review-one-copy | The coral tone is even better in person. The top stays beautifully secure in the water and the fabric feels incredibly soft.
+review-one-name | Maya L.
+review-one-verified | ✓ Verified purchase
+review-three-copy | The adjustable ties make the fit easy to personalise. I took my usual size and love the clean, minimal cut.
+review-three-name | Jess P.
+review-three-verified | ✓ Verified purchase
+review-two-copy | A perfect travel bikini. It dried before dinner, packed tiny, and still felt polished with a linen shirt over it.
+review-two-name | Ana R.
+review-two-verified | ✓ Verified purchase
+reviews-heading | Loved in the light
+reviews-kicker | From the shoreline
+reviews-total | Based on 126 verified reviews
+size-guide-link | Size guide
+size-label | Select your size
+===== collection
+announcement-text | Complimentary shipping on orders over $150 · The high summer edit is here
+collection-description | Twelve expressive pieces with confident support, adjustable details, and a fit that feels like it was made for your body.
+collection-eyebrow | The collection
+collection-title | Made for salt, sun & soft landings.
+copyright | © 2026 Solenne Coast. Fictional brand concept.
+editorial-copy | Meet the art of the separate: colour-forward, endlessly pairable, unmistakably yours.
+editorial-cta | Shop Separates
+editorial-kicker | Build your own horizon
+editorial-title | One top. Three moods.
+fit-copy | Our swim is engineered to hold, move, and soften with wear. Use our detailed measurements to find your most natural fit.
+fit-link | Explore the fit guide
+fit-title | Fit, without the guesswork.
+footer-care-heading | Customer care
+footer-shop-heading | Shop
+footer-social-heading | Follow along
+footer-tagline | For long, luminous days by the water.
+footer-wordmark | Solenne Coast
+hero-copy | Sun-washed silhouettes, sculpting fabrics, and separates designed to follow every horizon.
+hero-cta | Shop New Arrivals
+hero-kicker | High summer / 2026
+hero-title | The Swim Edit
+payment-badges | Visa · Mastercard · Amex · Apple Pay
+product-1-badge | Bestseller
+product-1-name | Soleil Triangle Top
+product-1-price | $78
+product-1-rating | ★★★★★ 4.9 (84)
+product-10-name | Soleil Kaftan
+product-10-price | $145
+product-10-rating | ★★★★★ 4.9 (29)
+product-11-name | Pearl Bandeau
+product-11-price | $79
+product-11-rating | ★★★★★ 4.6 (31)
+product-12-name | Mare Sunglasses
+product-12-price | $54
+product-12-rating | ★★★★★ 4.8 (48)
+product-2-badge | New
+product-2-name | Terra Plunge One-piece
+product-2-price | $128
+product-2-rating | ★★★★★ 4.8 (52)
+product-3-badge | Limited
+product-3-name | Salt Crochet Set
+product-3-price | $84
+product-3-rating | ★★★★★ 4.7 (39)
+product-4-badge | New
+product-4-name | Dune Linen Shirt
+product-4-price | $112
+product-4-rating | ★★★★★ 4.8 (27)
+product-5-name | Azure Tie Bottom
+product-5-price | $62
+product-5-rating | ★★★★★ 4.6 (41)
+product-6-name | Sienna Halter Top
+product-6-price | $76
+product-6-rating | ★★★★★ 4.9 (66)
+product-7-name | Cacao Rib One-piece
+product-7-price | $134
+product-7-rating | ★★★★★ 4.8 (58)
+product-8-name | Palma Woven Tote
+product-8-price | $68
+product-8-rating | ★★★★★ 4.7 (34)
+product-9-name | Poppy High Waist Bottom
+product-9-price | $65
+product-9-rating | ★★★★★ 4.7 (45)
+recommended-1-name | Noir Sculpt One-piece
+recommended-2-name | Mira Textured Top
+recommended-3-name | Coastline Weekend Kit
+recommended-4-name | Vermilion Pool Suit
+recommended-kicker | Continue the escape
+recommended-title | More to love
+review-author | — Alina R., verified customer
+review-kicker | Worn & adored
+review-quote | “The fit is impossibly good: supportive without ever feeling restrictive. It made me feel like myself, only sunlit.”
+signup-button | Join us
+signup-copy | A little escape in your inbox: new drops, considered travel notes, and first access to seasonal edits.
+signup-title | Postcards from the coast.
+wordmark | Solenne Coast

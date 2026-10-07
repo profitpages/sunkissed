@@ -1,0 +1,71 @@
+{%- comment -%}
+  Shop by colour — round swatches (a colour or a fabric photo) that open a collection filtered to that colour.
+  Uses Shopify's storefront filters: turn on the colour option filter in Search & Discovery. The link is
+  <collection>?filter.v.option.<option name>=<colour>.
+{%- endcomment -%}
+{{ 'section-signature-more.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign base = s.collection.url | default: routes.all_products_collection_url
+  assign opt = s.option_name | handleize
+-%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text, align: 'center' -%}
+    <ul class="hues" role="list">
+      {%- for block in section.blocks -%}
+        {%- assign b = block.settings -%}
+        {%- capture url -%}{{ base }}?filter.v.option.{{ opt }}={{ b.value | default: b.name | url_encode }}{%- endcapture -%}
+        <li class="hues__item" data-reveal style="--i: {{ forloop.index0 }};" {{ block.shopify_attributes }}>
+          <a class="hue" href="{{ b.link | default: url }}">
+            <span class="hue__dot" style="--hue: {{ b.colour }};">
+              {%- if b.image != blank -%}{{ b.image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '', width: 120, height: 120 }}{%- endif -%}
+            </span>
+            <span class="hue__name">{{ b.name | escape }}</span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Shop by colour",
+  "class": "section-colour-story",
+  "max_blocks": 10,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "The palette" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop by colour" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "collection", "id": "collection", "label": "Collection to filter", "info": "Defaults to all products." },
+    { "type": "text", "id": "option_name", "label": "Colour option name", "default": "Color", "info": "The variant option name used on your products (e.g. Color or Colour). Enable it as a filter in Search & Discovery." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "colour", "name": "Colour",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Name", "default": "Rosewood" },
+        { "type": "text", "id": "value", "label": "Filter value", "info": "The option value as written on your products. Defaults to the name." },
+        { "type": "color", "id": "colour", "label": "Swatch colour", "default": "#8d5b58" },
+        { "type": "image_picker", "id": "image", "label": "Or a fabric photo" },
+        { "type": "url", "id": "link", "label": "Custom link" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Shop by colour",
+      "blocks": [
+        { "type": "colour", "settings": { "name": "Black", "colour": "#1d1a1a" } },
+        { "type": "colour", "settings": { "name": "Ivory", "colour": "#efe8dc" } },
+        { "type": "colour", "settings": { "name": "Camel", "colour": "#b28a5a" } },
+        { "type": "colour", "settings": { "name": "Rosewood", "colour": "#8d5b58" } },
+        { "type": "colour", "settings": { "name": "Champagne", "colour": "#e7d9c9" } },
+        { "type": "colour", "settings": { "name": "Olive", "colour": "#7c8678" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

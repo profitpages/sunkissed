@@ -1,0 +1,169 @@
+{
+  "sections": {
+    "banner": {
+      "type": "collection-banner",
+      "settings": {}
+    },
+    "intro": {
+      "type": "collection-intro",
+      "settings": {}
+    },
+    "categories": {
+      "type": "category-bar",
+      "settings": {
+        "color_scheme": "scheme-8"
+      },
+      "blocks": {
+        "link_1": {
+          "type": "link",
+          "settings": {
+            "label": "All Swim"
+          }
+        },
+        "link_2": {
+          "type": "link",
+          "settings": {
+            "label": "Bikinis"
+          }
+        },
+        "link_3": {
+          "type": "link",
+          "settings": {
+            "label": "One-pieces"
+          }
+        },
+        "link_4": {
+          "type": "link",
+          "settings": {
+            "label": "Cover-ups"
+          }
+        },
+        "link_5": {
+          "type": "link",
+          "settings": {
+            "label": "Accessories"
+          }
+        }
+      },
+      "block_order": [
+        "link_1",
+        "link_2",
+        "link_3",
+        "link_4",
+        "link_5"
+      ]
+    },
+    "grid": {
+      "type": "main-collection",
+      "settings": {
+        "filter_layout": "drawer",
+        "columns": 4,
+        "columns_mobile": "2",
+        "card_style": "boxed",
+        "image_ratio": "portrait",
+        "quick_add_position": "below",
+        "per_page": 12,
+        "load_more": true,
+        "show_density": false,
+        "open_filters": 4,
+        "color_scheme": "scheme-8"
+      }
+    },
+    "editorial": {
+      "type": "image-with-text",
+      "settings": {
+        "layout": "split",
+        "image_side": "left",
+        "placeholder_art": "sofa",
+        "min_height": 440,
+        "kicker": "Build your own horizon",
+        "kicker_plain": true,
+        "heading": "One top. Three moods.",
+        "text": "<p>Meet the art of the separate: colour-forward, endlessly pairable, unmistakably yours.</p>",
+        "button_label": "Shop separates",
+        "button_link": "/collections/all",
+        "button_style": "solid",
+        "color_scheme": "scheme-7",
+        "section_scheme": "scheme-8"
+      }
+    },
+    "recommended": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "Continue the escape",
+        "heading": "More to love",
+        "text": "",
+        "heading_align": "left",
+        "link_label": "",
+        "limit": 8,
+        "columns": 4,
+        "layout": "carousel",
+        "card_style": "boxed",
+        "image_ratio": "portrait",
+        "card_button": "solid",
+        "show_rating": false,
+        "color_scheme": "scheme-8"
+      }
+    },
+    "fit": {
+      "type": "fit-band",
+      "settings": {
+        "layout": "strip",
+        "kicker": "",
+        "heading": "Fit, without the guesswork.",
+        "text": "<p>Our swim is engineered to hold, move, and soften with wear. Use our detailed measurements to find your most natural fit.</p>",
+        "button_label": "Explore the fit guide",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "review": {
+      "type": "testimonials",
+      "settings": {
+        "layout": "single",
+        "kicker": "Worn & adored",
+        "heading": "",
+        "text": "",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "testimonial_1": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "Add a favourite line from a real customer here — one sentence about how the fit made them feel.",
+            "author": "Customer name",
+            "detail": "Verified purchase"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1"
+      ]
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "center",
+        "field_style": "box",
+        "kicker": "",
+        "heading": "Postcards from the coast.",
+        "text": "<p>A little escape in your inbox: new drops, considered travel notes, and first access to seasonal edits.</p>",
+        "placeholder": "Email address",
+        "button_label": "Join us",
+        "consent": "",
+        "color_scheme": "scheme-5"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "intro",
+    "categories",
+    "grid",
+    "editorial",
+    "recommended",
+    "fit",
+    "review",
+    "newsletter"
+  ]
+}

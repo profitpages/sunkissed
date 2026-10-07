@@ -1,0 +1,76 @@
+{%- comment -%}
+  Lookbook — a horizontal strip of styled looks (tall editorial photos). Each look has a number, a caption and
+  up to 4 tagged products listed beneath it with prices. Arrows and swipe to browse.
+{%- endcomment -%}
+{{ 'section-signature-more.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign arts = 'dress,coat,top,knit,bag,shoe' | split: ','
+-%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text, link_label: s.link_label, link: s.link, arrows: true -%}
+    <rail-slider class="rail">
+      <ul class="rail__track lbks" role="list" data-rail-track style="--cols: {{ s.columns }};">
+        {%- for block in section.blocks -%}
+          {%- assign b = block.settings -%}
+          {%- assign k = forloop.index0 | modulo: 6 -%}
+          <li class="lbk" {{ block.shopify_attributes }}>
+            <figure class="lbk__figure">
+              <div class="lbk__media">
+                {%- render 'responsive-image', image: b.image, max: 1100, sizes: '(min-width: 990px) 30vw, 75vw', class: 'lbk__img', art: arts[k] -%}
+                <span class="lbk__num">{{ 'sections.look_number' | t: number: forloop.index }}</span>
+              </div>
+              {%- if b.caption != blank -%}<figcaption class="lbk__caption">{{ b.caption | escape }}</figcaption>{%- endif -%}
+            </figure>
+            {%- if b.products.size > 0 -%}
+              <ul class="lbk__items" role="list">
+                {%- for p in b.products limit: 4 -%}
+                  <li><a class="lbk__item" href="{{ p.url }}"><span class="lbk__name">{{ p.title | escape }}</span><span class="lbk__price">{{ p.price | money }}</span></a></li>
+                {%- endfor -%}
+              </ul>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+    </rail-slider>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Lookbook",
+  "class": "section-lookbook",
+  "max_blocks": 12,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "The lookbook" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Ways to wear it" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "link_label", "label": "Link label" },
+    { "type": "url", "id": "link", "label": "Link" },
+    { "type": "range", "id": "columns", "label": "Looks visible (desktop)", "min": 2, "max": 4, "step": 1, "default": 3 },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "look", "name": "Look",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Photo" },
+        { "type": "text", "id": "caption", "label": "Caption", "default": "Triangle top, high-waist brief, linen shirt." },
+        { "type": "product_list", "id": "products", "label": "Pieces in this look", "limit": 4 }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Lookbook",
+      "blocks": [
+        { "type": "look", "settings": { "caption": "Triangle top, high-waist brief, linen shirt." } },
+        { "type": "look", "settings": { "caption": "Fine knit, wide-leg trouser, loafers." } },
+        { "type": "look", "settings": { "caption": "Longline coat over the bias midi skirt." } },
+        { "type": "look", "settings": { "caption": "Cotton shirt, relaxed denim, the shoulder bag." } }
+      ]
+    }
+  ]
+}
+{% endschema %}

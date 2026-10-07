@@ -1,0 +1,42 @@
+{%- comment -%}
+  Placeholder artwork shown wherever an image hasn't been chosen yet: Shopify's built-in apparel illustrations
+  (placeholder_svg_tag), tinted by the theme. Replace with your own photography in the theme editor.
+  Usage: {% render 'cosmetic-art', name: 'dress', tone: 'light' %}
+  Older names used by shared sections (room, chair, sofa, lamp …) map onto these illustrations.
+{%- endcomment -%}
+{%- liquid
+  assign art_name = name | default: 'product'
+  case art_name
+    when 'room', 'scene', 'hero', 'portrait', 'bust'
+      assign ph = 'lifestyle-1'
+    when 'sofa', 'bed', 'lifestyle'
+      assign ph = 'lifestyle-2'
+    when 'story', 'mirror'
+      assign ph = 'lifestyle-1'
+    when 'chair', 'dress', 'top'
+      assign ph = 'collection-apparel-1'
+    when 'lamp', 'coat', 'bottom'
+      assign ph = 'collection-apparel-2'
+    when 'vase', 'bag', 'jar', 'serum'
+      assign ph = 'collection-apparel-3'
+    when 'table', 'shoe', 'gift'
+      assign ph = 'collection-apparel-4'
+    when 'rug', 'knit', 'compact'
+      assign ph = 'product-apparel-1'
+    when 'plant', 'tube', 'lipstick'
+      assign ph = 'product-apparel-2'
+    when 'cushion', 'earrings', 'ring'
+      assign ph = 'product-apparel-3'
+    when 'necklace', 'chain', 'swatch', 'stack'
+      assign ph = 'product-apparel-4'
+    when 'collection'
+      assign ph = 'collection-apparel-1'
+    else
+      assign ph = 'product-apparel-1'
+  endcase
+  assign art_tone = 'brown'
+  if tone == 'light' or tone == 'dark' or tone == 'ink'
+    assign art_tone = 'light'
+  endif
+-%}
+<span class="cosmo cosmo--ph cosmo-tone--{{ art_tone }}" aria-hidden="true">{{ ph | placeholder_svg_tag: 'cosmo-ph' }}</span>

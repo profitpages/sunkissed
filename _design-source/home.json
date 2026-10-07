@@ -1,0 +1,476 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "announcement-bar": {
+  "colors": {
+   "E": "#1f6074",
+   "F": "#fffaf2"
+  }
+ },
+ "announcement-text": {
+  "text": "Free shipping on orders over $120 · The high summer edit is here",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "arrival-1-image": {},
+ "arrival-2-image": {},
+ "arrival-3-image": {},
+ "arrival-4-image": {},
+ "benefit-one": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "benefit-one-copy": {
+  "text": "Our core swim fabric gives rescued nylon a beautifully resilient second life.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "benefit-one-title": {
+  "text": "Recycled stretch",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "benefit-three": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "benefit-three-copy": {
+  "text": "Timeless shapes, considered construction, and fewer pieces you will reach for longer.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "benefit-three-title": {
+  "text": "Designed to stay",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "benefit-two": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "benefit-two-copy": {
+  "text": "Sun-washed hues are developed with reduced-water processes wherever possible.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "benefit-two-title": {
+  "text": "Lower-impact dyes",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "best-1-image": {},
+ "best-2-image": {},
+ "best-3-image": {},
+ "best-4-image": {},
+ "best-kicker": {
+  "text": "The tried-and-true",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b9573f"
+  }
+ },
+ "best-section": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "best-title": {
+  "text": "Best sellers",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "categories-section": {
+  "colors": {
+   "E": "#dcebed"
+  }
+ },
+ "category-1-image": {},
+ "category-2-image": {},
+ "category-3-image": {},
+ "category-4-image": {},
+ "category-5-image": {},
+ "category-kicker": {
+  "text": "Find your shape",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#1f6074"
+  }
+ },
+ "category-title": {
+  "text": "Shop by category",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "collection-bikinis-card": {
+  "colors": {
+   "E": "#2d1d1a"
+  }
+ },
+ "collection-bikinis-image": {},
+ "collection-bikinis-title": {
+  "text": "Bikinis",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "collection-onepiece-card": {
+  "colors": {
+   "E": "#2d1d1a"
+  }
+ },
+ "collection-onepiece-image": {},
+ "collection-onepiece-title": {
+  "text": "One-pieces",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "collection-panties-card": {
+  "colors": {
+   "E": "#2d1d1a"
+  }
+ },
+ "collection-panties-image": {},
+ "collection-panties-title": {
+  "text": "Panties",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "collections-kicker": {
+  "text": "Meet your new ritual",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b9573f"
+  }
+ },
+ "collections-section": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "collections-title": {
+  "text": "Made for the shoreline",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "fit-copy": {
+  "text": "A little guidance goes a long way. Use three soft measurements to find the shape that feels most like you.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "fit-cta": {
+  "text": "Open size guide",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#b9573f",
+   "F": "#fffaf2"
+  }
+ },
+ "fit-image": {},
+ "fit-kicker": {
+  "text": "Feel-good fit",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "fit-section": {
+  "colors": {
+   "E": "#b9573f",
+   "F": "#fffaf2"
+  }
+ },
+ "fit-title": {
+  "text": "A fit guide made for real bodies",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "footer-copy": {
+  "text": "Swim, intimates, and easy resort layers for days that begin with the sea.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "footer-logo": {
+  "text": "Sunkissed",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "footer-section": {
+  "colors": {
+   "E": "#2d1d1a",
+   "F": "#fffaf2"
+  }
+ },
+ "gallery-1-image": {},
+ "gallery-2-image": {},
+ "gallery-3-image": {},
+ "gallery-4-image": {},
+ "gallery-5-image": {},
+ "gallery-6-image": {},
+ "gallery-kicker": {
+  "text": "From the coast",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b9573f"
+  }
+ },
+ "gallery-section": {
+  "colors": {
+   "E": "#f1dfc8"
+  }
+ },
+ "gallery-title": {
+  "text": "The Sunkissed journal",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "hero-cta": {
+  "text": "Shop Swim",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#e96f58",
+   "F": "#fffaf2"
+  }
+ },
+ "hero-cutout-image": {},
+ "hero-image": {},
+ "hero-kicker": {
+  "text": "High summer 2026",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "hero-section": {
+  "colors": {
+   "E": "#2d1d1a"
+  }
+ },
+ "hero-subtitle": {
+  "text": "Thoughtful swim, seamless layers, and sun-ready pieces designed for every shade of escape.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "hero-title": {
+  "text": "Sun-kissed essentials, made to move",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "logo-wordmark": {
+  "text": "Sunkissed",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "navigation-bar": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "new-arrivals-section": {
+  "colors": {
+   "E": "#f1dfc8"
+  }
+ },
+ "new-kicker": {
+  "text": "Just landed",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b9573f"
+  }
+ },
+ "new-title": {
+  "text": "New arrivals",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "promo-copy": {
+  "text": "Pair the Solis top with the Dune bottom for a clean, sculpted silhouette in our signature coast-to-cocktail palette.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "promo-cta": {
+  "text": "Shop the coordinated set",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#fffaf2",
+   "F": "#1f6074"
+  }
+ },
+ "promo-image": {},
+ "promo-kicker": {
+  "text": "A matching moment",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "promo-section": {
+  "colors": {
+   "E": "#f1dfc8"
+  }
+ },
+ "promo-title": {
+  "text": "Meet the set that does the most",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "reviews-kicker": {
+  "text": "Love notes",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b9573f"
+  }
+ },
+ "reviews-section": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "reviews-title": {
+  "text": "Worn, loved, repeated",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "signup-button": {
+  "text": "Unlock 15%",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#2d1d1a",
+   "F": "#ffffff"
+  }
+ },
+ "signup-copy": {
+  "text": "Sign up for first looks, fit notes, and coastal dispatches. No noise, just the good part.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "signup-kicker": {
+  "text": "A little something for your inbox",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "signup-section": {
+  "colors": {
+   "E": "#e96f58",
+   "F": "#fffaf2"
+  }
+ },
+ "signup-title": {
+  "text": "Take 15% off your first sun-soaked order",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf2"
+  }
+ },
+ "story-copy": {
+  "text": "We make sun-ready layers for slow starts, long swims, and last-light dinners. Every cut is considered for a confident, effortless fit.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "story-cta": {
+  "text": "Discover our fit philosophy",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "story-image": {},
+ "story-kicker": {
+  "text": "The Sunkissed mood",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b9573f"
+  }
+ },
+ "story-section": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "story-title": {
+  "text": "Less fuss. More salt on your skin.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ },
+ "sustainability-kicker": {
+  "text": "Made with more care",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#b9573f"
+  }
+ },
+ "sustainability-section": {
+  "colors": {
+   "E": "#fffaf2"
+  }
+ },
+ "sustainability-title": {
+  "text": "Good for your drawer, gentler on the shore",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#2d1d1a"
+  }
+ }
+}

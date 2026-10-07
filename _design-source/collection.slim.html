@@ -1,0 +1,407 @@
+<!-- fonts: fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&amp;display=swap -->
+<style>
+    :root{--sand:#f6eee2;--ivory:#fffaf3;--coral:#dd6b52;--terra:#a94e39;--ocean:#24647b;--espresso:#2d211d;--line:#ddcdbb}
+    *{box-sizing:border-box} body{margin:0;font-family:"DM Sans",sans-serif;color:var(--espresso);background:var(--sand)} .display{font-family:Fraunces,serif}
+    button,a,input,select{font:inherit} button{cursor:pointer} button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #24647b;outline-offset:3px}
+    .page-shell{width:100%;overflow:hidden}.nav-sticky{position:sticky;top:0;z-index:40;background:rgba(255,250,243,.92);backdrop-filter:blur(16px)}
+    .hero-photo{filter:saturate(.84) contrast(.95)} .product-card{transition:transform .35s ease,box-shadow .35s ease}.product-card:hover{transform:translateY(-8px) rotate(-.25deg);box-shadow:0 22px 35px rgba(75,45,31,.16)}
+    .product-image{transition:transform .6s ease}.product-card:hover .product-image{transform:scale(1.045)} .soft-shadow{box-shadow:0 20px 55px rgba(84,55,39,.17)}
+    .drawer{transform:translateX(100%);transition:transform .3s ease}.drawer.open{transform:translateX(0)}.filter-drawer{transform:translateX(-100%);transition:transform .3s ease}.filter-drawer.open{transform:translateX(0)}
+    .modal{opacity:0;pointer-events:none;transition:opacity .2s ease}.modal.open{opacity:1;pointer-events:auto}.tab-active{background:var(--espresso)!important;color:#fff!important}
+    .hide-product{display:none!important}.swatch{width:15px;height:15px;border-radius:999px;border:1px solid rgba(45,33,29,.22);display:inline-block}
+    .carousel-track{scroll-behavior:smooth;scroll-snap-type:x mandatory}.carousel-track>*{scroll-snap-align:start}
+    .toast{transform:translateY(120%);transition:transform .25s ease}.toast.show{transform:translateY(0)}@media(max-width:768px){.desktop-nav{display:none}.hero-grid{min-height:auto}.hero-copy{padding:2rem}.hero-cutout{width:43%;right:4%;bottom:-2rem}}
+  </style>
+<body data-template-id="__page-root">
+<div class="page-shell">
+<header>
+<div data-template-id="announcement-bar" class="canva-banner px-4 py-2 text-center text-xs tracking-[.16em] uppercase"><span data-template-id="announcement-text" class="canva-text"></span>
+</div>
+<nav class="nav-sticky border-b border-[#ddcdbb] px-4 md:px-8" aria-label="Main navigation">
+<div class="mx-auto flex max-w-7xl items-center justify-between py-4"><button id="mobile-menu-btn" type="button" class="md:hidden rounded-full p-2" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+<a href="#top" data-template-id="wordmark" class="canva-link display text-2xl tracking-tight"></a>
+<div class="desktop-nav flex items-center gap-6 text-sm font-medium"><a href="#products">Shop</a><a href="#products">New Arrivals</a><a href="#products">Swim</a><a href="#products">Lingerie</a><a href="#editorial">Resort</a><a href="#footer">About</a>
+</div>
+<div class="flex items-center gap-1"><button type="button" class="rounded-full p-2" aria-label="Search"><i data-lucide="search"></i></button>
+<button type="button" class="hidden rounded-full p-2 sm:block" aria-label="Account"><i data-lucide="user-round"></i></button>
+<button type="button" class="rounded-full p-2" aria-label="Wishlist"><i data-lucide="heart"></i></button>
+<button id="cart-btn" type="button" class="relative rounded-full p-2" aria-label="Open cart"><i data-lucide="shopping-bag"></i><span id="cart-count" class="absolute -right-1 -top-1 grid h-4 w-4 place-items-center rounded-full bg-[#dd6b52] text-[10px] text-white">0</span></button>
+</div>
+</div>
+<div id="mobile-menu" class="hidden border-t border-[#ddcdbb] pb-4 md:hidden">
+<div class="grid gap-3 pt-4 text-sm font-semibold">
+<a href="#products">Shop</a><a href="#products">New Arrivals</a><a href="#products">Swim</a><a href="#products">Lingerie</a><a href="#editorial">Resort</a><a href="#footer">About</a>
+</div>
+</div>
+</nav>
+</header>
+<main id="top">
+<div class="mx-auto max-w-7xl px-4 pt-5 md:px-8">
+<nav aria-label="Breadcrumb" class="text-sm text-[#765e52]">
+<a href="#top" class="underline underline-offset-4">Home</a><span class="mx-2">/</span><span aria-current="page">Swim Edit</span>
+</nav>
+</div>
+<section class="mx-auto max-w-7xl px-4 py-6 md:px-8 md:py-10">
+<div data-template-id="hero-panel" class="canva-panel hero-grid relative grid min-h-[500px] overflow-hidden rounded-[2rem] md:grid-cols-2"><img data-template-id="hero-image" class="canva-image hero-photo absolute inset-0 h-full w-full object-cover" loading="lazy">
+<div class="absolute inset-0 bg-gradient-to-r from-[#2d211d]/75 via-[#2d211d]/32 to-transparent"></div>
+<div class="hero-copy relative z-10 flex max-w-xl flex-col justify-center p-8 text-white md:p-14">
+<p data-template-id="hero-kicker" class="canva-text mb-4 text-xs font-bold uppercase tracking-[.22em]"></p>
+<h1 data-template-id="hero-title" class="canva-text display mb-5 text-5xl leading-[.95] md:text-7xl"></h1>
+<p data-template-id="hero-copy" class="canva-text mb-8 max-w-md text-base leading-relaxed md:text-lg"></p><a data-template-id="hero-cta" href="#products" class="canva-button w-fit rounded-full px-6 py-3 text-sm font-bold"></a>
+</div>
+<div class="hero-cutout absolute z-10 hidden rotate-[8deg] rounded-[1.8rem] bg-[#fffaf3] p-3 shadow-2xl md:block"><img data-template-id="hero-cutout-image" class="canva-image h-56 w-40 rounded-[1.2rem] object-cover" loading="lazy">
+</div>
+</div>
+</section>
+<section class="mx-auto max-w-7xl px-4 pb-8 md:px-8">
+<div class="flex flex-col justify-between gap-5 border-y border-[#ddcdbb] py-7 md:flex-row md:items-end">
+<div>
+<p data-template-id="collection-eyebrow" class="canva-text text-xs font-bold uppercase tracking-[.2em]"></p>
+<h2 data-template-id="collection-title" class="canva-text display mt-2 text-3xl"></h2>
+</div>
+<p data-template-id="collection-description" class="canva-text max-w-xl text-sm leading-relaxed text-[#765e52]"></p>
+</div>
+</section>
+<section id="products" class="mx-auto max-w-7xl px-4 pb-16 md:px-8">
+<div class="mb-5 flex gap-2 overflow-x-auto pb-2" role="tablist" aria-label="Swim categories"><button type="button" class="category-tab tab-active whitespace-nowrap rounded-full border border-[#2d211d] px-4 py-2 text-sm" data-category="all">All Swim</button>
+<button type="button" class="category-tab whitespace-nowrap rounded-full border border-[#ddcdbb] bg-[#fffaf3] px-4 py-2 text-sm" data-category="bikini">Bikinis</button>
+<button type="button" class="category-tab whitespace-nowrap rounded-full border border-[#ddcdbb] bg-[#fffaf3] px-4 py-2 text-sm" data-category="onepiece">One-pieces</button>
+<button type="button" class="category-tab whitespace-nowrap rounded-full border border-[#ddcdbb] bg-[#fffaf3] px-4 py-2 text-sm" data-category="coverup">Cover-ups</button>
+<button type="button" class="category-tab whitespace-nowrap rounded-full border border-[#ddcdbb] bg-[#fffaf3] px-4 py-2 text-sm" data-category="accessory">Accessories</button>
+</div>
+<div class="mb-7 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-[#fffaf3] p-3 soft-shadow">
+<p id="product-count" class="text-sm font-semibold" aria-live="polite">12 pieces</p>
+<div class="flex items-center gap-2"><button id="filter-btn" type="button" class="inline-flex items-center gap-2 rounded-full border border-[#ddcdbb] px-4 py-2 text-sm"><i data-lucide="sliders-horizontal" class="h-4 w-4"></i>Filters</button>
+<label for="sort-select" class="sr-only">Sort products</label>
+<select id="sort-select" class="rounded-full border border-[#ddcdbb] bg-white px-4 py-2 text-sm"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="rating">Top rated</option></select>
+</div>
+</div>
+<div id="product-grid" class="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="bikini" data-price="78" data-rating="4.9">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-1-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><span data-template-id="product-1-badge" class="canva-tag absolute left-3 top-3 rounded-full px-3 py-1 text-[10px] font-bold uppercase"></span><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Soleil Triangle Top" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-1-name" class="canva-text display text-lg"></h3><span data-template-id="product-1-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-1-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<span class="flex gap-1"><i class="swatch bg-[#dd6b52]"></i><i class="swatch bg-[#24647b]"></i></span><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Soleil Triangle Top">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Soleil Triangle Top">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="onepiece" data-price="128" data-rating="4.8">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-2-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><span data-template-id="product-2-badge" class="canva-tag absolute left-3 top-3 rounded-full px-3 py-1 text-[10px] font-bold uppercase"></span><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Terra Plunge One-piece" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-2-name" class="canva-text display text-lg"></h3><span data-template-id="product-2-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-2-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<span class="flex gap-1"><i class="swatch bg-[#a94e39]"></i><i class="swatch bg-[#2d211d]"></i></span><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Terra Plunge One-piece">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Terra Plunge One-piece">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="bikini" data-price="84" data-rating="4.7">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-3-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><span data-template-id="product-3-badge" class="canva-tag absolute left-3 top-3 rounded-full px-3 py-1 text-[10px] font-bold uppercase"></span><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Salt Crochet Set" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-3-name" class="canva-text display text-lg"></h3><span data-template-id="product-3-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-3-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<span class="flex gap-1"><i class="swatch bg-[#f4ecdf]"></i><i class="swatch bg-[#c49b68]"></i></span><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Salt Crochet Set">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Salt Crochet Set">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="coverup" data-price="112" data-rating="4.8">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-4-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><span data-template-id="product-4-badge" class="canva-tag absolute left-3 top-3 rounded-full px-3 py-1 text-[10px] font-bold uppercase"></span><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Dune Linen Shirt" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-4-name" class="canva-text display text-lg"></h3><span data-template-id="product-4-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-4-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<span class="flex gap-1"><i class="swatch bg-[#f4ecdf]"></i><i class="swatch bg-[#24647b]"></i></span><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Dune Linen Shirt">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Dune Linen Shirt">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="bikini" data-price="62" data-rating="4.6">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-5-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Azure Tie Bottom" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-5-name" class="canva-text display text-lg"></h3><span data-template-id="product-5-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-5-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<i class="swatch bg-[#24647b]"></i><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Azure Tie Bottom">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Azure Tie Bottom">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="bikini" data-price="76" data-rating="4.9">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-6-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Sienna Halter Top" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-6-name" class="canva-text display text-lg"></h3><span data-template-id="product-6-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-6-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<i class="swatch bg-[#c49b68]"></i><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Sienna Halter Top">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Sienna Halter Top">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="onepiece" data-price="134" data-rating="4.8">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-7-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Cacao Rib One-piece" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-7-name" class="canva-text display text-lg"></h3><span data-template-id="product-7-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-7-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<i class="swatch bg-[#2d211d]"></i><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Cacao Rib One-piece">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Cacao Rib One-piece">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="accessory" data-price="68" data-rating="4.7">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-8-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Palma Woven Tote" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-8-name" class="canva-text display text-lg"></h3><span data-template-id="product-8-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-8-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<i class="swatch bg-[#c49b68]"></i><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Palma Woven Tote">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Palma Woven Tote">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="bikini" data-price="65" data-rating="4.7">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-9-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Poppy High Waist Bottom" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-9-name" class="canva-text display text-lg"></h3><span data-template-id="product-9-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-9-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<i class="swatch bg-[#dd6b52]"></i><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Poppy High Waist Bottom">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Poppy High Waist Bottom">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="coverup" data-price="145" data-rating="4.9">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-10-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Soleil Kaftan" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-10-name" class="canva-text display text-lg"></h3><span data-template-id="product-10-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-10-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<i class="swatch bg-[#dd6b52]"></i><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Soleil Kaftan">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Soleil Kaftan">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="bikini" data-price="79" data-rating="4.6">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-11-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Pearl Bandeau" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-11-name" class="canva-text display text-lg"></h3><span data-template-id="product-11-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-11-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<i class="swatch bg-[#f4ecdf]"></i><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Pearl Bandeau">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Pearl Bandeau">Quick add</button>
+</div>
+</article>
+<article class="product-card group relative overflow-hidden rounded-2xl bg-[#fffaf3] soft-shadow" data-category="accessory" data-price="54" data-rating="4.8">
+<div class="relative aspect-[.8] overflow-hidden bg-[#e9d6c4]">
+<img data-template-id="product-12-image" class="canva-image product-image h-full w-full object-cover" loading="lazy"><button class="wish-btn absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Save Mare Sunglasses" aria-pressed="false"><i data-lucide="heart" class="h-4 w-4"></i></button>
+</div>
+<div class="p-4">
+<div class="flex justify-between gap-2">
+<h3 data-template-id="product-12-name" class="canva-text display text-lg"></h3><span data-template-id="product-12-price" class="canva-text text-sm font-bold"></span>
+</div>
+<p data-template-id="product-12-rating" class="canva-text mt-1 text-xs text-[#765e52]"></p>
+<div class="mt-3 flex items-center justify-between">
+<i class="swatch bg-[#2d211d]"></i><button class="quick-view text-xs font-bold underline underline-offset-4" data-product="Mare Sunglasses">Quick view</button>
+</div><button class="quick-add mt-4 w-full rounded-full bg-[#2d211d] py-2 text-xs font-bold text-white" data-product="Mare Sunglasses">Quick add</button>
+</div>
+</article>
+</div>
+<p id="empty-state" class="hidden py-14 text-center text-[#765e52]">No pieces match these filters. Try another selection.</p>
+</section>
+<section id="editorial" class="mx-auto max-w-7xl px-4 pb-16 md:px-8">
+<div data-template-id="editorial-panel" class="canva-panel grid overflow-hidden rounded-[2rem] md:grid-cols-2"><img data-template-id="editorial-image" class="canva-image h-80 w-full object-cover md:h-full" loading="lazy">
+<div class="flex flex-col justify-center p-9 md:p-14">
+<p data-template-id="editorial-kicker" class="canva-text text-xs font-bold uppercase tracking-[.2em]"></p>
+<h2 data-template-id="editorial-title" class="canva-text display mt-3 text-4xl leading-tight"></h2>
+<p data-template-id="editorial-copy" class="canva-text mt-4 leading-relaxed"></p><a data-template-id="editorial-cta" href="#products" class="canva-button mt-7 w-fit rounded-full px-6 py-3 text-sm font-bold"></a>
+</div>
+</div>
+</section>
+<section class="mx-auto max-w-7xl px-4 pb-16 md:px-8">
+<div class="mb-5 flex items-end justify-between">
+<div>
+<p data-template-id="recommended-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em]"></p>
+<h2 data-template-id="recommended-title" class="canva-text display mt-2 text-3xl"></h2>
+</div>
+<div class="flex gap-2">
+<button id="carousel-prev" class="rounded-full border border-[#ddcdbb] bg-[#fffaf3] p-2" aria-label="Previous recommendations"><i data-lucide="arrow-left"></i></button><button id="carousel-next" class="rounded-full border border-[#ddcdbb] bg-[#fffaf3] p-2" aria-label="Next recommendations"><i data-lucide="arrow-right"></i></button>
+</div>
+</div>
+<div id="carousel" class="carousel-track flex gap-4 overflow-x-auto pb-4">
+<article class="min-w-[230px] overflow-hidden rounded-2xl bg-[#fffaf3] shadow-lg">
+<img data-template-id="recommended-1-image" class="canva-image h-64 w-full object-cover" loading="lazy">
+<p data-template-id="recommended-1-name" class="canva-text display p-4 text-lg"></p>
+</article>
+<article class="min-w-[230px] overflow-hidden rounded-2xl bg-[#fffaf3] shadow-lg">
+<img data-template-id="recommended-2-image" class="canva-image h-64 w-full object-cover" loading="lazy">
+<p data-template-id="recommended-2-name" class="canva-text display p-4 text-lg"></p>
+</article>
+<article class="min-w-[230px] overflow-hidden rounded-2xl bg-[#fffaf3] shadow-lg">
+<img data-template-id="recommended-3-image" class="canva-image h-64 w-full object-cover" loading="lazy">
+<p data-template-id="recommended-3-name" class="canva-text display p-4 text-lg"></p>
+</article>
+<article class="min-w-[230px] overflow-hidden rounded-2xl bg-[#fffaf3] shadow-lg">
+<img data-template-id="recommended-4-image" class="canva-image h-64 w-full object-cover" loading="lazy">
+<p data-template-id="recommended-4-name" class="canva-text display p-4 text-lg"></p>
+</article>
+</div>
+</section>
+<section class="mx-auto max-w-7xl px-4 pb-12 md:px-8">
+<div data-template-id="fit-panel" class="canva-panel flex flex-col gap-6 rounded-[2rem] p-8 md:flex-row md:items-center md:justify-between">
+<div>
+<h2 data-template-id="fit-title" class="canva-text display text-3xl"></h2>
+<p data-template-id="fit-copy" class="canva-text mt-2 max-w-xl text-sm leading-relaxed"></p>
+</div><a data-template-id="fit-link" href="#size-guide" class="canva-link w-fit rounded-full border border-current px-5 py-3 text-sm font-bold"></a>
+</div>
+</section>
+<section class="border-y border-[#ddcdbb] bg-[#fffaf3] py-10">
+<div class="mx-auto max-w-4xl px-4 text-center">
+<p data-template-id="review-kicker" class="canva-text text-xs font-bold uppercase tracking-[.2em]"></p>
+<blockquote data-template-id="review-quote" class="canva-text display mx-auto mt-4 text-2xl leading-relaxed md:text-3xl"></blockquote>
+<p data-template-id="review-author" class="canva-text mt-4 text-sm font-bold"></p>
+</div>
+</section>
+<section class="mx-auto max-w-7xl px-4 py-14 md:px-8">
+<div data-template-id="signup-panel" class="canva-panel rounded-[2rem] p-8 text-center md:p-12">
+<h2 data-template-id="signup-title" class="canva-text display text-4xl"></h2>
+<p data-template-id="signup-copy" class="canva-text mx-auto mt-3 max-w-lg"></p>
+<form id="signup-form" class="mx-auto mt-7 flex max-w-md flex-col gap-3 sm:flex-row" novalidate>
+<label for="email" class="sr-only">Email address</label><input id="email" type="email" class="min-w-0 flex-1 rounded-full border border-[#ddcdbb] bg-white px-5 py-3" placeholder="Email address"><button data-template-id="signup-button" class="canva-button rounded-full px-6 py-3 font-bold" type="submit"></button>
+</form>
+<p id="signup-feedback" class="mt-3 text-sm" aria-live="polite"></p>
+</div>
+</section>
+</main>
+<footer id="footer" data-template-id="footer-panel" class="canva-footer px-4 pt-12 md:px-8">
+<div class="mx-auto grid max-w-7xl gap-10 pb-10 md:grid-cols-4">
+<div>
+<p data-template-id="footer-wordmark" class="canva-text display text-3xl"></p>
+<p data-template-id="footer-tagline" class="canva-text mt-3 text-sm leading-relaxed"></p>
+</div>
+<div>
+<h2 data-template-id="footer-shop-heading" class="canva-text text-sm font-bold uppercase tracking-wider"></h2>
+<div class="mt-4 grid gap-2 text-sm">
+<a href="#products">Swim</a><a href="#products">New arrivals</a><a href="#editorial">Resort wear</a>
+</div>
+</div>
+<div>
+<h2 data-template-id="footer-care-heading" class="canva-text text-sm font-bold uppercase tracking-wider"></h2>
+<div class="mt-4 grid gap-2 text-sm">
+<a href="#size-guide">Fit guide</a><a href="#footer">Shipping &amp; returns</a><a href="#footer">Contact</a>
+</div>
+</div>
+<div>
+<h2 data-template-id="footer-social-heading" class="canva-text text-sm font-bold uppercase tracking-wider"></h2>
+<div class="mt-4 flex gap-3">
+<a href="#footer" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#footer" aria-label="Pinterest"><i data-lucide="pin"></i></a><a href="#footer" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+</div>
+</div>
+</div>
+<div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 border-t border-white/20 py-5 text-xs md:flex-row">
+<p data-template-id="copyright" class="canva-text"></p>
+<p data-template-id="payment-badges" class="canva-text"></p>
+</div>
+</footer>
+<aside id="filter-drawer" class="filter-drawer fixed inset-y-0 left-0 z-50 w-full max-w-sm bg-[#fffaf3] p-6 shadow-2xl" aria-label="Product filters" aria-hidden="true">
+<div class="flex items-center justify-between">
+<h2 class="display text-3xl">Filters</h2><button class="close-filter rounded-full p-2" aria-label="Close filters"><i data-lucide="x"></i></button>
+</div>
+<div class="mt-8 grid gap-7">
+<fieldset>
+<legend class="font-bold">Price range</legend>
+<div class="mt-3 flex gap-2">
+<label class="text-sm">Min <input id="min-price" type="number" min="0" placeholder="0" class="ml-1 w-20 rounded border border-[#ddcdbb] p-2"></label><label class="text-sm">Max <input id="max-price" type="number" min="0" placeholder="150" class="ml-1 w-20 rounded border border-[#ddcdbb] p-2"></label>
+</div>
+</fieldset>
+<fieldset>
+<legend class="font-bold">Size</legend>
+<div class="mt-3 flex gap-2">
+<button type="button" class="size-filter rounded-full border border-[#ddcdbb] px-3 py-1 text-sm">XS</button><button type="button" class="size-filter rounded-full border border-[#ddcdbb] px-3 py-1 text-sm">S</button><button type="button" class="size-filter rounded-full border border-[#ddcdbb] px-3 py-1 text-sm">M</button><button type="button" class="size-filter rounded-full border border-[#ddcdbb] px-3 py-1 text-sm">L</button>
+</div>
+</fieldset>
+<fieldset>
+<legend class="font-bold">Colour</legend>
+<div class="mt-3 flex gap-3">
+<button class="color-filter swatch bg-[#dd6b52]" data-color="coral" aria-label="Coral"></button><button class="color-filter swatch bg-[#24647b]" data-color="blue" aria-label="Ocean blue"></button><button class="color-filter swatch bg-[#f4ecdf]" data-color="ivory" aria-label="Ivory"></button><button class="color-filter swatch bg-[#2d211d]" data-color="espresso" aria-label="Espresso"></button>
+</div>
+</fieldset><label class="flex items-center gap-2 text-sm"><input id="availability-filter" type="checkbox"> In stock only</label><button id="apply-filters" type="button" class="rounded-full bg-[#2d211d] px-5 py-3 font-bold text-white">Apply filters</button>
+</div>
+</aside>
+<aside id="cart-drawer" class="drawer fixed inset-y-0 right-0 z-50 flex w-full max-w-md flex-col bg-[#fffaf3] p-6 shadow-2xl" aria-label="Shopping cart" aria-hidden="true">
+<div class="flex items-center justify-between">
+<h2 class="display text-3xl">Your bag</h2><button id="close-cart" class="rounded-full p-2" aria-label="Close cart"><i data-lucide="x"></i></button>
+</div>
+<div id="cart-items" class="flex-1 py-7 text-sm text-[#765e52]"> Your bag is ready for something beautiful. </div><button type="button" class="rounded-full bg-[#2d211d] py-3 font-bold text-white">Checkout</button>
+</aside>
+<div id="quick-modal" class="modal fixed inset-0 z-[60] grid place-items-center bg-[#2d211d]/60 p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+<div class="relative w-full max-w-md rounded-[2rem] bg-[#fffaf3] p-8 shadow-2xl">
+<button id="close-modal" class="absolute right-5 top-5 rounded-full p-2" aria-label="Close quick view"><i data-lucide="x"></i></button>
+<p class="text-xs font-bold uppercase tracking-[.2em] text-[#a94e39]">Quick view</p>
+<h2 id="modal-title" class="display mt-3 text-4xl">Product</h2>
+<p class="mt-4 leading-relaxed text-[#765e52]">Thoughtfully designed for sun-soaked days, with a flexible fit and soft hand feel.</p><button id="modal-add" class="mt-7 w-full rounded-full bg-[#2d211d] py-3 font-bold text-white">Add to bag</button>
+</div>
+</div>
+<div id="toast" class="toast fixed bottom-5 left-1/2 z-[70] -translate-x-1/2 rounded-full bg-[#24647b] px-5 py-3 text-sm font-bold text-white" aria-live="polite"></div>
+</div>
+</body>
+</html>
+<script>
+  document.addEventListener('DOMContentLoaded',()=>{
+    lucide.createIcons();
+    let category='all',cart=0,currentProduct='';
+    const cards=[...document.querySelectorAll('.product-card')], count=document.getElementById('product-count'), empty=document.getElementById('empty-state');
+    const toast=(message)=>{const t=document.getElementById('toast');t.textContent=message;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)};
+    function renderProducts(){
+      const min=Number(document.getElementById('min-price').value)||0,max=Number(document.getElementById('max-price').value)||Infinity;
+      let shown=0;
+      cards.forEach(card=>{const match=(category==='all'||card.dataset.category===category)&&Number(card.dataset.price)>=min&&Number(card.dataset.price)<=max;card.classList.toggle('hide-product',!match);if(match)shown++});
+      count.textContent=shown+' '+(shown===1?'piece':'pieces'); empty.classList.toggle('hidden',shown!==0);
+    }
+    document.querySelectorAll('.category-tab').forEach(tab=>tab.addEventListener('click',()=>{category=tab.dataset.category;document.querySelectorAll('.category-tab').forEach(t=>t.classList.remove('tab-active'));tab.classList.add('tab-active');renderProducts()}));
+    document.getElementById('sort-select').addEventListener('change',e=>{const grid=document.getElementById('product-grid'), mode=e.target.value;cards.sort((a,b)=>mode==='low'?a.dataset.price-b.dataset.price:mode==='high'?b.dataset.price-a.dataset.price:mode==='rating'?b.dataset.rating-a.dataset.rating:0).forEach(c=>grid.appendChild(c))});
+    document.querySelectorAll('.wish-btn').forEach(btn=>btn.addEventListener('click',()=>{const active=btn.getAttribute('aria-pressed')==='true';btn.setAttribute('aria-pressed',String(!active));btn.classList.toggle('bg-[#dd6b52]',!active);btn.classList.toggle('text-white',!active);toast(active?'Removed from wishlist':'Saved to wishlist')}));
+    function addToCart(name){cart++;document.getElementById('cart-count').textContent=cart;document.getElementById('cart-items').innerHTML='<div class="rounded-2xl border border-[#ddcdbb] bg-white p-4"><strong>'+name+'</strong><p class="mt-1 text-xs">Added to your bag · Select size at checkout</p></div>';toast(name+' added to bag')}
+    document.querySelectorAll('.quick-add').forEach(btn=>btn.addEventListener('click',()=>addToCart(btn.dataset.product)));
+    document.querySelectorAll('.quick-view').forEach(btn=>btn.addEventListener('click',()=>{currentProduct=btn.dataset.product;document.getElementById('modal-title').textContent=currentProduct;document.getElementById('quick-modal').classList.add('open');document.getElementById('close-modal').focus()}));
+    document.getElementById('modal-add').addEventListener('click',()=>{addToCart(currentProduct);document.getElementById('quick-modal').classList.remove('open')});
+    const modal=document.getElementById('quick-modal');document.getElementById('close-modal').addEventListener('click',()=>modal.classList.remove</script>

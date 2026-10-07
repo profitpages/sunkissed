@@ -1,0 +1,80 @@
+{%- comment -%}
+  Sun hero — Canva home: a full-bleed photograph under a warm left-to-right shade, a soft coral orb, and an
+  arch-topped cutout photo that floats over the bottom edge. Eyebrow, serif title, text and a pill button sit left.
+{%- endcomment -%}
+{{ 'section-sunkissed.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign htag = 'h2'
+  assign eager = false
+  if section.index == 1
+    assign htag = 'h1'
+    assign eager = true
+  endif
+-%}
+<section class="sunhero color-{{ s.color_scheme }}{% if s.rounded %} sunhero--inset page-width{% endif %}" style="--sunhero-h: {{ s.min_height }}px; --sunhero-shade: {{ s.overlay | divided_by: 100.0 }};">
+  <div class="sunhero__frame">
+    <div class="sunhero__media">
+      {%- if s.image != blank -%}
+        {%- render 'responsive-image', image: s.image, max: 2400, sizes: '100vw', class: 'sunhero__img', eager: eager -%}
+        {%- if s.mobile_image != blank -%}{%- render 'responsive-image', image: s.mobile_image, max: 1100, sizes: '100vw', class: 'sunhero__img sunhero__img--mob', eager: eager -%}{%- endif -%}
+      {%- else -%}
+        <div class="art-fallback sunhero__img">{%- render 'cosmetic-art', name: 'hero', tone: 'dark' -%}</div>
+      {%- endif -%}
+    </div>
+    {%- if s.show_orb -%}<span class="sunhero__orb" aria-hidden="true"></span>{%- endif -%}
+    <div class="sunhero__copy hero--rise">
+      {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+      {%- if s.heading != blank -%}<{{ htag }} class="display sunhero__title">{{ s.heading | escape }}</{{ htag }}>{%- endif -%}
+      {%- if s.text != blank -%}<div class="sunhero__text rte">{{ s.text }}</div>{%- endif -%}
+      {%- if s.button_label != blank or s.button2_label != blank -%}
+        <div class="btn-row">
+          {%- if s.button_label != blank -%}
+            <a class="btn btn--accent sunhero__btn" href="{{ s.button_link | default: routes.all_products_collection_url }}">
+              <span>{{ s.button_label | escape }}</span>{% render 'icon', name: 'arrow-up-right', size: 16 %}
+            </a>
+          {%- endif -%}
+          {%- if s.button2_label != blank -%}<a class="btn btn--ghost-light" href="{{ s.button2_link | default: routes.all_products_collection_url }}">{{ s.button2_label | escape }}</a>{%- endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+    {%- if s.show_cutout -%}
+      <div class="sunhero__cutout{% if s.float %} is-floating{% endif %}" aria-hidden="true">
+        {%- if s.cutout_image != blank -%}
+          {%- render 'responsive-image', image: s.cutout_image, max: 800, sizes: '(min-width: 750px) 400px, 190px', class: 'sunhero__cutout-img' -%}
+        {%- else -%}
+          <div class="art-fallback sunhero__cutout-img">{%- render 'cosmetic-art', name: 'dress' -%}</div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Sun hero",
+  "class": "section-sun-hero",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Background image" },
+    { "type": "image_picker", "id": "mobile_image", "label": "Mobile image (optional)" },
+    { "type": "range", "id": "min_height", "label": "Height (desktop)", "min": 480, "max": 900, "step": 20, "unit": "px", "default": 680 },
+    { "type": "range", "id": "overlay", "label": "Shade strength", "min": 0, "max": 100, "step": 5, "unit": "%", "default": 75 },
+    { "type": "checkbox", "id": "rounded", "label": "Rounded panel inside the page width", "default": false },
+    { "type": "checkbox", "id": "show_orb", "label": "Show sun orb", "default": true },
+    { "type": "header", "content": "Floating cutout" },
+    { "type": "checkbox", "id": "show_cutout", "label": "Show arched cutout photo", "default": true },
+    { "type": "image_picker", "id": "cutout_image", "label": "Cutout image", "info": "A product or detail shot. Hidden on very small screens if space is tight." },
+    { "type": "checkbox", "id": "float", "label": "Gentle float animation", "default": true },
+    { "type": "header", "content": "Copy" },
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "High summer 2026" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Sun-kissed essentials, made to move" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Thoughtful swim, seamless layers, and sun-ready pieces designed for every shade of escape.</p>" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop Swim" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "text", "id": "button2_label", "label": "Second button label" },
+    { "type": "url", "id": "button2_link", "label": "Second button link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-6" }
+  ],
+  "presets": [{ "name": "Sun hero" }]
+}
+{% endschema %}

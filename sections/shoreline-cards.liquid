@@ -1,0 +1,74 @@
+{%- comment -%}
+  Shoreline cards — Canva home "Made for the shoreline": tall rounded collection cards with the title over a soft
+  bottom shade and a "Shop now →" line. The middle card can sit higher (staggered). One column on phones.
+{%- endcomment -%}
+{{ 'section-sunkissed.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- assign head_link = s.link_url | default: routes.collections_url -%}
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, link_label: s.link_label, link: head_link, align: 'left' -%}
+    <div class="shore{% if s.stagger %} shore--stagger{% endif %}" style="--shore-h: {{ s.card_height }}px; --shore-n: {{ section.blocks.size | at_most: 4 | at_least: 1 }};">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign b = block.settings
+          assign c = b.collection
+          assign title = b.title | default: c.title
+          assign url = b.link | default: c.url | default: routes.all_products_collection_url
+          assign img = b.image | default: c.featured_image
+        -%}
+        <a class="shore__card" href="{{ url }}" {{ block.shopify_attributes }} data-reveal>
+          {%- if img != blank -%}
+            {%- render 'responsive-image', image: img, max: 1000, sizes: '(min-width: 990px) 33vw, (min-width: 750px) 50vw, 100vw', class: 'shore__img' -%}
+          {%- else -%}
+            {%- cycle 'top', 'dress', 'bottom', 'bag' as art -%}
+            <div class="art-fallback shore__img">{%- render 'cosmetic-art', name: art -%}</div>
+          {%- endif -%}
+          <span class="shore__copy">
+            <span class="display shore__title">{{ title | escape }}</span>
+            {%- if s.cta != blank -%}<span class="shore__cta">{{ s.cta | escape }} <span aria-hidden="true">→</span></span>{%- endif -%}
+          </span>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Shoreline cards",
+  "class": "section-shoreline-cards",
+  "max_blocks": 4,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Meet your new ritual" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Made for the shoreline" },
+    { "type": "text", "id": "link_label", "label": "Link label", "default": "Explore all" },
+    { "type": "url", "id": "link_url", "label": "Link" },
+    { "type": "text", "id": "cta", "label": "Card call to action", "default": "Shop now" },
+    { "type": "range", "id": "card_height", "label": "Card height", "min": 300, "max": 600, "step": 20, "unit": "px", "default": 420 },
+    { "type": "checkbox", "id": "stagger", "label": "Raise the middle card", "default": true },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "collection", "name": "Collection",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the collection image." },
+        { "type": "text", "id": "title", "label": "Title", "info": "Defaults to the collection title." },
+        { "type": "url", "id": "link", "label": "Custom link" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Shoreline cards",
+      "blocks": [
+        { "type": "collection", "settings": { "title": "Bikinis" } },
+        { "type": "collection", "settings": { "title": "One-pieces" } },
+        { "type": "collection", "settings": { "title": "Panties" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

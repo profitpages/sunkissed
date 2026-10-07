@@ -1,0 +1,361 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {
+        "show_breadcrumb": true,
+        "sticky_bar": true,
+        "thumbs_position": "left",
+        "lifestyle_first": false,
+        "show_badge": false,
+        "show_wishlist": false,
+        "enable_zoom": true,
+        "zoom_hint": "",
+        "stage_chip": "New season",
+        "show_float": true
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "source": "collection"
+          }
+        },
+        "title_2": {
+          "type": "title",
+          "settings": {}
+        },
+        "description_3": {
+          "type": "description",
+          "settings": {
+            "words": 30
+          }
+        },
+        "rating_4": {
+          "type": "rating",
+          "settings": {}
+        },
+        "divider_5": {
+          "type": "divider",
+          "settings": {}
+        },
+        "price_6": {
+          "type": "price",
+          "settings": {
+            "show_stock": false,
+            "show_rating": false
+          }
+        },
+        "variant_picker_7": {
+          "type": "variant_picker",
+          "settings": {
+            "label_prefix": "Select your",
+            "size_guide_option": "Size",
+            "size_guide_label": "Size guide",
+            "size_guide_title": "Size guide",
+            "size_guide_text": "<p>Measure softly over bare skin or a thin layer, then match the closest row. Between sizes? Choose the larger for more coverage.</p><ul><li>XS — bust 78–81 cm · waist 60–63 cm · hip 86–89 cm</li><li>S — bust 82–86 cm · waist 64–68 cm · hip 90–94 cm</li><li>M — bust 87–91 cm · waist 69–73 cm · hip 95–99 cm</li><li>L — bust 92–97 cm · waist 74–79 cm · hip 100–105 cm</li><li>XL — bust 98–104 cm · waist 80–86 cm · hip 106–112 cm</li></ul>"
+          }
+        },
+        "fit_note_8": {
+          "type": "fit_note",
+          "settings": {
+            "text": "True to size with adjustable ties. If you are between sizes, choose the larger."
+          }
+        },
+        "buy_buttons_9": {
+          "type": "buy_buttons",
+          "settings": {
+            "inline_qty": true,
+            "show_buy_now": true,
+            "show_wishlist": false
+          }
+        },
+        "inventory_10": {
+          "type": "inventory",
+          "settings": {
+            "show_in_stock": false,
+            "in_stock_text": "",
+            "threshold": 5
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "title_2",
+        "description_3",
+        "rating_4",
+        "divider_5",
+        "price_6",
+        "variant_picker_7",
+        "fit_note_8",
+        "buy_buttons_9",
+        "inventory_10"
+      ]
+    },
+    "benefits": {
+      "type": "trust-bar",
+      "settings": {
+        "show_icons": true,
+        "caps": false,
+        "full_width": true,
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Removable soft cups",
+            "text": ""
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "icon": "ties",
+            "title": "Fully adjustable straps",
+            "text": ""
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "icon": "leaf",
+            "title": "Recycled fabric",
+            "text": ""
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "icon": "waves",
+            "title": "Chlorine-resistant finish",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4"
+      ]
+    },
+    "details": {
+      "type": "product-details",
+      "settings": {
+        "kicker": "The finer details",
+        "heading": "Built for the long swim",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "heading": "Description",
+            "source": "description",
+            "content": "",
+            "open": true
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "heading": "Fit & sizing",
+            "source": "custom",
+            "content": "<p>Moderate coverage with adjustable ties. If you prefer more coverage through the bust, choose the larger of two sizes.</p>",
+            "open": false
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "heading": "Materials",
+            "source": "materials",
+            "content": "<p>Fabric composition is listed on the care label.</p>",
+            "open": false
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "heading": "Care",
+            "source": "care",
+            "content": "<p>Rinse after saltwater or chlorine, hand wash cool with gentle detergent, and dry flat in shade.</p>",
+            "open": false
+          }
+        },
+        "row_5": {
+          "type": "row",
+          "settings": {
+            "heading": "Shipping & returns",
+            "source": "custom",
+            "content": "<p>Orders ship within 1–2 business days. Unworn items with hygiene liners intact may be returned within 30 days of delivery.</p>",
+            "open": false
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4",
+        "row_5"
+      ]
+    },
+    "pairing": {
+      "type": "frequently-bought",
+      "settings": {
+        "kicker": "Wear it with",
+        "heading": "A little extra sun",
+        "color_scheme": "scheme-5"
+      }
+    },
+    "reviews": {
+      "type": "reviews",
+      "settings": {
+        "kicker": "From the shoreline",
+        "heading": "Loved in the light",
+        "write_label": "Write a review",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "materials": {
+      "type": "material-story",
+      "settings": {},
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "78%",
+            "label": "recycled nylon shell"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "UPF 50+",
+            "label": "sun-smart fabric protection"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2"
+      ]
+    },
+    "size_finder": {
+      "type": "size-finder",
+      "settings": {
+        "kicker": "Feel-good fit",
+        "heading": "Which size am I?",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "size_1": {
+          "type": "size",
+          "settings": {
+            "size": "XS",
+            "bust": 80,
+            "waist": 62,
+            "hip": 88
+          }
+        },
+        "size_2": {
+          "type": "size",
+          "settings": {
+            "size": "S",
+            "bust": 84,
+            "waist": 66,
+            "hip": 92
+          }
+        },
+        "size_3": {
+          "type": "size",
+          "settings": {
+            "size": "M",
+            "bust": 88,
+            "waist": 70,
+            "hip": 96
+          }
+        },
+        "size_4": {
+          "type": "size",
+          "settings": {
+            "size": "L",
+            "bust": 94,
+            "waist": 76,
+            "hip": 102
+          }
+        },
+        "size_5": {
+          "type": "size",
+          "settings": {
+            "size": "XL",
+            "bust": 100,
+            "waist": 82,
+            "hip": 108
+          }
+        }
+      },
+      "block_order": [
+        "size_1",
+        "size_2",
+        "size_3",
+        "size_4",
+        "size_5"
+      ]
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "intent": "related",
+        "kicker": "Continue the story",
+        "heading": "More to meet the tide",
+        "limit": 8,
+        "columns": 4,
+        "layout": "carousel",
+        "card_style": "boxed",
+        "image_ratio": "portrait",
+        "card_button": "solid",
+        "show_quick_add": true,
+        "color_scheme": "scheme-2"
+      }
+    },
+    "recent": {
+      "type": "recently-viewed",
+      "settings": {
+        "kicker": "",
+        "heading": "Recently viewed",
+        "link_label": "",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "center",
+        "field_style": "box",
+        "kicker": "",
+        "heading": "A note from the coast",
+        "text": "<p>New drops, faraway places, and a little sun in your inbox — occasionally, and always beautifully.</p>",
+        "placeholder": "Your email address",
+        "button_label": "Join the list",
+        "consent": "",
+        "color_scheme": "scheme-7"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "benefits",
+    "details",
+    "pairing",
+    "reviews",
+    "materials",
+    "size_finder",
+    "recommendations",
+    "recent",
+    "newsletter"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "current": {
+    "logo_width": 150,
+    "wordmark_style": "plain",
+    "wordmark_font": "heading",
+    "type_heading_font": "fraunces_n4",
+    "type_body_font": "work_sans_n4",
+    "heading_scale": 100,
+    "body_scale": 100,
+    "title_case": "none",
+    "heading_case": "uppercase",
+    "page_width": 1280,
+    "section_spacing": 88,
+    "radius_card": 24,
+    "radius_image": 24,
+    "radius_button": 40,
+    "button_weight": "700",
+    "animations_enable": true,
+    "reveal_enable": true,
+    "parallax_enable": true,
+    "depth": 4,
+    "shadow_intensity": 70,
+    "decor_enable": false,
+    "float_enable": false,
+    "grain_enable": false,
+    "slab_offset": 8,
+    "card_style": "boxed",
+    "card_ratio": "portrait",
+    "card_quick_add": "below",
+    "card_button": "solid",
+    "card_show_type": false,
+    "card_show_rating": true,
+    "free_shipping_threshold": 120,
+    "cart_reassurance": "Free shipping over $120 · 30-day try-on returns",
+    "cart_gift_label": "This order is a gift",
+    "color_action": "#b9573f",
+    "color_action_label": "#fffaf2",
+    "color_accent_button": "#e96f58",
+    "color_accent_button_label": "#fffaf2",
+    "color_linen": "#f1dfc8",
+    "color_blush": "#fde3dc",
+    "color_champagne": "#e9d6c4",
+    "color_stars": "#e96f58",
+    "color_sale": "#b9573f",
+    "color_sale_text": "#fffaf2",
+    "color_badge_new": "#1f6074",
+    "color_low_stock": "#b9573f",
+    "search_suggestions": "Bikinis, One-pieces, Cover-ups, Seamless briefs",
+    "swatch_enable": true,
+    "swatch_map": "Coral: #e96f58\nCoral Glow: #e96f58\nTerracotta: #b9573f\nTerra: #b9573f\nOcean: #1f6074\nOcean Blue: #24647b\nAzure: #3b86a0\nEspresso: #2d1d1a\nCacao: #5b3a2e\nSand: #e9d6c4\nIvory: #f4ecdf\nShell: #f6e3d8\nSienna: #c49b68\nMist: #dcebed\nSage: #a5b49e\nBlack: #1d1a1a\nWhite: #ffffff",
+    "social_instagram": "https://instagram.com",
+    "social_pinterest": "https://pinterest.com",
+    "social_tiktok": "https://tiktok.com",
+    "color_schemes": {
+      "scheme-1": {
+        "settings": {
+          "background": "#fffaf2",
+          "text": "#2d1d1a",
+          "muted": "#765e52",
+          "accent": "#b9573f",
+          "card": "#fffdf8",
+          "border": "#dccbbb",
+          "button": "#2d1d1a",
+          "button_label": "#fffaf2",
+          "secondary_button_label": "#2d1d1a",
+          "shadow": "#4b2d1f",
+          "background_gradient": ""
+        }
+      },
+      "scheme-2": {
+        "settings": {
+          "background": "#f1dfc8",
+          "text": "#2d1d1a",
+          "muted": "#6b5246",
+          "accent": "#b9573f",
+          "card": "#fffaf2",
+          "border": "#dcc4a6",
+          "button": "#2d1d1a",
+          "button_label": "#fffaf2",
+          "secondary_button_label": "#2d1d1a",
+          "shadow": "#4b2d1f",
+          "background_gradient": ""
+        }
+      },
+      "scheme-3": {
+        "settings": {
+          "background": "#dcebed",
+          "text": "#2d1d1a",
+          "muted": "#4f5f61",
+          "accent": "#1f6074",
+          "card": "#fffaf2",
+          "border": "#bfd5d8",
+          "button": "#2d1d1a",
+          "button_label": "#fffaf2",
+          "secondary_button_label": "#2d1d1a",
+          "shadow": "#1d3a42",
+          "background_gradient": ""
+        }
+      },
+      "scheme-4": {
+        "settings": {
+          "background": "#b9573f",
+          "text": "#fffaf2",
+          "muted": "#f6dccf",
+          "accent": "#f1dfc8",
+          "card": "#c4664f",
+          "border": "#cf7d67",
+          "button": "#fffaf2",
+          "button_label": "#2d1d1a",
+          "secondary_button_label": "#fffaf2",
+          "shadow": "#2d1209",
+          "background_gradient": ""
+        }
+      },
+      "scheme-5": {
+        "settings": {
+          "background": "#1f6074",
+          "text": "#fffaf2",
+          "muted": "#d6e7ea",
+          "accent": "#f3a08e",
+          "card": "#2a6f84",
+          "border": "#3c7f92",
+          "button": "#e96f58",
+          "button_label": "#fffaf2",
+          "secondary_button_label": "#fffaf2",
+          "shadow": "#0a2830",
+          "background_gradient": ""
+        }
+      },
+      "scheme-6": {
+        "settings": {
+          "background": "#2d1d1a",
+          "text": "#fffaf2",
+          "muted": "#e9d6c4",
+          "accent": "#f3a08e",
+          "card": "#3a2723",
+          "border": "#4d3833",
+          "button": "#e96f58",
+          "button_label": "#fffaf2",
+          "secondary_button_label": "#fffaf2",
+          "shadow": "#000000",
+          "background_gradient": ""
+        }
+      },
+      "scheme-7": {
+        "settings": {
+          "background": "#e96f58",
+          "text": "#fffaf2",
+          "muted": "#fde3dc",
+          "accent": "#2d1d1a",
+          "card": "#ec7f6a",
+          "border": "#f09783",
+          "button": "#2d1d1a",
+          "button_label": "#fffaf2",
+          "secondary_button_label": "#fffaf2",
+          "shadow": "#4a1a10",
+          "background_gradient": ""
+        }
+      },
+      "scheme-8": {
+        "settings": {
+          "background": "#f6eee2",
+          "text": "#2d1d1a",
+          "muted": "#765e52",
+          "accent": "#a94e39",
+          "card": "#fffaf3",
+          "border": "#ddcdbb",
+          "button": "#2d1d1a",
+          "button_label": "#fffaf3",
+          "secondary_button_label": "#2d1d1a",
+          "shadow": "#4b2d1f",
+          "background_gradient": ""
+        }
+      }
+    }
+  }
+}

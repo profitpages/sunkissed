@@ -1,0 +1,50 @@
+{%- comment -%}
+  Slab story — Canva home "Less fuss. More salt on your skin.": a rounded photo resting on a solid coral slab that
+  peeks out top-left, beside an eyebrow, serif heading, text and an underlined link.
+{%- endcomment -%}
+{{ 'section-sunkissed.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    <div class="slab slab--img-{{ s.image_side }}" style="--slab-tone: {{ s.slab_color }}; --slab-h: {{ s.image_height }}px;">
+      <div class="slab__media" data-reveal>
+        <span class="slab__block" aria-hidden="true"></span>
+        {%- if s.image != blank -%}
+          {%- render 'responsive-image', image: s.image, max: 1400, sizes: '(min-width: 750px) 50vw, 100vw', class: 'slab__img' -%}
+        {%- else -%}
+          <div class="art-fallback slab__img">{%- render 'cosmetic-art', name: 'story' -%}</div>
+        {%- endif -%}
+      </div>
+      <div class="slab__copy">
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="slab__text rte">{{ s.text }}</div>{%- endif -%}
+        {%- if s.link_label != blank -%}<a class="slab__link" href="{{ s.link_url | default: routes.all_products_collection_url }}">{{ s.link_label | escape }}</a>{%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Slab story",
+  "class": "section-slab-story",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    {
+      "type": "select", "id": "image_side", "label": "Image position",
+      "options": [{ "value": "left", "label": "Left" }, { "value": "right", "label": "Right" }],
+      "default": "left"
+    },
+    { "type": "range", "id": "image_height", "label": "Image height", "min": 320, "max": 640, "step": 20, "unit": "px", "default": 480 },
+    { "type": "color", "id": "slab_color", "label": "Slab color", "default": "#e96f58" },
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "The Sunkissed mood" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Less fuss. More salt on your skin." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>We make sun-ready layers for slow starts, long swims, and last-light dinners. Every cut is considered for a confident, effortless fit.</p>" },
+    { "type": "text", "id": "link_label", "label": "Link label", "default": "Discover our fit philosophy" },
+    { "type": "url", "id": "link_url", "label": "Link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "Slab story" }]
+}
+{% endschema %}

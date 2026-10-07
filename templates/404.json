@@ -1,0 +1,25 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-404",
+      "settings": {}
+    },
+    "best": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "While you're here",
+        "heading": "Best Sellers",
+        "heading_align": "left",
+        "link_label": "",
+        "card_style": "boxed",
+        "image_ratio": "portrait",
+        "limit": 4,
+        "columns": 4
+      }
+    }
+  },
+  "order": [
+    "main",
+    "best"
+  ]
+}

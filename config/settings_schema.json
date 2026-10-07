@@ -1,0 +1,850 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Sunkissed",
+    "theme_version": "1.0.0",
+    "theme_author": "Profit Pages",
+    "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com/manual/online-store/themes"
+  },
+  {
+    "name": "Getting started",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Welcome to Sunkissed. These steps make your store match the demo:"
+      },
+      {
+        "type": "header",
+        "content": "1. Menus"
+      },
+      {
+        "type": "paragraph",
+        "content": "Online Store › Navigation: build a Main menu (Shop, Furniture, Decor, Lighting, Collections). A third menu level turns a dropdown into a mega menu; collection links show their image. Add footer menus for Shop, Rooms, About and Help."
+      },
+      {
+        "type": "header",
+        "content": "2. Product details"
+      },
+      {
+        "type": "paragraph",
+        "content": "Settings › Custom data › Products: add the optional metafields listed in the README (dimensions, materials, care, room, style, lead time, white-glove). Empty fields hide automatically."
+      },
+      {
+        "type": "header",
+        "content": "3. Filters"
+      },
+      {
+        "type": "paragraph",
+        "content": "Install Shopify Search & Discovery and add filters for price, material, colour, room, style and availability. Set complementary products to power 'Complete the look'."
+      },
+      {
+        "type": "header",
+        "content": "4. Reviews"
+      },
+      {
+        "type": "paragraph",
+        "content": "Install a reviews app (Judge.me, Okendo, Shopify Product Reviews…). Ratings appear on cards automatically; add the app block to the Reviews section."
+      }
+    ]
+  },
+  {
+    "name": "Logo & favicon",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Logo",
+        "info": "Leave empty to show your store name as a wordmark."
+      },
+      {
+        "type": "range",
+        "id": "logo_width",
+        "min": 60,
+        "max": 260,
+        "step": 5,
+        "unit": "px",
+        "label": "Logo width",
+        "default": 150
+      },
+      {
+        "type": "image_picker",
+        "id": "logo_inverse",
+        "label": "Logo on dark backgrounds",
+        "info": "Used in dark color schemes, e.g. a dark footer."
+      },
+      {
+        "type": "select",
+        "id": "wordmark_style",
+        "label": "Wordmark style (when no logo)",
+        "options": [
+          {
+            "value": "spaced",
+            "label": "Uppercase, letter-spaced"
+          },
+          {
+            "value": "plain",
+            "label": "As typed"
+          }
+        ],
+        "default": "plain"
+      },
+      {
+        "type": "select",
+        "id": "wordmark_font",
+        "label": "Wordmark font",
+        "options": [
+          {
+            "value": "heading",
+            "label": "Heading (serif)"
+          },
+          {
+            "value": "body",
+            "label": "Body (sans)"
+          }
+        ],
+        "default": "heading"
+      },
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon",
+        "info": "32 × 32px .png"
+      }
+    ]
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "type": "color_scheme_group",
+        "id": "color_schemes",
+        "definition": [
+          {
+            "type": "color",
+            "id": "background",
+            "label": "Background",
+            "default": "#fffaf2"
+          },
+          {
+            "type": "color_background",
+            "id": "background_gradient",
+            "label": "Background gradient",
+            "info": "Overrides the background color when set."
+          },
+          {
+            "type": "color",
+            "id": "text",
+            "label": "Text",
+            "default": "#2d1d1a"
+          },
+          {
+            "type": "color",
+            "id": "muted",
+            "label": "Secondary text",
+            "default": "#765e52"
+          },
+          {
+            "type": "color",
+            "id": "accent",
+            "label": "Secondary accent (eyebrows, New badge)",
+            "default": "#b9573f"
+          },
+          {
+            "type": "color",
+            "id": "card",
+            "label": "Card surface",
+            "default": "#fffdf8"
+          },
+          {
+            "type": "color",
+            "id": "border",
+            "label": "Borders",
+            "default": "#dccbbb"
+          },
+          {
+            "type": "color",
+            "id": "button",
+            "label": "Solid button",
+            "default": "#2d1d1a"
+          },
+          {
+            "type": "color",
+            "id": "button_label",
+            "label": "Solid button label",
+            "default": "#fffaf2"
+          },
+          {
+            "type": "color",
+            "id": "secondary_button_label",
+            "label": "Outline button",
+            "default": "#2d1d1a"
+          },
+          {
+            "type": "color",
+            "id": "shadow",
+            "label": "Shadow tint",
+            "default": "#4b2d1f"
+          }
+        ],
+        "role": {
+          "text": "text",
+          "background": {
+            "solid": "background",
+            "gradient": "background_gradient"
+          },
+          "links": "secondary_button_label",
+          "icons": "text",
+          "primary_button": "button",
+          "on_primary_button": "button_label",
+          "primary_button_border": "button",
+          "secondary_button": "background",
+          "on_secondary_button": "secondary_button_label",
+          "secondary_button_border": "secondary_button_label"
+        }
+      },
+      {
+        "type": "header",
+        "content": "Primary action"
+      },
+      {
+        "type": "color",
+        "id": "color_action",
+        "label": "Button hover (terracotta)",
+        "default": "#b9573f",
+        "info": "Reserved for primary actions: button hover, checkout, filled wishlist heart."
+      },
+      {
+        "type": "color",
+        "id": "color_action_label",
+        "label": "Primary action label",
+        "default": "#fffaf2"
+      },
+      {
+        "type": "header",
+        "content": "Light button (on photos)"
+      },
+      {
+        "type": "color",
+        "id": "color_accent_button",
+        "label": "Accent button (coral)",
+        "default": "#e96f58"
+      },
+      {
+        "type": "color",
+        "id": "color_accent_button_label",
+        "label": "Label",
+        "default": "#fffaf2"
+      },
+      {
+        "type": "header",
+        "content": "Surfaces"
+      },
+      {
+        "type": "color",
+        "id": "color_linen",
+        "label": "Image backdrop (sand)",
+        "default": "#f1dfc8"
+      },
+      {
+        "type": "color",
+        "id": "color_blush",
+        "label": "Shell pink",
+        "default": "#fde3dc"
+      },
+      {
+        "type": "color",
+        "id": "color_champagne",
+        "label": "Driftwood",
+        "default": "#e9d6c4"
+      },
+      {
+        "type": "header",
+        "content": "Details"
+      },
+      {
+        "type": "color",
+        "id": "color_stars",
+        "label": "Rating stars",
+        "default": "#e96f58"
+      },
+      {
+        "type": "color",
+        "id": "color_sale",
+        "label": "Badge background",
+        "default": "#b9573f"
+      },
+      {
+        "type": "color",
+        "id": "color_sale_text",
+        "label": "Badge text",
+        "default": "#fffaf2"
+      },
+      {
+        "type": "color",
+        "id": "color_badge_new",
+        "label": "New badge background",
+        "default": "#1f6074"
+      },
+      {
+        "type": "color",
+        "id": "color_low_stock",
+        "label": "Low-stock text",
+        "default": "#b9573f"
+      }
+    ]
+  },
+  {
+    "name": "Typography",
+    "settings": [
+      {
+        "type": "font_picker",
+        "id": "type_heading_font",
+        "label": "Heading font",
+        "default": "fraunces_n4",
+        "info": "Served as WOFF2 from Shopify's font CDN and preloaded."
+      },
+      {
+        "type": "font_picker",
+        "id": "type_body_font",
+        "label": "Body font",
+        "default": "work_sans_n4"
+      },
+      {
+        "type": "range",
+        "id": "heading_scale",
+        "min": 80,
+        "max": 130,
+        "step": 5,
+        "unit": "%",
+        "label": "Heading size",
+        "default": 100
+      },
+      {
+        "type": "range",
+        "id": "body_scale",
+        "min": 90,
+        "max": 120,
+        "step": 5,
+        "unit": "%",
+        "label": "Body text size",
+        "default": 100
+      },
+      {
+        "type": "select",
+        "id": "title_case",
+        "label": "Section headings",
+        "options": [
+          {
+            "value": "uppercase",
+            "label": "Uppercase (Sunkissed)"
+          },
+          {
+            "value": "none",
+            "label": "As typed"
+          }
+        ],
+        "default": "none"
+      },
+      {
+        "type": "select",
+        "id": "heading_case",
+        "label": "Eyebrow (small label) style",
+        "options": [
+          {
+            "value": "uppercase",
+            "label": "Uppercase, spaced"
+          },
+          {
+            "value": "none",
+            "label": "Sentence case"
+          }
+        ],
+        "default": "uppercase"
+      }
+    ]
+  },
+  {
+    "name": "Layout",
+    "settings": [
+      {
+        "type": "range",
+        "id": "page_width",
+        "min": 1100,
+        "max": 1600,
+        "step": 20,
+        "unit": "px",
+        "label": "Content width",
+        "default": 1280
+      },
+      {
+        "type": "range",
+        "id": "section_spacing",
+        "min": 40,
+        "max": 140,
+        "step": 4,
+        "unit": "px",
+        "label": "Section spacing (desktop)",
+        "default": 88
+      },
+      {
+        "type": "range",
+        "id": "radius_card",
+        "min": 0,
+        "max": 40,
+        "step": 2,
+        "unit": "px",
+        "label": "Card radius",
+        "default": 24,
+        "info": "Sunkissed uses square corners."
+      },
+      {
+        "type": "range",
+        "id": "radius_image",
+        "min": 0,
+        "max": 40,
+        "step": 2,
+        "unit": "px",
+        "label": "Media radius",
+        "default": 24,
+        "info": "Product gallery, thumbnails and dialogs."
+      },
+      {
+        "type": "range",
+        "id": "radius_button",
+        "min": 0,
+        "max": 40,
+        "step": 2,
+        "unit": "px",
+        "label": "Button radius",
+        "default": 40,
+        "info": "40 = pill (Sunkissed). 0 = square."
+      },
+      {
+        "type": "select",
+        "id": "button_weight",
+        "label": "Button label weight",
+        "options": [
+          {
+            "value": "600",
+            "label": "Semibold"
+          },
+          {
+            "value": "700",
+            "label": "Bold (Sunkissed)"
+          }
+        ],
+        "default": "700"
+      }
+    ]
+  },
+  {
+    "name": "Animations",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "animations_enable",
+        "label": "Enable animations",
+        "default": true,
+        "info": "Turns off every entrance, reveal, parallax and hover motion. Motion is always off for visitors who ask their device to reduce motion."
+      },
+      {
+        "type": "checkbox",
+        "id": "reveal_enable",
+        "label": "Fade and rise on scroll",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "parallax_enable",
+        "label": "Gentle parallax on banner images",
+        "default": true
+      },
+      {
+        "type": "range",
+        "id": "depth",
+        "min": 0,
+        "max": 12,
+        "step": 1,
+        "unit": "px",
+        "label": "Card lift on hover",
+        "default": 4
+      },
+      {
+        "type": "range",
+        "id": "shadow_intensity",
+        "min": 0,
+        "max": 150,
+        "step": 10,
+        "unit": "%",
+        "label": "Shadow intensity",
+        "default": 70
+      },
+      {
+        "type": "checkbox",
+        "id": "decor_enable",
+        "label": "Decorative accents",
+        "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "float_enable",
+        "label": "Floating motion",
+        "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "grain_enable",
+        "label": "Fine texture on image stages",
+        "default": false
+      },
+      {
+        "type": "range",
+        "id": "slab_offset",
+        "min": 0,
+        "max": 32,
+        "step": 2,
+        "unit": "px",
+        "label": "Offset frame depth",
+        "default": 8
+      }
+    ]
+  },
+  {
+    "name": "Colour swatches",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "swatch_enable",
+        "label": "Show colour options as swatches",
+        "default": true,
+        "info": "Applies to options named Color, Colour or Shade. Shopify swatch data (from category metafields) is used first."
+      },
+      {
+        "type": "textarea",
+        "id": "swatch_map",
+        "label": "Colour names",
+        "default": "Coral: #e96f58\nCoral Glow: #e96f58\nTerracotta: #b9573f\nTerra: #b9573f\nOcean: #1f6074\nOcean Blue: #24647b\nAzure: #3b86a0\nEspresso: #2d1d1a\nCacao: #5b3a2e\nSand: #e9d6c4\nIvory: #f4ecdf\nShell: #f6e3d8\nSienna: #c49b68\nMist: #dcebed\nSage: #a5b49e\nBlack: #1d1a1a\nWhite: #ffffff",
+        "info": "One per line: Name: #hex. Names are matched without case. Other names fall back to the CSS colour of that name (e.g. navy, teal)."
+      }
+    ]
+  },
+  {
+    "name": "Product cards",
+    "settings": [
+      {
+        "type": "select",
+        "id": "card_style",
+        "label": "Default card style",
+        "options": [
+          {
+            "value": "plain",
+            "label": "Plain (details below)"
+          },
+          {
+            "value": "boxed",
+            "label": "Boxed (cream panel)"
+          },
+          {
+            "value": "bordered",
+            "label": "Bordered (hairline outline)"
+          }
+        ],
+        "default": "boxed"
+      },
+      {
+        "type": "select",
+        "id": "card_ratio",
+        "label": "Image ratio",
+        "options": [
+          {
+            "value": "portrait",
+            "label": "Portrait 4:5 (Sunkissed)"
+          },
+          {
+            "value": "portrait34",
+            "label": "Portrait 3:4"
+          },
+          {
+            "value": "classic",
+            "label": "Classic (4:4.75)"
+          },
+          {
+            "value": "square",
+            "label": "Square"
+          },
+          {
+            "value": "tall",
+            "label": "Tall 2:3"
+          }
+        ],
+        "default": "portrait"
+      },
+      {
+        "type": "select",
+        "id": "card_quick_add",
+        "label": "Quick add position",
+        "options": [
+          {
+            "value": "below",
+            "label": "Below the details"
+          },
+          {
+            "value": "overlay",
+            "label": "Over the image on hover"
+          }
+        ],
+        "default": "below"
+      },
+      {
+        "type": "select",
+        "id": "card_button",
+        "label": "Quick add style",
+        "options": [
+          {
+            "value": "outline",
+            "label": "Outline"
+          },
+          {
+            "value": "solid",
+            "label": "Solid"
+          }
+        ],
+        "default": "solid"
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_secondary",
+        "label": "Show lifestyle image on hover",
+        "default": true,
+        "info": "Uses the product's second image."
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_swatches",
+        "label": "Show colour swatches",
+        "default": true,
+        "info": "Swatches for the 'Color' / 'Colour' / 'Finish' option; tapping one switches the card image."
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_type",
+        "label": "Show category (product type)",
+        "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_vendor",
+        "label": "Show vendor",
+        "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_rating",
+        "label": "Show rating",
+        "default": true,
+        "info": "From your reviews app. Nothing shows without reviews."
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_badges",
+        "label": "Show badges",
+        "default": true,
+        "info": "Sold out, Sale, New (tag 'new' or recently published), Low stock and custom badges (custom.badge or a 'badge:Text' tag)."
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_save",
+        "label": "Show 'Save %' chip beside the price",
+        "default": true
+      },
+      {
+        "type": "number",
+        "id": "card_new_days",
+        "label": "'New' badge for products published in the last (days)",
+        "default": 30
+      },
+      {
+        "type": "number",
+        "id": "card_low_stock",
+        "label": "'Low stock' badge at or below (units)",
+        "default": 3,
+        "info": "0 turns it off. Needs inventory tracking."
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_quick_add",
+        "label": "Show quick add",
+        "default": true
+      }
+    ]
+  },
+  {
+    "name": "Cart",
+    "settings": [
+      {
+        "type": "select",
+        "id": "cart_type",
+        "label": "Cart type",
+        "options": [
+          {
+            "value": "drawer",
+            "label": "Drawer"
+          },
+          {
+            "value": "page",
+            "label": "Page"
+          }
+        ],
+        "default": "drawer"
+      },
+      {
+        "type": "number",
+        "id": "free_shipping_threshold",
+        "label": "Free shipping threshold",
+        "default": 120,
+        "info": "In your store currency. 0 hides the progress bar."
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_recommendations",
+        "label": "Show recommended products",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_promo",
+        "label": "Show promo code field",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_note",
+        "label": "Enable order note",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "cart_reassurance",
+        "label": "Reassurance line",
+        "default": "Free shipping over $120 · 30-day try-on returns"
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_gift",
+        "label": "Show gift option",
+        "default": true,
+        "info": "Saves 'Gift: Yes' and a gift message as cart attributes, shown on the order."
+      },
+      {
+        "type": "text",
+        "id": "cart_gift_label",
+        "label": "Gift option label",
+        "default": "This order is a gift"
+      }
+    ]
+  },
+  {
+    "name": "Wishlist",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "wishlist_enable",
+        "label": "Show wishlist hearts",
+        "default": true,
+        "info": "Saves to the shopper's browser. Most wishlist apps can replace this — turn it off if you install one."
+      },
+      {
+        "type": "page",
+        "id": "wishlist_page",
+        "label": "Wishlist page",
+        "info": "Create a page with the 'wishlist' template and select it here."
+      }
+    ]
+  },
+  {
+    "name": "Social media",
+    "settings": [
+      {
+        "type": "text",
+        "id": "social_instagram",
+        "label": "Instagram",
+        "placeholder": "https://instagram.com/"
+      },
+      {
+        "type": "text",
+        "id": "social_tiktok",
+        "label": "TikTok",
+        "placeholder": "https://tiktok.com/@"
+      },
+      {
+        "type": "text",
+        "id": "social_pinterest",
+        "label": "Pinterest",
+        "placeholder": "https://pinterest.com/"
+      },
+      {
+        "type": "text",
+        "id": "social_facebook",
+        "label": "Facebook",
+        "placeholder": "https://facebook.com/"
+      },
+      {
+        "type": "text",
+        "id": "social_youtube",
+        "label": "YouTube",
+        "placeholder": "https://youtube.com/"
+      },
+      {
+        "type": "text",
+        "id": "social_x",
+        "label": "X (Twitter)",
+        "placeholder": "https://x.com/"
+      }
+    ]
+  },
+  {
+    "name": "Delivery",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Used by the product page Delivery block to show an estimated delivery date range. Products can override with the metafields custom.lead_time_min / custom.lead_time_max (business days)."
+      },
+      {
+        "type": "range",
+        "id": "delivery_min_days",
+        "min": 0,
+        "max": 30,
+        "step": 1,
+        "label": "Minimum business days",
+        "default": 3
+      },
+      {
+        "type": "range",
+        "id": "delivery_max_days",
+        "min": 1,
+        "max": 60,
+        "step": 1,
+        "label": "Maximum business days",
+        "default": 7
+      }
+    ]
+  },
+  {
+    "name": "Search",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "predictive_search",
+        "label": "Search suggestions",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "search_suggestions",
+        "label": "Popular searches (comma-separated)",
+        "default": "Bikinis, One-pieces, Cover-ups, Seamless briefs"
+      }
+    ]
+  }
+]

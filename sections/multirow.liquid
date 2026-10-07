@@ -1,0 +1,100 @@
+{%- comment -%}
+  Multirow — alternating image / text rows in the Sunkissed editorial style. Each row can carry its own colour scheme.
+{%- endcomment -%}
+{{ 'section-more.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign arts = 'room,sofa,chair,lamp,table,vase' | split: ','
+  case s.image_ratio
+    when 'square'
+      assign ratio = '1'
+    when 'landscape'
+      assign ratio = '4 / 3'
+    when 'tall'
+      assign ratio = '4 / 5'
+    else
+      assign ratio = 'auto'
+  endcase
+-%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text, align: 'center' -%}
+    <div class="mrow mrow--{{ s.layout }} mrow--w{{ s.image_width }}{% if s.alternate %} mrow--alternate{% endif %}" style="--row-gap: {{ s.row_gap }}px; --ratio: {{ ratio }};">
+      {%- for block in section.blocks -%}
+        {%- assign b = block.settings -%}
+        {%- assign i = forloop.index0 | modulo: 6 -%}
+        <div class="mrow__row{% if b.color_scheme != blank and b.color_scheme != s.color_scheme %} mrow__row--band color-{{ b.color_scheme }}{% endif %}" data-reveal {{ block.shopify_attributes }}>
+          <div class="mrow__media{% if ratio == 'auto' %} mrow__media--fill{% endif %}">
+            {%- render 'responsive-image', image: b.image, max: 1600, sizes: '(min-width: 990px) 55vw, 100vw', class: 'mrow__img', art: arts[i], alt: b.image.alt -%}
+          </div>
+          <div class="mrow__copy">
+            {%- if b.kicker != blank -%}<p class="kicker">{{ b.kicker | escape }}</p>{%- endif -%}
+            {%- if b.heading != blank -%}<h3 class="mrow__title">{{ b.heading | escape }}</h3>{%- endif -%}
+            {%- if b.text != blank -%}<div class="rte mrow__text">{{ b.text }}</div>{%- endif -%}
+            {%- render 'button', label: b.button_label, url: b.button_link, style: s.button_style -%}
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Multirow",
+  "class": "section-multirow",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Made for the way you live" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    {
+      "type": "select", "id": "layout", "label": "Row style",
+      "options": [{ "value": "split", "label": "Image beside text" }, { "value": "overlap", "label": "Text card overlapping the image" }],
+      "default": "split"
+    },
+    {
+      "type": "select", "id": "image_width", "label": "Image width",
+      "options": [{ "value": "50", "label": "Half" }, { "value": "60", "label": "Wide (60%)" }],
+      "default": "60"
+    },
+    {
+      "type": "select", "id": "image_ratio", "label": "Image shape",
+      "options": [{ "value": "auto", "label": "Fill the row" }, { "value": "landscape", "label": "Landscape 4:3" }, { "value": "tall", "label": "Portrait 4:5" }, { "value": "square", "label": "Square" }],
+      "default": "landscape"
+    },
+    { "type": "checkbox", "id": "alternate", "label": "Alternate image sides", "default": true },
+    { "type": "range", "id": "row_gap", "label": "Space between rows", "min": 0, "max": 120, "step": 8, "unit": "px", "default": 72 },
+    {
+      "type": "select", "id": "button_style", "label": "Button style",
+      "options": [{ "value": "link", "label": "Underlined link" }, { "value": "outline", "label": "Outline" }, { "value": "solid", "label": "Solid" }],
+      "default": "link"
+    },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "row", "name": "Row",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Craftsmanship" },
+        { "type": "text", "id": "heading", "label": "Heading", "default": "Built by hand, made to stay" },
+        { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Pattern-cut in our studio and made in small runs by makers we know by name.</p>" },
+        { "type": "text", "id": "button_label", "label": "Button label", "default": "Discover our craft" },
+        { "type": "url", "id": "button_link", "label": "Button link" },
+        { "type": "color_scheme", "id": "color_scheme", "label": "Row color scheme", "info": "Pick a different scheme to give this row its own background band." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Multirow",
+      "blocks": [
+        { "type": "row" },
+        { "type": "row", "settings": { "kicker": "Materials", "heading": "Natural, considered materials", "text": "<p>Silk, linen, merino and recycled satin — chosen to feel as good as they look.</p>", "button_label": "Our materials" } },
+        { "type": "row", "settings": { "kicker": "Delivery", "heading": "Free shipping and easy returns", "text": "<p>Free shipping on orders over $120 and free returns within 30 days.</p>", "button_label": "How delivery works" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

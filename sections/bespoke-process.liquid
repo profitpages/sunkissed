@@ -1,0 +1,144 @@
+{%- comment -%} Bespoke process — a sticky photograph beside numbered steps divided by hairlines (consultation → design → craft → delivery). {%- endcomment -%}
+{{ 'section-guides.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    <div class="bespoke bespoke--img-{{ s.image_side }}">
+      <div class="bespoke__media">
+        {%- render 'responsive-image', image: s.image, max: 1400, sizes: '(min-width: 990px) 45vw, 100vw', class: 'bespoke__img', art: 'chair', alt: '' -%}
+      </div>
+      <div class="bespoke__copy">
+        {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text -%}
+        <ol class="bespoke__steps" role="list">
+          {%- for block in section.blocks -%}
+            <li class="bespoke__step" data-reveal {{ block.shopify_attributes }}>
+              <span class="bespoke__num" aria-hidden="true">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+              <div>
+                <h3 class="bespoke__title">{{ block.settings.title | escape }}</h3>
+                {%- if block.settings.text != blank -%}<p class="bespoke__text">{{ block.settings.text | escape }}</p>{%- endif -%}
+              </div>
+            </li>
+          {%- endfor -%}
+        </ol>
+        {%- if s.button_label != blank -%}<div class="bespoke__cta">{%- render 'button', label: s.button_label, url: s.button_link, style: 'solid' -%}</div>{%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Bespoke process",
+  "class": "section-bespoke",
+  "max_blocks": 6,
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "select",
+      "id": "image_side",
+      "label": "Image position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Eyebrow",
+      "default": "Made in small runs"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Made in our atelier"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "<p>From first sketch to final press, every piece passes through the same small team of pattern cutters and makers.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Book a design consultation"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Consultation"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "Every collection starts as a sketch and a fabric swatch in our studio."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Bespoke process",
+      "blocks": [
+        {
+          "type": "step"
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Choose",
+            "text": "Choose your fabric, finish and size from samples we send to your door."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Make",
+            "text": "Your piece is built by hand in our partner workshop over 8–10 weeks."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Deliver",
+            "text": "Pressed, folded in tissue and sent in recycled packaging."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

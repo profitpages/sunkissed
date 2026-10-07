@@ -1,0 +1,91 @@
+{%- comment -%}
+  Size finder — shoppers enter bust, waist and hip (cm or in); the section compares them with your own size chart
+  (one block per size, with the largest body measurement each size fits) and recommends the smallest size that fits all three.
+  Nothing is guessed: it only uses the numbers you enter in the chart blocks.
+{%- endcomment -%}
+{{ 'section-signature-more.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+{%- if section.blocks.size > 0 -%}
+<section class="section color-{{ s.color_scheme }}"{% if s.anchor != blank %} id="{{ s.anchor | handle }}"{% endif %}>
+  <div class="page-width">
+    <size-finder class="sfind" data-unit="cm">
+      <div class="sfind__copy">
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="sfind__text rte">{{ s.text }}</div>{%- endif -%}
+        <form class="sfind__form" data-sfind-form novalidate>
+          <div class="sfind__unit" role="group" aria-label="{{ 'sections.sfind_unit' | t }}">
+            <button type="button" data-sfind-unit="cm" aria-pressed="true">cm</button>
+            <button type="button" data-sfind-unit="in" aria-pressed="false">in</button>
+          </div>
+          <div class="sfind__fields">
+            <label class="sfind__field"><span class="label">{{ 'sections.sfind_bust' | t }}</span><input class="input" type="number" inputmode="decimal" min="40" max="200" step="0.5" name="bust" data-sfind-input></label>
+            <label class="sfind__field"><span class="label">{{ 'sections.sfind_waist' | t }}</span><input class="input" type="number" inputmode="decimal" min="40" max="200" step="0.5" name="waist" data-sfind-input></label>
+            <label class="sfind__field"><span class="label">{{ 'sections.sfind_hip' | t }}</span><input class="input" type="number" inputmode="decimal" min="40" max="200" step="0.5" name="hip" data-sfind-input></label>
+          </div>
+          <button class="btn btn--block" type="submit">{{ s.button_label | escape }}</button>
+        </form>
+      </div>
+      <div class="sfind__result" aria-live="polite">
+        <p class="kicker">{{ 'sections.sfind_your_size' | t }}</p>
+        <p class="sfind__size" data-sfind-size>—</p>
+        <p class="sfind__note" data-sfind-note data-empty="{{ 'sections.sfind_empty' | t }}" data-between="{{ 'sections.sfind_between' | t }}" data-over="{{ 'sections.sfind_over' | t }}">{{ 'sections.sfind_empty' | t }}</p>
+        <table class="sfind__chart">
+          <caption class="visually-hidden">{{ 'sections.sfind_chart' | t }}</caption>
+          <thead><tr><th scope="col">{{ 'sections.sfind_size' | t }}</th><th scope="col">{{ 'sections.sfind_bust' | t }}</th><th scope="col">{{ 'sections.sfind_waist' | t }}</th><th scope="col">{{ 'sections.sfind_hip' | t }}</th></tr></thead>
+          <tbody>
+            {%- for block in section.blocks -%}
+              {%- assign b = block.settings -%}
+              <tr data-sfind-row data-size="{{ b.size | escape }}" data-bust="{{ b.bust }}" data-waist="{{ b.waist }}" data-hip="{{ b.hip }}" {{ block.shopify_attributes }}>
+                <th scope="row">{{ b.size | escape }}</th><td data-cm="{{ b.bust }}">{{ b.bust }}</td><td data-cm="{{ b.waist }}">{{ b.waist }}</td><td data-cm="{{ b.hip }}">{{ b.hip }}</td>
+              </tr>
+            {%- endfor -%}
+          </tbody>
+        </table>
+        <p class="sfind__small">{{ s.chart_note | escape }}</p>
+      </div>
+    </size-finder>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Size finder",
+  "class": "section-size-finder",
+  "max_blocks": 10,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Find your fit" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Which size am I?" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Measure over light clothing and enter your bust, waist and hip. We'll match them to our size chart.</p>" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Find my size" },
+    { "type": "text", "id": "chart_note", "label": "Chart note", "default": "Body measurements in centimetres. Between sizes? Size up for a relaxed fit." },
+    { "type": "text", "id": "anchor", "label": "Anchor name", "default": "size-finder" },
+    { "type": "paragraph", "content": "Add one block per size, entering the largest body measurement (in cm) that size fits." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" }
+  ],
+  "blocks": [
+    {
+      "type": "size", "name": "Size",
+      "settings": [
+        { "type": "text", "id": "size", "label": "Size", "default": "S" },
+        { "type": "number", "id": "bust", "label": "Bust up to (cm)", "default": 84 },
+        { "type": "number", "id": "waist", "label": "Waist up to (cm)", "default": 66 },
+        { "type": "number", "id": "hip", "label": "Hip up to (cm)", "default": 92 }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Size finder",
+      "blocks": [
+        { "type": "size", "settings": { "size": "XS", "bust": 80, "waist": 62, "hip": 88 } },
+        { "type": "size", "settings": { "size": "S", "bust": 84, "waist": 66, "hip": 92 } },
+        { "type": "size", "settings": { "size": "M", "bust": 88, "waist": 70, "hip": 96 } },
+        { "type": "size", "settings": { "size": "L", "bust": 94, "waist": 76, "hip": 102 } },
+        { "type": "size", "settings": { "size": "XL", "bust": 100, "waist": 82, "hip": 108 } }
+      ]
+    }
+  ]
+}
+{% endschema %}

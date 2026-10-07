@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "settings": {
+        "kicker": "Discover Sunkissed",
+        "heading": "All collections",
+        "tile_link_label": "Explore →"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

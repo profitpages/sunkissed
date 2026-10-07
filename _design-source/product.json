@@ -1,0 +1,795 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "accordion-care-copy": {
+  "text": "Rinse after saltwater or chlorine, hand wash cool with gentle detergent, and dry flat in shade. Avoid rough surfaces and rolled-up damp storage.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "accordion-care-title": {
+  "text": "Care",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "accordion-description-copy": {
+  "text": "Solara Tide balances a classic triangle neckline with a clean, lightly cheeky brief. The silky matte surface catches the light without shine and dries quickly between swims.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "accordion-description-title": {
+  "text": "Description",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "accordion-fit-copy": {
+  "text": "Moderate coverage with customisable shoulder and back ties. If you prefer more coverage through the bust, choose the larger of two sizes.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "accordion-fit-title": {
+  "text": "Fit & sizing",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "accordion-materials-copy": {
+  "text": "Shell: 78% recycled nylon, 22% elastane. Lining: 82% recycled polyester, 18% elastane. Made in small runs with recycled ocean-bound fibre.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "accordion-materials-title": {
+  "text": "Materials",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "accordion-shipping-copy": {
+  "text": "Orders ship within 1–2 business days. Try-on is easy: unworn items with hygiene liners intact may be returned within 30 days of delivery.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "accordion-shipping-title": {
+  "text": "Shipping & returns",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "add-cart-button": {
+  "text": "Add to cart",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#a84d39",
+   "F": "#ffffff"
+  }
+ },
+ "announcement-bar": {
+  "colors": {
+   "E": "#30201b",
+   "F": "#fffaf0"
+  }
+ },
+ "announcement-season": {
+  "text": "High summer, softly arriving",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "announcement-shipping": {
+  "text": "Complimentary shipping on orders over $150",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "benefit-chlorine": {
+  "text": "Chlorine-resistant finish",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "benefit-cups": {
+  "text": "Removable soft cups",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "benefit-recycled": {
+  "text": "78% recycled nylon",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "benefit-straps": {
+  "text": "Fully adjustable straps",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "benefits-row": {
+  "colors": {
+   "E": "#f2dfc6",
+   "F": "#30201b"
+  }
+ },
+ "brand-wordmark": {
+  "text": "MAREA SOL",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "breadcrumb-trail": {
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "buy-now-button": {
+  "text": "Buy it now",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#fffdf8",
+   "F": "#30201b"
+  }
+ },
+ "cart-checkout": {
+  "text": "Continue to checkout",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#30201b",
+   "F": "#ffffff"
+  }
+ },
+ "cart-empty": {
+  "text": "Your basket is still waiting for something sunlit.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "cart-product-image": {},
+ "cart-product-name": {
+  "text": "Solara Tide Triangle Bikini Set",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "cart-subtotal-label": {
+  "text": "Subtotal",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "cart-title": {
+  "text": "Your sun basket",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "color-label": {
+  "text": "Colour — Coral Glow",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "coverup-card": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "coverup-image": {},
+ "coverup-name": {
+  "text": "Maris Sheer Cover-Up",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "coverup-price": {
+  "text": "$112.00",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "coverup-type": {
+  "text": "Resort layer",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a84d39"
+  }
+ },
+ "crumb-bikinis": {
+  "text": "Bikinis",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "crumb-home": {
+  "text": "Home",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "crumb-product": {
+  "text": "Solara Tide Triangle Bikini Set",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "crumb-swim": {
+  "text": "Swim",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "details-heading": {
+  "text": "Built for the long swim",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "details-kicker": {
+  "text": "The finer details",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a84d39"
+  }
+ },
+ "fit-note": {
+  "text": "True to size with adjustable ties. Our model wears size S.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "floating-product": {},
+ "footer-copy": {
+  "text": "Swim and intimates imagined for golden hours, held close.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "footer-fit": {
+  "text": "Fit guide",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "footer-follow-copy": {
+  "text": "Slow mornings, saltwater, and pieces made to live in.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "footer-follow-title": {
+  "text": "Follow the sun",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-help-title": {
+  "text": "Help",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-legal": {
+  "text": "© 2026 Marea Sol. A fictional resortwear studio created for demonstration.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "footer-lingerie": {
+  "text": "Lingerie",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "footer-resort": {
+  "text": "Resortwear",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "footer-returns": {
+  "text": "Returns",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "footer-section": {
+  "colors": {
+   "E": "#30201b",
+   "F": "#fffaf0"
+  }
+ },
+ "footer-shipping": {
+  "text": "Shipping",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "footer-shop-title": {
+  "text": "Shop",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "footer-swim": {
+  "text": "Swim",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "footer-wordmark": {
+  "text": "MAREA SOL",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "gallery-caption": {
+  "text": "A sun-warmed triangle silhouette, made for saltwater afternoons.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "gallery-main-image": {},
+ "gallery-panel": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "gallery-thumb-main": {},
+ "gallery-thumb-one": {},
+ "gallery-thumb-three": {},
+ "gallery-thumb-two": {},
+ "materials-badge": {
+  "text": "Made for salt, sun, and a second life.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "materials-copy": {
+  "text": "Our swim fabric starts with regenerated nylon yarn, then is engineered for recovery, long wear, and a rich matte hand-feel. Every Solara piece is cut in considered quantities to reduce excess.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "materials-heading": {
+  "text": "The material story is softer on skin — and shore.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "materials-image": {},
+ "materials-kicker": {
+  "text": "Made with intention",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a84d39"
+  }
+ },
+ "materials-section": {
+  "colors": {
+   "E": "#ead4ba"
+  }
+ },
+ "materials-stat-one": {
+  "text": "78%",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "materials-stat-one-copy": {
+  "text": "recycled nylon shell",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "materials-stat-two": {
+  "text": "UPF 50+",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "materials-stat-two-copy": {
+  "text": "sun-smart fabric protection",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "nav-journal": {
+  "text": "Journal",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "nav-lingerie": {
+  "text": "Lingerie",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "nav-resort": {
+  "text": "Resort",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "nav-swim": {
+  "text": "Swim",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "newsletter-button": {
+  "text": "Join the list",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "E": "#30201b",
+   "F": "#ffffff"
+  }
+ },
+ "newsletter-copy": {
+  "text": "New drops, faraway places, and a little sun in your inbox — occasionally, and always beautifully.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "newsletter-heading": {
+  "text": "A note from the coast",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "newsletter-section": {
+  "colors": {
+   "E": "#dc6e5a",
+   "F": "#fffaf0"
+  }
+ },
+ "pairing-copy": {
+  "text": "Layer your holiday wardrobe with pieces that feel as effortless as the tide.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "pairing-heading": {
+  "text": "A little extra sun",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#fffaf0"
+  }
+ },
+ "pairing-kicker": {
+  "text": "Wear it with",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#f2dfc6"
+  }
+ },
+ "pairing-section": {
+  "colors": {
+   "E": "#356a7b",
+   "F": "#fffaf0"
+  }
+ },
+ "panty-card": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ },
+ "panty-image": {},
+ "panty-name": {
+  "text": "Second Skin Seamless Brief",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "panty-price": {
+  "text": "$34.00",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "panty-type": {
+  "text": "Everyday softness",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a84d39"
+  }
+ },
+ "product-description": {
+  "text": "A luminous triangle set with a barely-there feel and a quietly sculpting fit. Designed to move from first swim to late aperitivo.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "product-information": {
+  "colors": {
+   "E": "#fffdf8"
+  }
+ },
+ "product-kicker": {
+  "text": "The Solara Edit",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a84d39"
+  }
+ },
+ "product-name": {
+  "text": "Solara Tide Triangle Bikini Set",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "product-price": {
+  "text": "$148.00",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "related-heading": {
+  "text": "More to meet the tide",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "related-image-four": {},
+ "related-image-one": {},
+ "related-image-three": {},
+ "related-image-two": {},
+ "related-kicker": {
+  "text": "Continue the story",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a84d39"
+  }
+ },
+ "related-name-four": {
+  "text": "Dune Woven Sarong",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "related-name-one": {
+  "text": "Cala Halter Set",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "related-name-three": {
+  "text": "Siena Sculpt One-Piece",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "related-name-two": {
+  "text": "Azul High-Rise Brief",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "related-price-four": {
+  "text": "$88.00",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "related-price-one": {
+  "text": "$136.00",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "related-price-three": {
+  "text": "$168.00",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "related-price-two": {
+  "text": "$72.00",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "review-count": {
+  "text": "4.9 · 126 glowing reviews",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "review-list-heading": {
+  "text": "What they’re saying",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "review-one-copy": {
+  "text": "The coral tone is even better in person. The top stays beautifully secure in the water and the fabric feels incredibly soft.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "review-one-name": {
+  "text": "Maya L.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "review-one-verified": {
+  "text": "✓ Verified purchase",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#356a7b"
+  }
+ },
+ "review-three-copy": {
+  "text": "The adjustable ties make the fit easy to personalise. I took my usual size and love the clean, minimal cut.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "review-three-name": {
+  "text": "Jess P.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "review-three-verified": {
+  "text": "✓ Verified purchase",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#356a7b"
+  }
+ },
+ "review-two-copy": {
+  "text": "A perfect travel bikini. It dried before dinner, packed tiny, and still felt polished with a linen shirt over it.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "review-two-name": {
+  "text": "Ana R.",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "review-two-verified": {
+  "text": "✓ Verified purchase",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#356a7b"
+  }
+ },
+ "reviews-heading": {
+  "text": "Loved in the light",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "reviews-kicker": {
+  "text": "From the shoreline",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#a84d39"
+  }
+ },
+ "reviews-summary": {
+  "colors": {
+   "E": "#f2dfc6"
+  }
+ },
+ "reviews-total": {
+  "text": "Based on 126 verified reviews",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#70574c"
+  }
+ },
+ "size-guide-link": {
+  "text": "Size guide",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "size-label": {
+  "text": "Select your size",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30201b"
+  }
+ },
+ "store-navigation": {
+  "colors": {
+   "E": "#fffaf0"
+  }
+ }
+}

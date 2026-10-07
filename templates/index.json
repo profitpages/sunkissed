@@ -1,0 +1,319 @@
+{
+  "sections": {
+    "hero": {
+      "type": "sun-hero",
+      "settings": {}
+    },
+    "shoreline": {
+      "type": "shoreline-cards",
+      "settings": {},
+      "blocks": {
+        "collection_1": {
+          "type": "collection",
+          "settings": {
+            "title": "Bikinis"
+          }
+        },
+        "collection_2": {
+          "type": "collection",
+          "settings": {
+            "title": "One-pieces"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "title": "Panties"
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3"
+      ]
+    },
+    "new_arrivals": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "Just landed",
+        "heading": "New arrivals",
+        "text": "",
+        "heading_align": "left",
+        "link_label": "",
+        "limit": 8,
+        "columns": 4,
+        "layout": "carousel",
+        "card_style": "boxed",
+        "image_ratio": "portrait",
+        "card_button": "solid",
+        "quick_add_position": "below",
+        "show_rating": false,
+        "color_scheme": "scheme-2"
+      }
+    },
+    "story": {
+      "type": "slab-story",
+      "settings": {}
+    },
+    "categories": {
+      "type": "category-rail",
+      "settings": {},
+      "blocks": {
+        "collection_1": {
+          "type": "collection",
+          "settings": {
+            "title": "Triangle Tops"
+          }
+        },
+        "collection_2": {
+          "type": "collection",
+          "settings": {
+            "title": "High-Waist Bottoms"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "title": "Seamless Panties"
+          }
+        },
+        "collection_4": {
+          "type": "collection",
+          "settings": {
+            "title": "Cover-ups"
+          }
+        },
+        "collection_5": {
+          "type": "collection",
+          "settings": {
+            "title": "Accessories"
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3",
+        "collection_4",
+        "collection_5"
+      ]
+    },
+    "best_sellers": {
+      "type": "collection-tabs",
+      "settings": {
+        "kicker": "The tried-and-true",
+        "heading": "Best sellers",
+        "limit": 4,
+        "columns": 4,
+        "card_style": "bordered",
+        "link_label": "Shop all",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "collection_1": {
+          "type": "collection",
+          "settings": {
+            "label": "All"
+          }
+        },
+        "collection_2": {
+          "type": "collection",
+          "settings": {
+            "label": "Swim"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "label": "Lingerie"
+          }
+        },
+        "collection_4": {
+          "type": "collection",
+          "settings": {
+            "label": "Resort"
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3",
+        "collection_4"
+      ]
+    },
+    "fit": {
+      "type": "fit-band",
+      "settings": {}
+    },
+    "promo": {
+      "type": "promo-panel",
+      "settings": {}
+    },
+    "reviews": {
+      "type": "testimonials",
+      "settings": {
+        "layout": "cards",
+        "kicker": "Love notes",
+        "heading": "Worn, loved, repeated",
+        "text": "",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "testimonial_1": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "Add a short quote from a real customer here — what they bought and how it felt to wear.",
+            "author": "Customer name",
+            "detail": "Verified purchase"
+          }
+        },
+        "testimonial_2": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "Swap in another genuine review: fit, fabric, and where they wore it.",
+            "author": "Customer name",
+            "detail": "Verified purchase"
+          }
+        },
+        "testimonial_3": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "A third customer voice works well here. Keep it to one or two sentences.",
+            "author": "Customer name",
+            "detail": "Verified purchase"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3"
+      ]
+    },
+    "journal": {
+      "type": "journal-mosaic",
+      "settings": {},
+      "blocks": {
+        "photo_1": {
+          "type": "photo",
+          "settings": {
+            "caption": "Barefoot mornings"
+          }
+        },
+        "photo_2": {
+          "type": "photo",
+          "settings": {
+            "caption": "Beach club ease"
+          }
+        },
+        "photo_3": {
+          "type": "photo",
+          "settings": {
+            "caption": "Blue hour"
+          }
+        },
+        "photo_4": {
+          "type": "photo",
+          "settings": {
+            "caption": "Packed for pleasure"
+          }
+        },
+        "photo_5": {
+          "type": "photo",
+          "settings": {
+            "caption": "Last light"
+          }
+        },
+        "photo_6": {
+          "type": "photo",
+          "settings": {
+            "caption": "Palm print"
+          }
+        }
+      },
+      "block_order": [
+        "photo_1",
+        "photo_2",
+        "photo_3",
+        "photo_4",
+        "photo_5",
+        "photo_6"
+      ]
+    },
+    "care": {
+      "type": "icon-columns",
+      "settings": {
+        "style": "cards",
+        "align": "left",
+        "bordered": false,
+        "kicker": "Made with more care",
+        "heading": "Good for your drawer, gentler on the shore",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "icon": "waves",
+            "title": "Recycled stretch",
+            "text": "Tell customers what your swim fabric is made from and why it lasts."
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "icon": "leaf",
+            "title": "Lower-impact dyes",
+            "text": "Share how your colours are developed and what you do to use less water."
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "icon": "heart-hand",
+            "title": "Designed to stay",
+            "text": "Timeless shapes, considered construction, and fewer pieces you will reach for longer."
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3"
+      ]
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "center",
+        "field_style": "box",
+        "kicker": "A little something for your inbox",
+        "heading": "Take 15% off your first sun-soaked order",
+        "text": "<p>Sign up for first looks, fit notes, and coastal dispatches. No noise, just the good part.</p>",
+        "placeholder": "Your email address",
+        "button_label": "Unlock 15%",
+        "consent": "",
+        "color_scheme": "scheme-7"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "shoreline",
+    "new_arrivals",
+    "story",
+    "categories",
+    "best_sellers",
+    "fit",
+    "promo",
+    "reviews",
+    "journal",
+    "care",
+    "newsletter"
+  ]
+}
