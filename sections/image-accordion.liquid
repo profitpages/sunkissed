@@ -1,0 +1,82 @@
+{%- comment -%}
+  Image accordion — tall rounded photo panels side by side; the panel you hover or focus widens to show its title,
+  text and link (the first panel is open until you interact). Pure CSS. On phones the panels stack as a vertical
+  list with every caption visible.
+{%- endcomment -%}
+{{ 'section-sunkissed-more.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text, align: 'left' -%}
+    <ul class="iacc" role="list" style="--iacc-h: {{ s.height }}px;">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign b = block.settings
+          assign c = b.collection
+          assign img = b.image | default: c.featured_image
+          assign url = b.link | default: c.url
+          assign title = b.title | default: c.title
+        -%}
+        <li class="iacc__panel" {{ block.shopify_attributes }}>
+          {%- if url != blank -%}<a class="iacc__link" href="{{ url }}">{%- else -%}<div class="iacc__link" tabindex="0">{%- endif -%}
+            {%- if img != blank -%}
+              {%- render 'responsive-image', image: img, max: 1400, sizes: '(min-width: 990px) 50vw, 100vw', class: 'iacc__img' -%}
+            {%- else -%}
+              {%- liquid
+                assign arts = 'hero,lifestyle,top,bag,dress' | split: ','
+                assign ai = forloop.index0 | modulo: arts.size
+                assign art = arts[ai]
+              -%}
+              <span class="art-fallback iacc__img">{%- render 'cosmetic-art', name: art -%}</span>
+            {%- endif -%}
+            <span class="iacc__shade" aria-hidden="true"></span>
+            <span class="iacc__copy">
+              <span class="iacc__title display">{{ title | escape }}</span>
+              {%- if b.text != blank -%}<span class="iacc__text">{{ b.text | escape }}</span>{%- endif -%}
+              {%- if b.link_label != blank and url != blank -%}<span class="iacc__cta">{{ b.link_label | escape }} <span aria-hidden="true">→</span></span>{%- endif -%}
+            </span>
+          {%- if url != blank -%}</a>{%- else -%}</div>{%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Image accordion",
+  "class": "section-image-accordion",
+  "max_blocks": 6,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Endless summer" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Every shade of escape" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "range", "id": "height", "label": "Panel height", "min": 360, "max": 680, "step": 20, "unit": "px", "default": 520 },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "panel", "name": "Panel",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the collection image." },
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "title", "label": "Title", "default": "Swim", "info": "Defaults to the collection title." },
+        { "type": "text", "id": "text", "label": "Text", "default": "Sculpting cuts for long swims." },
+        { "type": "text", "id": "link_label", "label": "Link label", "default": "Shop now" },
+        { "type": "url", "id": "link", "label": "Custom link" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image accordion",
+      "blocks": [
+        { "type": "panel", "settings": { "title": "Swim", "text": "Sculpting cuts for long swims." } },
+        { "type": "panel", "settings": { "title": "Intimates", "text": "Seamless layers that disappear under linen." } },
+        { "type": "panel", "settings": { "title": "Resort", "text": "Kaftans, shirts and sarongs for last light." } },
+        { "type": "panel", "settings": { "title": "Accessories", "text": "Totes, hats and everything for the sand." } }
+      ]
+    }
+  ]
+}
+{% endschema %}

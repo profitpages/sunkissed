@@ -131,7 +131,15 @@ The three Canva pages used three brand names (Sunkissed / Marea Sol / Solenne Co
 | Care ritual | Numbered swim-care steps (rinse · wash · dry flat · shade) in rounded cards joined by a wave line | Product |
 | Wet & dry | A before/after slider (drag or arrow keys) comparing a piece dry and wet, with three short proof points | Product |
 
-- Their styles are in `assets/section-sunkissed-more.css` and their JavaScript in `assets/sunkissed-sections.js`. Adding to the bag reuses the theme cart, so the drawer opens and the count updates.
+| Image accordion | Tall rounded photo panels; the one you hover widens to show title, text and link (stacks on phones) | *Add section* |
+| Image marquee | An endless, gently tilted strip of rounded photos with caption chips; pauses on hover, still with reduced motion | *Add section* |
+
+- Their styles are in `assets/section-sunkissed-more.css` and their JavaScript in `assets/sunkissed-sections.js`.
+
+### General-purpose sections (all restyled for Sunkissed)
+- **Content:** Video reviews (TikTok-style vertical videos with product chips and a full-screen feed), Multirow, Multicolumn, Image with text, Rich text, Editorial collage, Editorial cards, Dual banner, Slideshow, Hero, Video, Scrolling text, Countdown banner, By the numbers, Timeline, Comparison table, FAQ, Testimonials.
+- **Shopping:** Press & logos, Social gallery, Shoppable gallery, Shop the look, Lookbook, Gift guide, Collection grid/mosaic/spotlight/tabs, Featured product(s), Complete the look, Recently viewed, Blog posts, Contact form, Stores.
+- `assets/sunkissed-harmony.css` loads at the end of the page (after every section stylesheet). It gives these inherited sections rounded frames, pill chips, sentence-case labels and coral accents. Adding to the bag reuses the theme cart, so the drawer opens and the count updates.
 - Set builder, packing list and coverage finder fill themselves from your store's products and collections until you pick your own, so they never show empty.
 - All the inherited sections (size finder, lookbook, shop by colour, fit & care, FAQ, video reviews, multirow, multicolumn…) are restyled by the skin and available in *Add section*.
 

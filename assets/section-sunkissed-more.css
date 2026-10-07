@@ -179,3 +179,53 @@
   .packl__foot .btn { width: 100%; }
   .ritual { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- Image accordion ---------- */
+.iacc { display: flex; gap: 12px; height: var(--iacc-h, 520px); margin: 0; padding: 0; list-style: none; }
+.iacc__panel { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; border-radius: 26px; transition: flex-grow .6s var(--ease); }
+.iacc:not(:hover):not(:focus-within) .iacc__panel:first-child, .iacc__panel:hover, .iacc__panel:focus-within { flex-grow: 4; }
+.iacc__link { position: absolute; inset: 0; display: block; color: #fffaf2; text-decoration: none; }
+.iacc__img, .iacc__link .art-fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+.iacc__panel:hover .iacc__img { transform: scale(1.04); }
+.iacc__shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(45, 29, 26, .78), rgba(45, 29, 26, .05) 60%); }
+.iacc__panel:has(.art-fallback) .iacc__shade { background: linear-gradient(to top, rgba(45, 29, 26, .6), transparent 60%); }
+.iacc__copy { position: absolute; left: 0; right: 0; bottom: 0; display: grid; gap: 8px; padding: 26px; }
+.iacc__title { font-size: calc(2rem * var(--heading-scale)); line-height: 1; white-space: nowrap; }
+.iacc__text, .iacc__cta { max-width: 26rem; opacity: 0; transform: translateY(10px); transition: opacity .35s var(--ease), transform .35s var(--ease); }
+.iacc__text { font-size: .95rem; line-height: 1.55; }
+.iacc__cta { font-size: .875rem; font-weight: 700; }
+.iacc:not(:hover):not(:focus-within) .iacc__panel:first-child :is(.iacc__text, .iacc__cta), .iacc__panel:hover :is(.iacc__text, .iacc__cta), .iacc__panel:focus-within :is(.iacc__text, .iacc__cta) { opacity: 1; transform: none; transition-delay: .2s; }
+.iacc__panel:not(:first-child) .iacc__title { transition: font-size .3s; }
+@media (prefers-reduced-motion: reduce) { .iacc__panel, .iacc__text, .iacc__cta, .iacc__img { transition: none; } }
+@media (max-width: 749px) {
+  .iacc { flex-direction: column; height: auto; }
+  .iacc__panel { flex: none; height: 220px; }
+  .iacc__panel:first-child { height: 300px; }
+  .iacc__text, .iacc__cta { opacity: 1; transform: none; }
+  .iacc__title { white-space: normal; font-size: calc(1.7rem * var(--heading-scale)); }
+}
+
+/* ---------- Image marquee ---------- */
+.imarq { overflow: hidden; }
+.imarq__viewport { overflow: hidden; padding-block: 20px; }
+.imarq__track { display: flex; width: max-content; }
+.imarq__list { display: flex; gap: 18px; margin: 0; padding: 0 18px 0 0; list-style: none; }
+.imarq__item { flex: 0 0 auto; }
+.imarq--tilt .imarq__item:nth-child(odd) { transform: rotate(-2deg); }
+.imarq--tilt .imarq__item:nth-child(even) { transform: rotate(2deg) translateY(10px); }
+.imarq__frame { position: relative; display: block; width: calc(var(--imarq-h, 300px) * .8); height: var(--imarq-h, 300px); overflow: hidden; border-radius: 24px; background: #f3e5d3; color: #2d1d1a; text-decoration: none; box-shadow: 0 14px 30px rgba(74, 43, 32, .14); }
+.imarq__img, .imarq__frame .art-fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.imarq__cap { position: absolute; left: 12px; bottom: 12px; padding: 6px 12px; border-radius: 999px; background: rgba(255, 250, 242, .92); font-size: .78rem; font-weight: 700; }
+@media (prefers-reduced-motion: no-preference) {
+  .has-motion .imarq__track { animation: imarq-scroll var(--imarq-speed, 45s) linear infinite; }
+  .has-motion .imarq__track--rev { animation-direction: reverse; }
+  .imarq__viewport:hover .imarq__track, .imarq__viewport:focus-within .imarq__track { animation-play-state: paused; }
+}
+@keyframes imarq-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .imarq__viewport { overflow-x: auto; scrollbar-width: none; }
+  .imarq__list[aria-hidden='true'] { display: none; }
+}
+.no-motion .imarq__viewport { overflow-x: auto; scrollbar-width: none; }
+.no-motion .imarq__list[aria-hidden='true'] { display: none; }
+@media (max-width: 749px) { .imarq__frame { width: calc(var(--imarq-h, 300px) * .62); height: calc(var(--imarq-h, 300px) * .78); } }

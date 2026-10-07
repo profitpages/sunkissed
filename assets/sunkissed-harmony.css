@@ -1,0 +1,72 @@
+/* ==========================================================================
+   Sunkissed harmony — loaded at the end of <body>, after every section stylesheet, so the inherited sections
+   (video reviews, multirow, multicolumn, collage, lookbook, stats, comparison …) take the Sunkissed look:
+   rounded 20–32px frames, pill chips, sentence-case labels, soft brown shadows. Full-bleed heroes stay square.
+   ========================================================================== */
+
+/* ---------- Rounded image frames & cards ---------- */
+.mrow__media, .mcol__media, .collage__media, .ctile, .ctile__media, .post__media, .lbk__media, .gift__media,
+.promo-card__media, .bespoke__media, .store__media, .shero__media, .spot__panel, .duo__item, .ecard__link,
+.iwt--split .iwt__media, .iwt__media, .social-grid__tile, .look__frame, .vframe__screen, .vframe__art { border-radius: 24px; overflow: hidden; }
+.mrow__media, .mcol__media, .lbk__media, .collage__media { box-shadow: 0 14px 36px rgba(74, 43, 32, .1); }
+.iwt:not(.iwt--split) .iwt__grid { border-radius: 32px; overflow: hidden; }
+.iwt__copy:not(.iwt__grid .iwt__copy) { border-radius: 28px; }
+.gift__link, .store, .metal, .sfind__result, .sizes__tips, .spot__panel { border-radius: 24px; overflow: hidden; }
+.mrow--overlap .mrow__copy { border-radius: 28px; box-shadow: var(--sun-shadow); }
+.mrow__row--band { border-radius: 32px; }
+.cmp .is-hl, .cmp thead .is-hl { border-radius: 18px 18px 0 0; }
+.cmp tbody tr:last-child .is-hl { border-radius: 0 0 18px 18px; }
+.bundle__check, .caption-chip, .caption-chip--serif { border-radius: 999px; }
+.social-grid__icon { border-radius: 50%; }
+.coll-hero__media { border-radius: 0; }
+
+/* ---------- Hover lift (matches Sunkissed cards) ---------- */
+.has-motion .gift__link:hover, .has-motion .store:hover { transform: translateY(-6px) rotate(-.3deg); box-shadow: var(--sun-shadow-lg); }
+.has-motion .mcol__item:hover .mcol__img, .has-motion .mrow__row:hover .mrow__img { transform: scale(1.05); }
+
+/* ---------- Sentence-case labels instead of tracked capitals ---------- */
+.ctile__go, .collage__go, .spot__go, .ecard__go, .duo__link, .store__label, .hue__name, .cd__label, .stats__label,
+.note__name, .lbk__num, .cmp__flag, .coll-hero__support, .quote__by, .contact-form label, .sfind label {
+  letter-spacing: 0; text-transform: none; font-weight: 700;
+}
+.ctile__go, .collage__go, .spot__go, .ecard__go, .duo__link { font-size: .875rem; }
+.stats__label, .cd__label { font-size: .875rem; color: inherit; opacity: .8; }
+.cmp th, .sizes th, .sfind th { letter-spacing: 0; text-transform: none; font-size: .875rem; }
+.cmp__flag { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--coral); color: #fffaf2; font-size: .72rem; }
+.sfind button:not(.btn) { letter-spacing: 0; text-transform: none; }
+.lbk__num { font-family: var(--font-heading); font-weight: 400; font-size: 1rem; }
+
+/* ---------- Stats band: Fraunces numbers in coral ---------- */
+.stats__value { color: var(--coral); }
+.color-scheme-4 .stats__value, .color-scheme-5 .stats__value, .color-scheme-6 .stats__value, .color-scheme-7 .stats__value { color: #fffaf2; }
+
+/* ---------- Video reviews (TikTok style): rounded phone screens, pill product chips ---------- */
+.vrev.rail__track { gap: 16px; }
+.vrev__screen { border-radius: 22px; box-shadow: 0 16px 34px rgba(37, 20, 13, .2); }
+.has-motion .vrev__card:hover .vrev__screen { transform: translateY(-6px) rotate(-.4deg); }
+.vrev__art { background: #f1dfc8; }
+.vrev__stars { color: #ffd7a8; }
+.vrev__progress { border-radius: 0 0 22px 22px; overflow: hidden; }
+.vrev__playicon { background: rgba(233, 111, 88, .85); }
+.vrev__product { border: 0; border-radius: 16px; background: var(--card); box-shadow: 0 6px 18px rgba(74, 43, 32, .08); }
+.vrev__thumb { border-radius: 12px; }
+.vrev__title { font-family: var(--font-heading); font-weight: 400; font-size: .95rem; }
+.vfeed__screen, .vfeed__media { border-radius: 24px; overflow: hidden; }
+
+/* ---------- Multicolumn: icon tiles & numbers in the Sunkissed palette ---------- */
+.mcol__icon { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--card); color: var(--ocean); }
+.mcol--center .mcol__icon { justify-self: center; }
+.mcol__num { color: var(--coral); }
+
+/* ---------- Video section: rounded frame, coral play button ---------- */
+.vframe__play { background: rgba(233, 111, 88, .92); color: #fffaf2; }
+
+/* ---------- Countdown: pill units ---------- */
+.cd__unit, .cd__num { border-radius: 18px; }
+
+/* Higher-specificity follow-ups */
+body .iwt--inset .iwt__copy, body .iwt--card .iwt__copy, body .iwt__copy--float { border-radius: 28px; }
+body .quote__by, body .quote figure .quote__by, body .coll-hero .coll-hero__support { letter-spacing: 0; text-transform: none; font-weight: 700; }
+body .quotes--lined .quote__by { font-size: .82rem; }
+body .quote__by span { letter-spacing: 0; text-transform: none; font-size: .78rem; }
+body .coll-hero--overlay .coll-hero__support { font-size: .82rem; }
