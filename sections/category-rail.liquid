@@ -23,7 +23,11 @@
                 {%- if img != blank -%}
                   {%- render 'responsive-image', image: img, max: 700, sizes: '(min-width: 990px) 22vw, 70vw', class: 'catrail__img' -%}
                 {%- else -%}
-                  {%- cycle 'top', 'bottom', 'rug', 'coat', 'bag' as art -%}
+                  {%- liquid
+                    assign arts = 'top,bottom,rug,coat,bag' | split: ','
+                    assign ai = forloop.index0 | modulo: arts.size
+                    assign art = arts[ai]
+                  -%}
                   <span class="art-fallback catrail__img">{%- render 'cosmetic-art', name: art -%}</span>
                 {%- endif -%}
               </span>

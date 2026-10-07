@@ -254,3 +254,8 @@
   .coll .product-grid { column-gap: 12px; row-gap: 16px; }
   .coll .card__title { font-size: 1rem; }
 }
+@media (max-width: 400px) {
+  .coll__tools { flex-wrap: wrap; gap: 10px; }
+  .coll__actions { flex: 1 1 100%; justify-content: space-between; }
+  .coll__sort-select { max-width: 160px; }
+}

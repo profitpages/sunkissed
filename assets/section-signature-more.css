@@ -151,3 +151,14 @@
   .fbt__item { grid-template-columns: 88px minmax(0, 1fr); align-items: center; gap: 14px; }
   .fbt__item + .fbt__item::before { left: 36px; top: -16px; font-size: 1.1rem; }
 }
+
+/* Sunkissed: rounded welcome popup, pill field + coral button */
+.welcome { overflow: hidden; border-radius: 28px; }
+.welcome::backdrop { background: rgba(45, 29, 26, .55); }
+.welcome__media { background: #f1dfc8; }
+.welcome .input { border-radius: 999px; padding-inline: 20px; }
+.welcome .btn { --_bg: var(--coral); --_bd: var(--coral); --_fg: #fffaf2; }
+.welcome .btn:hover { --_bg: var(--terra); --_bd: var(--terra); }
+.welcome__decline { letter-spacing: 0; text-transform: none; font-size: .82rem; }
+.fbt__item--current .fbt__label { font-size: .72rem; }
+.welcome__decline { font-size: .82rem; }

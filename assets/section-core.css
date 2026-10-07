@@ -238,3 +238,7 @@ a.trust-strip__title:hover { text-decoration: underline; }
 .nl-band--field-box.color-scheme-6 .btn:hover { --_bg: var(--action); --_bd: var(--action); --_fg: #fff; }
 .nl-band.color-scheme-6 .nl-band__text { color: #d6d0cb; }
 @media (max-width: 749px) { .nl-band--field-box.color-scheme-6 .nl-form__field { flex-direction: column; } }
+
+/* Sunkissed: sentence-case benefit labels (Canva product benefits row) */
+.trust-strip__title, .trust-strip--caps .trust-strip__title { font-size: .82rem; letter-spacing: 0; text-transform: none; }
+.footer__legal, .footer__legal a { font-size: .75rem; }

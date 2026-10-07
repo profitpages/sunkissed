@@ -1,4 +1,5 @@
-{%- comment -%} Collection tabs — one tab per collection, each showing a product grid (server-rendered, accessible tabs). {%- endcomment -%}
+{%- comment -%} Collection tabs — one tab per collection, each showing a product grid (server-rendered, accessible tabs).
+  Tabs without a collection show products from the whole store until one is chosen. {%- endcomment -%}
 {{ 'section-content.css' | asset_url | stylesheet_tag }}
 {{ 'section-features.css' | asset_url | stylesheet_tag }}
 {%- liquid
@@ -24,8 +25,19 @@
         {%- assign c = block.settings.collection -%}
         <div class="tabs__panel" role="tabpanel" id="{{ uid }}-panel-{{ forloop.index0 }}" aria-labelledby="{{ uid }}-tab-{{ forloop.index0 }}" data-tab-pane="{{ forloop.index0 }}"{% unless forloop.first %} hidden{% endunless %}>
           <ul class="product-grid" role="list">
+            {%- liquid
+              assign fallback = collections.all
+              assign skip = forloop.index0 | times: s.limit
+              if fallback.products_count <= skip
+                assign skip = 0
+              endif
+            -%}
             {%- if c != blank and c.products_count > 0 -%}
               {%- for product in c.products limit: s.limit -%}
+                <li class="product-grid__item">{%- render 'product-card', product: product, style: s.card_style, section_id: section.id -%}</li>
+              {%- endfor -%}
+            {%- elsif fallback.products_count > 0 -%}
+              {%- for product in fallback.products limit: s.limit offset: skip -%}
                 <li class="product-grid__item">{%- render 'product-card', product: product, style: s.card_style, section_id: section.id -%}</li>
               {%- endfor -%}
             {%- else -%}

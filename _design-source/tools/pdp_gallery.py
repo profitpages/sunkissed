@@ -31,7 +31,7 @@ j['settings'][i + 1:i + 1] = [
     {"type": "checkbox", "id": "show_float", "label": "Float the third product image over the corner", "default": True},
 ]
 for x in j['settings']:
-    if x.get('id') == 'zoom_hint': x['default'] = ''
+    if x.get('id') == 'zoom_hint': x.pop('default', None)
 t = t[:m.start(1)] + '\n' + json.dumps(j, indent=2, ensure_ascii=False) + '\n' + t[m.end(1):]
 open(p, 'w', encoding='utf-8', newline='\n').write(t)
 print('ok')

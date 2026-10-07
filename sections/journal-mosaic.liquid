@@ -16,7 +16,11 @@
             {%- if b.image != blank -%}
               {%- render 'responsive-image', image: b.image, max: 900, sizes: '(min-width: 750px) 25vw, 50vw', class: 'jmosaic__img' -%}
             {%- else -%}
-              {%- cycle 'hero', 'top', 'bag', 'lifestyle', 'dress', 'shoe' as art -%}
+              {%- liquid
+                assign arts = 'hero,top,bag,lifestyle,dress,shoe' | split: ','
+                assign ai = forloop.index0 | modulo: arts.size
+                assign art = arts[ai]
+              -%}
               <div class="art-fallback jmosaic__img">{%- render 'cosmetic-art', name: art -%}</div>
             {%- endif -%}
             {%- if b.caption != blank -%}<span class="jmosaic__cap">{{ b.caption | escape }}</span>{%- endif -%}

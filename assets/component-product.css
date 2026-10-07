@@ -363,3 +363,5 @@ media-gallery { grid-template-columns: 88px minmax(0, 1fr); column-gap: 16px; }
 
 .pdp__fitnote { margin: -8px 0 0; font-size: .78rem; line-height: 1.6; color: #70574c; }
 .pdp__info > .variants + .pdp__fitnote, .pdp__info > * + .pdp__fitnote { margin-top: 12px; }
+.gallery__count { font-size: .72rem; border-radius: 999px; }
+.pdp th, .rte th { font-size: .78rem; }
