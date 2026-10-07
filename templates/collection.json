@@ -105,6 +105,13 @@
         "color_scheme": "scheme-8"
       }
     },
+    "packing": {
+      "type": "packing-list",
+      "settings": {
+        "color_scheme": "scheme-8",
+        "card_scheme": "scheme-1"
+      }
+    },
     "fit": {
       "type": "fit-band",
       "settings": {
@@ -162,6 +169,7 @@
     "grid",
     "editorial",
     "recommended",
+    "packing",
     "fit",
     "review",
     "newsletter"

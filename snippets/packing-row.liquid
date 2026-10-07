@@ -1,0 +1,32 @@
+{%- comment -%}
+  One row of the Packing list: checkbox, thumbnail, title + note, variant select (when the product has options), price.
+  Usage: {% render 'packing-row', product: p, note: 'For the plane', attrs: block.shopify_attributes, checked: true %}
+{%- endcomment -%}
+{%- assign v = product.selected_or_first_available_variant -%}
+<li class="packl__row{% unless product.available %} is-sold{% endunless %}" {{ attrs }}>
+  <label class="packl__check">
+    <input type="checkbox" data-packl-check {% if checked and product.available %}checked{% endif %} {% unless product.available %}disabled{% endunless %} aria-label="{{ product.title | escape }}">
+    <span class="packl__box" aria-hidden="true">{% render 'icon', name: 'check', size: 14 %}</span>
+  </label>
+  <span class="packl__thumb">
+    {%- if product.featured_media -%}
+      {{ product.featured_media.preview_image | image_url: width: 160 | image_tag: loading: 'lazy', widths: '80, 120, 160', sizes: '56px', alt: '' }}
+    {%- else -%}
+      <span class="art-fallback">{%- render 'cosmetic-art', name: 'bag' -%}</span>
+    {%- endif -%}
+  </span>
+  <span class="packl__info">
+    <a class="packl__name" href="{{ product.url }}">{{ product.title | escape }}</a>
+    {%- if note != blank -%}<span class="packl__note">{{ note | escape }}</span>{%- endif -%}
+    {%- if product.has_only_default_variant == false -%}
+      <select class="select packl__variant" data-packl-variant aria-label="{{ product.title | escape }}">
+        {%- for variant in product.variants -%}
+          <option value="{{ variant.id }}" data-price="{{ variant.price }}" {% unless variant.available %}disabled{% endunless %}{% if variant.id == v.id %} selected{% endif %}>{{ variant.title | escape }}</option>
+        {%- endfor -%}
+      </select>
+    {%- else -%}
+      <input type="hidden" data-packl-variant value="{{ v.id }}" data-price="{{ v.price }}">
+    {%- endif -%}
+  </span>
+  <span class="packl__price" data-packl-price>{{ v.price | money }}</span>
+</li>

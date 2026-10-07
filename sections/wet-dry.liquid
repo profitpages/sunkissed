@@ -1,0 +1,68 @@
+{%- comment -%}
+  Wet & dry — a before/after slider showing the same piece dry and straight out of the water (or any two photos),
+  inside a rounded frame with pill labels. Drag the round handle, or use the arrow keys on the slider.
+  Copy and up to three small points sit beside it.
+{%- endcomment -%}
+{{ 'section-sunkissed-more.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'sunkissed-sections.js' | asset_url }}" defer="defer"></script>
+{%- assign s = section.settings -%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    <div class="wetdry">
+      <wet-dry class="wetdry__frame" style="--pos: 50%;">
+        <div class="wetdry__layer wetdry__layer--a">
+          {%- if s.image_a != blank -%}
+            {%- render 'responsive-image', image: s.image_a, max: 1400, sizes: '(min-width: 990px) 55vw, 100vw', class: 'wetdry__img' -%}
+          {%- else -%}
+            <div class="art-fallback wetdry__img">{%- render 'cosmetic-art', name: 'top', tone: 'light' -%}</div>
+          {%- endif -%}
+          <span class="wetdry__label wetdry__label--a">{{ s.label_a | escape }}</span>
+        </div>
+        <div class="wetdry__layer wetdry__layer--b" aria-hidden="true">
+          {%- if s.image_b != blank -%}
+            {%- render 'responsive-image', image: s.image_b, max: 1400, sizes: '(min-width: 990px) 55vw, 100vw', class: 'wetdry__img' -%}
+          {%- else -%}
+            <div class="art-fallback wetdry__img wetdry__img--wet">{%- render 'cosmetic-art', name: 'top' -%}</div>
+          {%- endif -%}
+          <span class="wetdry__label wetdry__label--b">{{ s.label_b | escape }}</span>
+        </div>
+        <span class="wetdry__handle" aria-hidden="true">{% render 'icon', name: 'chevron-left', size: 14 %}{% render 'icon', name: 'chevron-right', size: 14 %}</span>
+        <input class="wetdry__range" type="range" min="0" max="100" value="50" aria-label="{{ s.slider_label | escape }}">
+      </wet-dry>
+      <div class="wetdry__copy">
+        {%- if s.kicker != blank -%}<p class="kicker kicker--accent">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="wetdry__text rte">{{ s.text }}</div>{%- endif -%}
+        {%- assign points = s.point_1 | append: '|' | append: s.point_2 | append: '|' | append: s.point_3 | split: '|' -%}
+        <ul class="wetdry__points" role="list">
+          {%- for pt in points -%}{%- if pt != blank -%}<li>{% render 'icon', name: 'check', size: 16 %}<span>{{ pt | escape }}</span></li>{%- endif -%}{%- endfor -%}
+        </ul>
+        {%- if s.button_label != blank -%}<a class="btn btn--outline" href="{{ s.button_link | default: routes.all_products_collection_url }}">{{ s.button_label | escape }}</a>{%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Wet & dry",
+  "class": "section-wet-dry",
+  "settings": [
+    { "type": "image_picker", "id": "image_a", "label": "First image (left)", "info": "Use two photos of the same size and framing." },
+    { "type": "text", "id": "label_a", "label": "First label", "default": "Dry" },
+    { "type": "image_picker", "id": "image_b", "label": "Second image (right)" },
+    { "type": "text", "id": "label_b", "label": "Second label", "default": "Wet" },
+    { "type": "text", "id": "slider_label", "label": "Slider label (screen readers)", "default": "Compare dry and wet" },
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "See it wet" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Same colour, in and out of the water" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Drag to compare. Show customers how your fabric looks straight out of the sea — no surprises after the first swim.</p>" },
+    { "type": "text", "id": "point_1", "label": "Point 1", "default": "Fully lined, never sheer when wet" },
+    { "type": "text", "id": "point_2", "label": "Point 2", "default": "Colour stays rich after salt and chlorine" },
+    { "type": "text", "id": "point_3", "label": "Point 3", "default": "Dries quickly between swims" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop swim" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "Wet & dry" }]
+}
+{% endschema %}

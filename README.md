@@ -120,6 +120,19 @@ The three Canva pages used three brand names (Sunkissed / Marea Sol / Solenne Co
 | Collection intro | `sections/collection-intro.liquid` |
 
 - These styles are in `assets/section-sunkissed.css`; the skin is in `assets/sunkissed.css`.
+
+### Extra sections (added after the Canva build)
+| Section | What it does | Placed on |
+|---|---|---|
+| Set builder | Pick a top and a bottom (from two collections), size each separately, see the set total, and add both to the bag in one click | Home |
+| Coverage finder | Two pill questions (coverage, support). Shows the first result block that suits both answers, with a photo and a link to its collection | Home |
+| Postcard edits | Destination edits as tilted postcards with a perforated stamp, a note and a postmark; they straighten on hover | Home |
+| Packing list | A product checklist with a luggage-tag photo. Untick what you don't need; the total updates; "Add checked to bag" | Collection |
+| Care ritual | Numbered swim-care steps (rinse · wash · dry flat · shade) in rounded cards joined by a wave line | Product |
+| Wet & dry | A before/after slider (drag or arrow keys) comparing a piece dry and wet, with three short proof points | Product |
+
+- Their styles are in `assets/section-sunkissed-more.css` and their JavaScript in `assets/sunkissed-sections.js`. Adding to the bag reuses the theme cart, so the drawer opens and the count updates.
+- Set builder, packing list and coverage finder fill themselves from your store's products and collections until you pick your own, so they never show empty.
 - All the inherited sections (size finder, lookbook, shop by colour, fit & care, FAQ, video reviews, multirow, multicolumn…) are restyled by the skin and available in *Add section*.
 
 ## 5. Metafields used (all optional)

@@ -143,13 +143,104 @@
         "collection_4"
       ]
     },
+    "set_builder": {
+      "type": "set-builder",
+      "settings": {}
+    },
     "fit": {
       "type": "fit-band",
       "settings": {}
     },
+    "coverage": {
+      "type": "coverage-finder",
+      "settings": {},
+      "blocks": {
+        "result_1": {
+          "type": "result",
+          "settings": {
+            "coverage": "minimal",
+            "support": "any",
+            "heading": "Triangle tops & cheeky briefs",
+            "text": "<p>Adjustable ties and a barely-there cut for maximum sun.</p>",
+            "link_label": "Shop triangle sets"
+          }
+        },
+        "result_2": {
+          "type": "result",
+          "settings": {
+            "coverage": "moderate",
+            "support": "high",
+            "heading": "Underwire & balconette tops",
+            "text": "<p>Lift and hold for long swims, with a classic brief.</p>",
+            "link_label": "Shop supportive tops"
+          }
+        },
+        "result_3": {
+          "type": "result",
+          "settings": {
+            "coverage": "moderate",
+            "support": "any",
+            "heading": "Bralettes & high-cut bottoms",
+            "text": "<p>Soft structure with a sculpting line through the hip.</p>",
+            "link_label": "Shop the edit"
+          }
+        },
+        "result_4": {
+          "type": "result",
+          "settings": {
+            "coverage": "full",
+            "support": "any",
+            "heading": "One-pieces & high-waist sets",
+            "text": "<p>Smoothing fabrics and full-coverage cuts that stay put.</p>",
+            "link_label": "Shop one-pieces"
+          }
+        }
+      },
+      "block_order": [
+        "result_1",
+        "result_2",
+        "result_3",
+        "result_4"
+      ]
+    },
     "promo": {
       "type": "promo-panel",
       "settings": {}
+    },
+    "postcards": {
+      "type": "postcard-edits",
+      "settings": {},
+      "blocks": {
+        "postcard_1": {
+          "type": "postcard",
+          "settings": {
+            "place": "Amalfi",
+            "note": "Lemon trees, steep steps, long lunches.",
+            "postmark": "Coast edit · No. 01"
+          }
+        },
+        "postcard_2": {
+          "type": "postcard",
+          "settings": {
+            "place": "Tulum",
+            "note": "Cenote swims and linen at sundown.",
+            "postmark": "Coast edit · No. 02"
+          }
+        },
+        "postcard_3": {
+          "type": "postcard",
+          "settings": {
+            "place": "Byron Bay",
+            "note": "Early surf, bare feet, salt hair.",
+            "postmark": "Coast edit · No. 03"
+          }
+        }
+      },
+      "block_order": [
+        "postcard_1",
+        "postcard_2",
+        "postcard_3"
+      ]
     },
     "reviews": {
       "type": "testimonials",
@@ -309,8 +400,11 @@
     "story",
     "categories",
     "best_sellers",
+    "set_builder",
     "fit",
+    "coverage",
     "promo",
+    "postcards",
     "reviews",
     "journal",
     "care",

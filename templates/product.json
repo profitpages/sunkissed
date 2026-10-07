@@ -203,6 +203,10 @@
         "row_5"
       ]
     },
+    "wet_dry": {
+      "type": "wet-dry",
+      "settings": {}
+    },
     "pairing": {
       "type": "frequently-bought",
       "settings": {
@@ -242,6 +246,50 @@
       "block_order": [
         "stat_1",
         "stat_2"
+      ]
+    },
+    "care": {
+      "type": "care-ritual",
+      "settings": {},
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "drop",
+            "title": "Rinse",
+            "text": "Rinse in cool fresh water straight after salt or chlorine."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "care-hand",
+            "title": "Wash gently",
+            "text": "Hand wash with a mild detergent — never the machine."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "icon": "care-flat",
+            "title": "Dry flat",
+            "text": "Press out water in a towel and dry flat, never wrung."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "icon": "umbrella",
+            "title": "Keep in shade",
+            "text": "Dry and store away from direct sun to keep colour rich."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
       ]
     },
     "size_finder": {
@@ -350,9 +398,11 @@
     "main",
     "benefits",
     "details",
+    "wet_dry",
     "pairing",
     "reviews",
     "materials",
+    "care",
     "size_finder",
     "recommendations",
     "recent",
