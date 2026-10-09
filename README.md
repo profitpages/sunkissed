@@ -158,3 +158,6 @@ The three Canva pages used three brand names (Sunkissed / Marea Sol / Solenne Co
 - `beach_copy.py` is the copy pass.
 - Theme Check: no errors.
 - Mobile audit at 375 and 320px: no page overflow on home, collection, product, cart and search.
+
+## Profit Pages add-ons
+Quantity breaks, bundle, reviews and cart upsells come from the store-builder kit (`scripts/theme-addons`). After regenerating templates with `gen_templates.py`, re-run `node store-builder/scripts/theme-addons/apply.cjs <this folder> <key>` so `templates/product.json` gets its quantity-breaks and bundle blocks back.

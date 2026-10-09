@@ -32,13 +32,20 @@
       assign heading = heading | escape
     endif
   -%}
-  <div class="pp-bundle pp-bundle--list" data-pp-bundle data-handle="{{ product.handle }}" data-discount-type="{{ offer.discountType | escape }}" data-discount-value="{{ value }}" data-money-format="{{ shop.money_format | strip_html | escape }}">
+  <div class="pp-bundle pp-bundle--look" data-pp-bundle data-handle="{{ product.handle }}" data-discount-type="{{ offer.discountType | escape }}" data-discount-value="{{ value }}" data-money-format="{{ shop.money_format | strip_html | escape }}">
     <div class="pp-bundle__head">
       <p class="pp-bundle__heading kicker">{{ heading }}</p>
       {%- if off > 0 -%}
         {%- if offer.discountType == 'fixed' -%}{%- assign save_label = off | money_without_trailing_zeros -%}{%- else -%}{%- assign save_label = value | append: '%' -%}{%- endif -%}
         <span class="pp-bundle__badge badge">{{ 'addons.bundle_save' | t: amount: save_label }}</span>
       {%- endif -%}
+    </div>
+    <div class="pp-bundle__look" aria-hidden="true">
+      <span class="pp-bundle__look-img">{%- assign img = variant.featured_image | default: product.featured_image -%}{%- if img -%}{{ img | image_url: width: 360 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span>
+      {%- for c in companions -%}
+        <span class="pp-bundle__plus">+</span>
+        <span class="pp-bundle__look-img">{%- if c.featured_image -%}{{ c.featured_image | image_url: width: 360 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span>
+      {%- endfor -%}
     </div>
     <ul class="pp-bundle__items" role="list">
       <li class="pp-bundle__item is-anchor" data-pp-bundle-row>
@@ -79,7 +86,7 @@
         <strong data-pp-bundle-total>{{ pay | money }}</strong>
         <s data-pp-bundle-compare{% if off == 0 %} hidden{% endif %}>{{ total | money }}</s>
       </p>
-      <button type="button" class="btn btn--solid btn--square pp-bundle__add" data-pp-bundle-add>
+      <button type="button" class="btn btn--block pp-bundle__add" data-pp-bundle-add>
         <span>{{ 'addons.bundle_add' | t }}</span>
       </button>
     </div>

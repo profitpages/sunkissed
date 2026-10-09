@@ -77,6 +77,18 @@
             "in_stock_text": "",
             "threshold": 5
           }
+        },
+        "quantity_breaks": {
+          "type": "quantity_breaks",
+          "settings": {
+            "heading": "More to love, less to pay"
+          }
+        },
+        "bundle": {
+          "type": "bundle",
+          "settings": {
+            "heading": "Wear it with"
+          }
         }
       },
       "block_order": [
@@ -88,7 +100,9 @@
         "price_6",
         "variant_picker_7",
         "fit_note_8",
+        "quantity_breaks",
         "buy_buttons_9",
+        "bundle",
         "inventory_10"
       ]
     },

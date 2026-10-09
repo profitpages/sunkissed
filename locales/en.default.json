@@ -371,14 +371,14 @@
     "title": "{{ value }} gift card"
   },
   "addons": {
-    "qb_heading": "Buy more, save more",
+    "qb_heading": "More to love, less to pay",
     "qb_each": "{{ price }} each",
     "qb_save": "Save {{ amount }}",
-    "bundle_kicker": "Pairs well with",
+    "bundle_kicker": "Wear it with",
     "bundle_this": "This item",
     "bundle_save": "Save {{ amount }}",
-    "bundle_total": "Total for the set",
-    "bundle_add": "Add the set to cart",
+    "bundle_total": "The set",
+    "bundle_add": "Add the set to bag",
     "reviews_more": "More reviews",
     "reward_percent_html": "You're <strong>{{ amount }}</strong> away from {{ percent }}% off.",
     "reward_gift_html": "You're <strong>{{ amount }}</strong> away from a free gift.",
@@ -386,8 +386,8 @@
     "reward_ship_short": "Free shipping",
     "reward_percent_short": "{{ percent }}% off",
     "reward_gift_short": "Free gift",
-    "timer_default": "Your cart is reserved for {{ time }}",
-    "upsells_heading": "Complete the look",
+    "timer_default": "Your bag is held for {{ time }}",
+    "upsells_heading": "A little extra",
     "payment_methods": "Payment methods we accept"
   }
 }

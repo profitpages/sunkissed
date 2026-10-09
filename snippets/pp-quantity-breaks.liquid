@@ -10,7 +10,7 @@
   assign qb = product.metafields.profitpages.quantity_breaks.value
 -%}
 {%- if addons.active and qb.tiers.size > 1 -%}
-  <fieldset class="pp-qb pp-qb--rows" data-pp-qb data-handle="{{ product.handle }}" data-form="{{ form_id }}">
+  <fieldset class="pp-qb pp-qb--tiles" data-pp-qb data-handle="{{ product.handle }}" data-form="{{ form_id }}">
     {%- if heading == blank -%}{%- assign heading = 'addons.qb_heading' | t -%}{%- else -%}{%- assign heading = heading | escape -%}{%- endif -%}
     <legend class="pp-qb__legend kicker">{{ heading }}</legend>
     <div class="pp-qb__tiers">
