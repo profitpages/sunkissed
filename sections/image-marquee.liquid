@@ -39,38 +39,124 @@
 
 {% schema %}
 {
-  "name": "Image marquee",
+  "name": "t:sections.image-marquee.name",
   "class": "section-image-marquee",
   "max_blocks": 12,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "#Sunkissed" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Seen by the sea" },
-    { "type": "range", "id": "height", "label": "Photo height", "min": 200, "max": 420, "step": 10, "unit": "px", "default": 300 },
-    { "type": "range", "id": "speed", "label": "Loop duration", "min": 20, "max": 90, "step": 5, "unit": "s", "default": 45 },
-    { "type": "checkbox", "id": "tilt", "label": "Tilt photos", "default": true },
-    { "type": "checkbox", "id": "reverse", "label": "Scroll right to left", "default": false },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.image-marquee.settings.kicker.label",
+      "default": "#Sunkissed"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.image-marquee.settings.heading.label",
+      "default": "Seen by the sea"
+    },
+    {
+      "type": "range",
+      "id": "height",
+      "label": "t:sections.image-marquee.settings.height.label",
+      "min": 200,
+      "max": 420,
+      "step": 10,
+      "unit": "px",
+      "default": 300
+    },
+    {
+      "type": "range",
+      "id": "speed",
+      "label": "t:sections.image-marquee.settings.speed.label",
+      "min": 20,
+      "max": 90,
+      "step": 5,
+      "unit": "s",
+      "default": 45
+    },
+    {
+      "type": "checkbox",
+      "id": "tilt",
+      "label": "t:sections.image-marquee.settings.tilt.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "reverse",
+      "label": "t:sections.image-marquee.settings.reverse.label",
+      "default": false
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.image-marquee.settings.color_scheme.label",
+      "default": "scheme-2"
+    }
   ],
   "blocks": [
     {
-      "type": "photo", "name": "Photo",
+      "type": "photo",
+      "name": "t:sections.image-marquee.blocks.photo.name",
       "settings": [
-        { "type": "image_picker", "id": "image", "label": "Image" },
-        { "type": "text", "id": "caption", "label": "Caption chip" },
-        { "type": "url", "id": "link", "label": "Link" }
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.image-marquee.blocks.photo.settings.image.label"
+        },
+        {
+          "type": "text",
+          "id": "caption",
+          "label": "t:sections.image-marquee.blocks.photo.settings.caption.label"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.image-marquee.blocks.photo.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Image marquee",
+      "name": "t:sections.image-marquee.presets.presets__1.name",
       "blocks": [
-        { "type": "photo", "settings": { "caption": "Barefoot mornings" } },
-        { "type": "photo", "settings": { "caption": "" } },
-        { "type": "photo", "settings": { "caption": "Blue hour" } },
-        { "type": "photo", "settings": { "caption": "" } },
-        { "type": "photo", "settings": { "caption": "Packed for pleasure" } },
-        { "type": "photo", "settings": { "caption": "" } }
+        {
+          "type": "photo",
+          "settings": {
+            "caption": "Barefoot mornings"
+          }
+        },
+        {
+          "type": "photo",
+          "settings": {
+            "caption": ""
+          }
+        },
+        {
+          "type": "photo",
+          "settings": {
+            "caption": "Blue hour"
+          }
+        },
+        {
+          "type": "photo",
+          "settings": {
+            "caption": ""
+          }
+        },
+        {
+          "type": "photo",
+          "settings": {
+            "caption": "Packed for pleasure"
+          }
+        },
+        {
+          "type": "photo",
+          "settings": {
+            "caption": ""
+          }
+        }
       ]
     }
   ]

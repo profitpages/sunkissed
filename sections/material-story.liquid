@@ -43,33 +43,91 @@
 
 {% schema %}
 {
-  "name": "Material story",
+  "name": "t:sections.material-story.name",
   "class": "section-material-story",
   "max_blocks": 4,
   "settings": [
-    { "type": "image_picker", "id": "image", "label": "Image", "info": "On product pages, defaults to the product's second image." },
-    { "type": "text", "id": "badge", "label": "Badge", "default": "Made for salt, sun, and a second life." },
-    { "type": "color_scheme", "id": "badge_scheme", "label": "Badge color scheme", "default": "scheme-5" },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Made with intention" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "The material story is softer on skin — and shore." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Tell the story of your fabric here: where the yarn comes from, how it is made to hold its shape, and why it feels good to wear.</p>" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" }
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.material-story.settings.image.label",
+      "info": "t:sections.material-story.settings.image.info"
+    },
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "t:sections.material-story.settings.badge.label",
+      "default": "Made for salt, sun, and a second life."
+    },
+    {
+      "type": "color_scheme",
+      "id": "badge_scheme",
+      "label": "t:sections.material-story.settings.badge_scheme.label",
+      "default": "scheme-5"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.material-story.settings.kicker.label",
+      "default": "Made with intention"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.material-story.settings.heading.label",
+      "default": "The material story is softer on skin — and shore."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.material-story.settings.text.label",
+      "default": "<p>Tell the story of your fabric here: where the yarn comes from, how it is made to hold its shape, and why it feels good to wear.</p>"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.material-story.settings.color_scheme.label",
+      "default": "scheme-2"
+    }
   ],
   "blocks": [
     {
-      "type": "stat", "name": "Stat",
+      "type": "stat",
+      "name": "t:sections.material-story.blocks.stat.name",
       "settings": [
-        { "type": "text", "id": "value", "label": "Value", "default": "78%" },
-        { "type": "text", "id": "label", "label": "Label", "default": "recycled nylon shell" }
+        {
+          "type": "text",
+          "id": "value",
+          "label": "t:sections.material-story.blocks.stat.settings.value.label",
+          "default": "78%"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.material-story.blocks.stat.settings.label.label",
+          "default": "recycled nylon shell"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Material story",
+      "name": "t:sections.material-story.presets.presets__1.name",
       "blocks": [
-        { "type": "stat", "settings": { "value": "78%", "label": "recycled nylon shell" } },
-        { "type": "stat", "settings": { "value": "UPF 50+", "label": "sun-smart fabric protection" } }
+        {
+          "type": "stat",
+          "settings": {
+            "value": "78%",
+            "label": "recycled nylon shell"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "UPF 50+",
+            "label": "sun-smart fabric protection"
+          }
+        }
       ]
     }
   ]

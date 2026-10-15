@@ -45,21 +45,21 @@
 
 {% schema %}
 {
-  "name": "Newsletter",
+  "name": "t:sections.newsletter.name",
   "class": "section-newsletter",
   "settings": [
     {
       "type": "select",
       "id": "layout",
-      "label": "Layout",
+      "label": "t:sections.newsletter.settings.layout.label",
       "options": [
         {
           "value": "center",
-          "label": "Centered"
+          "label": "t:sections.newsletter.settings.layout.options__1.label"
         },
         {
           "value": "split",
-          "label": "Split"
+          "label": "t:sections.newsletter.settings.layout.options__2.label"
         }
       ],
       "default": "center"
@@ -67,15 +67,15 @@
     {
       "type": "select",
       "id": "field_style",
-      "label": "Email field style",
+      "label": "t:sections.newsletter.settings.field_style.label",
       "options": [
         {
           "value": "box",
-          "label": "Boxed field + button"
+          "label": "t:sections.newsletter.settings.field_style.options__1.label"
         },
         {
           "value": "line",
-          "label": "Underlined field + text button"
+          "label": "t:sections.newsletter.settings.field_style.options__2.label"
         }
       ],
       "default": "box"
@@ -83,51 +83,51 @@
     {
       "type": "text",
       "id": "kicker",
-      "label": "Eyebrow",
+      "label": "t:sections.newsletter.settings.kicker.label",
       "default": "Join the community"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.newsletter.settings.heading.label",
       "default": "Get 10% off your first order"
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Text",
+      "label": "t:sections.newsletter.settings.text.label",
       "default": "<p>Be the first to discover new collections, exclusive offers, and styling inspiration.</p>"
     },
     {
       "type": "text",
       "id": "placeholder",
-      "label": "Field placeholder",
+      "label": "t:sections.newsletter.settings.placeholder.label",
       "default": "Enter your email address"
     },
     {
       "type": "text",
       "id": "button_label",
-      "label": "Button label",
+      "label": "t:sections.newsletter.settings.button_label.label",
       "default": "Join us"
     },
     {
       "type": "text",
       "id": "consent",
-      "label": "Small print"
+      "label": "t:sections.newsletter.settings.consent.label"
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Color scheme",
+      "label": "t:sections.newsletter.settings.color_scheme.label",
       "default": "scheme-5"
     }
   ],
   "presets": [
     {
-      "name": "Newsletter"
+      "name": "t:sections.newsletter.presets.presets__1.name"
     },
     {
-      "name": "Newsletter — olive band",
+      "name": "t:sections.newsletter.presets.presets__2.name",
       "settings": {
         "color_scheme": "scheme-8",
         "layout": "split",

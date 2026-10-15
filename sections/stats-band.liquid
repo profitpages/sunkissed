@@ -18,34 +18,95 @@
 
 {% schema %}
 {
-  "name": "By the numbers",
+  "name": "t:sections.stats-band.name",
   "class": "section-stats",
   "max_blocks": 4,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Our promise, in numbers" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Made to stay" },
-    { "type": "richtext", "id": "text", "label": "Text" },
-    { "type": "paragraph", "content": "Only publish figures you can stand behind." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-5" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.stats-band.settings.kicker.label",
+      "default": "Our promise, in numbers"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.stats-band.settings.heading.label",
+      "default": "Made to stay"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.stats-band.settings.text.label"
+    },
+    {
+      "type": "paragraph",
+      "content": "t:sections.stats-band.settings.paragraph__4.content"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.stats-band.settings.color_scheme.label",
+      "default": "scheme-5"
+    }
   ],
   "blocks": [
     {
-      "type": "stat", "name": "Figure",
+      "type": "stat",
+      "name": "t:sections.stats-band.blocks.stat.name",
       "settings": [
-        { "type": "number", "id": "value", "label": "Number", "default": 30 },
-        { "type": "text", "id": "suffix", "label": "Suffix", "default": "-day" },
-        { "type": "text", "id": "label", "label": "Label", "default": "Easy returns" }
+        {
+          "type": "number",
+          "id": "value",
+          "label": "t:sections.stats-band.blocks.stat.settings.value.label",
+          "default": 30
+        },
+        {
+          "type": "text",
+          "id": "suffix",
+          "label": "t:sections.stats-band.blocks.stat.settings.suffix.label",
+          "default": "-day"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.stats-band.blocks.stat.settings.label.label",
+          "default": "Easy returns"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "By the numbers",
+      "name": "t:sections.stats-band.presets.presets__1.name",
       "blocks": [
-        { "type": "stat" },
-        { "type": "stat", "settings": { "value": 1, "suffix": "-year", "label": "Warranty on every piece" } },
-        { "type": "stat", "settings": { "value": 5, "suffix": "", "label": "Free returns" } },
-        { "type": "stat", "settings": { "value": 40, "suffix": "+", "label": "Fabrics to choose from" } }
+        {
+          "type": "stat"
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": 1,
+            "suffix": "-year",
+            "label": "Warranty on every piece"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": 5,
+            "suffix": "",
+            "label": "Free returns"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": 40,
+            "suffix": "+",
+            "label": "Fabrics to choose from"
+          }
+        }
       ]
     }
   ]

@@ -41,58 +41,198 @@
 
 {% schema %}
 {
-  "name": "Multirow",
+  "name": "t:sections.multirow.name",
   "class": "section-multirow",
   "max_blocks": 8,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Made for the way you live" },
-    { "type": "richtext", "id": "text", "label": "Text" },
     {
-      "type": "select", "id": "layout", "label": "Row style",
-      "options": [{ "value": "split", "label": "Image beside text" }, { "value": "overlap", "label": "Text card overlapping the image" }],
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.multirow.settings.kicker.label"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.multirow.settings.heading.label",
+      "default": "Made for the way you live"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.multirow.settings.text.label"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "t:sections.multirow.settings.layout.label",
+      "options": [
+        {
+          "value": "split",
+          "label": "t:sections.multirow.settings.layout.options__1.label"
+        },
+        {
+          "value": "overlap",
+          "label": "t:sections.multirow.settings.layout.options__2.label"
+        }
+      ],
       "default": "split"
     },
     {
-      "type": "select", "id": "image_width", "label": "Image width",
-      "options": [{ "value": "50", "label": "Half" }, { "value": "60", "label": "Wide (60%)" }],
+      "type": "select",
+      "id": "image_width",
+      "label": "t:sections.multirow.settings.image_width.label",
+      "options": [
+        {
+          "value": "50",
+          "label": "t:sections.multirow.settings.image_width.options__1.label"
+        },
+        {
+          "value": "60",
+          "label": "t:sections.multirow.settings.image_width.options__2.label"
+        }
+      ],
       "default": "60"
     },
     {
-      "type": "select", "id": "image_ratio", "label": "Image shape",
-      "options": [{ "value": "auto", "label": "Fill the row" }, { "value": "landscape", "label": "Landscape 4:3" }, { "value": "tall", "label": "Portrait 4:5" }, { "value": "square", "label": "Square" }],
+      "type": "select",
+      "id": "image_ratio",
+      "label": "t:sections.multirow.settings.image_ratio.label",
+      "options": [
+        {
+          "value": "auto",
+          "label": "t:sections.multirow.settings.image_ratio.options__1.label"
+        },
+        {
+          "value": "landscape",
+          "label": "t:sections.multirow.settings.image_ratio.options__2.label"
+        },
+        {
+          "value": "tall",
+          "label": "t:sections.multirow.settings.image_ratio.options__3.label"
+        },
+        {
+          "value": "square",
+          "label": "t:sections.multirow.settings.image_ratio.options__4.label"
+        }
+      ],
       "default": "landscape"
     },
-    { "type": "checkbox", "id": "alternate", "label": "Alternate image sides", "default": true },
-    { "type": "range", "id": "row_gap", "label": "Space between rows", "min": 0, "max": 120, "step": 8, "unit": "px", "default": 72 },
     {
-      "type": "select", "id": "button_style", "label": "Button style",
-      "options": [{ "value": "link", "label": "Underlined link" }, { "value": "outline", "label": "Outline" }, { "value": "solid", "label": "Solid" }],
+      "type": "checkbox",
+      "id": "alternate",
+      "label": "t:sections.multirow.settings.alternate.label",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "row_gap",
+      "label": "t:sections.multirow.settings.row_gap.label",
+      "min": 0,
+      "max": 120,
+      "step": 8,
+      "unit": "px",
+      "default": 72
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": "t:sections.multirow.settings.button_style.label",
+      "options": [
+        {
+          "value": "link",
+          "label": "t:sections.multirow.settings.button_style.options__1.label"
+        },
+        {
+          "value": "outline",
+          "label": "t:sections.multirow.settings.button_style.options__2.label"
+        },
+        {
+          "value": "solid",
+          "label": "t:sections.multirow.settings.button_style.options__3.label"
+        }
+      ],
       "default": "link"
     },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.multirow.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "row", "name": "Row",
+      "type": "row",
+      "name": "t:sections.multirow.blocks.row.name",
       "settings": [
-        { "type": "image_picker", "id": "image", "label": "Image" },
-        { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Craftsmanship" },
-        { "type": "text", "id": "heading", "label": "Heading", "default": "Built by hand, made to stay" },
-        { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Pattern-cut in our studio and made in small runs by makers we know by name.</p>" },
-        { "type": "text", "id": "button_label", "label": "Button label", "default": "Discover our craft" },
-        { "type": "url", "id": "button_link", "label": "Button link" },
-        { "type": "color_scheme", "id": "color_scheme", "label": "Row color scheme", "info": "Pick a different scheme to give this row its own background band." }
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.multirow.blocks.row.settings.image.label"
+        },
+        {
+          "type": "text",
+          "id": "kicker",
+          "label": "t:sections.multirow.blocks.row.settings.kicker.label",
+          "default": "Craftsmanship"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "t:sections.multirow.blocks.row.settings.heading.label",
+          "default": "Built by hand, made to stay"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "t:sections.multirow.blocks.row.settings.text.label",
+          "default": "<p>Pattern-cut in our studio and made in small runs by makers we know by name.</p>"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "t:sections.multirow.blocks.row.settings.button_label.label",
+          "default": "Discover our craft"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "t:sections.multirow.blocks.row.settings.button_link.label"
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": "t:sections.multirow.blocks.row.settings.color_scheme.label",
+          "info": "t:sections.multirow.blocks.row.settings.color_scheme.info"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Multirow",
+      "name": "t:sections.multirow.presets.presets__1.name",
       "blocks": [
-        { "type": "row" },
-        { "type": "row", "settings": { "kicker": "Materials", "heading": "Natural, considered materials", "text": "<p>Silk, linen, merino and recycled satin — chosen to feel as good as they look.</p>", "button_label": "Our materials" } },
-        { "type": "row", "settings": { "kicker": "Delivery", "heading": "Free shipping and easy returns", "text": "<p>Free shipping on orders over $120 and free returns within 30 days.</p>", "button_label": "How delivery works" } }
+        {
+          "type": "row"
+        },
+        {
+          "type": "row",
+          "settings": {
+            "kicker": "Materials",
+            "heading": "Natural, considered materials",
+            "text": "<p>Silk, linen, merino and recycled satin — chosen to feel as good as they look.</p>",
+            "button_label": "Our materials"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "kicker": "Delivery",
+            "heading": "Free shipping and easy returns",
+            "text": "<p>Free shipping on orders over $120 and free returns within 30 days.</p>",
+            "button_label": "How delivery works"
+          }
+        }
       ]
     }
   ]

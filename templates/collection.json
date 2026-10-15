@@ -60,7 +60,7 @@
         "columns": 4,
         "columns_mobile": "2",
         "card_style": "boxed",
-        "image_ratio": "portrait",
+        "image_ratio": "adapt",
         "quick_add_position": "below",
         "per_page": 12,
         "load_more": true,
@@ -99,7 +99,7 @@
         "columns": 4,
         "layout": "carousel",
         "card_style": "boxed",
-        "image_ratio": "portrait",
+        "image_ratio": "adapt",
         "card_button": "solid",
         "show_rating": false,
         "color_scheme": "scheme-8"

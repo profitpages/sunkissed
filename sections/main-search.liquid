@@ -62,13 +62,13 @@
 
 {% schema %}
 {
-  "name": "Search results",
+  "name": "t:sections.main-search.name",
   "class": "section-main-search",
   "settings": [
     {
       "type": "range",
       "id": "per_page",
-      "label": "Results per page",
+      "label": "t:sections.main-search.settings.per_page.label",
       "min": 8,
       "max": 36,
       "step": 4,
@@ -77,14 +77,14 @@
     {
       "type": "text",
       "id": "suggestions",
-      "label": "Popular searches",
+      "label": "t:sections.main-search.settings.suggestions.label",
       "default": "bikinis, one-pieces, cover-ups, totes",
-      "info": "Comma separated."
+      "info": "t:sections.main-search.settings.suggestions.info"
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Color scheme",
+      "label": "t:sections.main-search.settings.color_scheme.label",
       "default": "scheme-1"
     }
   ]

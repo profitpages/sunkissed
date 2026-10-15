@@ -71,56 +71,228 @@
 
 {% schema %}
 {
-  "name": "Coverage finder",
+  "name": "t:sections.coverage-finder.name",
   "class": "section-coverage-finder",
   "max_blocks": 9,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Find your shape" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "What will feel most like you?" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Two quick questions, one honest suggestion.</p>" },
-    { "type": "text", "id": "q1", "label": "Question 1", "default": "How much coverage do you like?" },
-    { "type": "text", "id": "q1_a", "label": "Answer: minimal", "default": "Minimal" },
-    { "type": "text", "id": "q1_b", "label": "Answer: moderate", "default": "Moderate" },
-    { "type": "text", "id": "q1_c", "label": "Answer: full", "default": "Full" },
-    { "type": "text", "id": "q2", "label": "Question 2", "default": "How much support do you need?" },
-    { "type": "text", "id": "q2_a", "label": "Answer: light", "default": "Light" },
-    { "type": "text", "id": "q2_b", "label": "Answer: medium", "default": "Medium" },
-    { "type": "text", "id": "q2_c", "label": "Answer: high", "default": "High" },
-    { "type": "text", "id": "result_tag", "label": "Result tag", "default": "Your match" },
-    { "type": "color_scheme", "id": "panel_scheme", "label": "Panel color scheme", "default": "scheme-3" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Section color scheme", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.coverage-finder.settings.kicker.label",
+      "default": "Find your shape"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.coverage-finder.settings.heading.label",
+      "default": "What will feel most like you?"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.coverage-finder.settings.text.label",
+      "default": "<p>Two quick questions, one honest suggestion.</p>"
+    },
+    {
+      "type": "text",
+      "id": "q1",
+      "label": "t:sections.coverage-finder.settings.q1.label",
+      "default": "How much coverage do you like?"
+    },
+    {
+      "type": "text",
+      "id": "q1_a",
+      "label": "t:sections.coverage-finder.settings.q1_a.label",
+      "default": "Minimal"
+    },
+    {
+      "type": "text",
+      "id": "q1_b",
+      "label": "t:sections.coverage-finder.settings.q1_b.label",
+      "default": "Moderate"
+    },
+    {
+      "type": "text",
+      "id": "q1_c",
+      "label": "t:sections.coverage-finder.settings.q1_c.label",
+      "default": "Full"
+    },
+    {
+      "type": "text",
+      "id": "q2",
+      "label": "t:sections.coverage-finder.settings.q2.label",
+      "default": "How much support do you need?"
+    },
+    {
+      "type": "text",
+      "id": "q2_a",
+      "label": "t:sections.coverage-finder.settings.q2_a.label",
+      "default": "Light"
+    },
+    {
+      "type": "text",
+      "id": "q2_b",
+      "label": "t:sections.coverage-finder.settings.q2_b.label",
+      "default": "Medium"
+    },
+    {
+      "type": "text",
+      "id": "q2_c",
+      "label": "t:sections.coverage-finder.settings.q2_c.label",
+      "default": "High"
+    },
+    {
+      "type": "text",
+      "id": "result_tag",
+      "label": "t:sections.coverage-finder.settings.result_tag.label",
+      "default": "Your match"
+    },
+    {
+      "type": "color_scheme",
+      "id": "panel_scheme",
+      "label": "t:sections.coverage-finder.settings.panel_scheme.label",
+      "default": "scheme-3"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.coverage-finder.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "result", "name": "Result",
+      "type": "result",
+      "name": "t:sections.coverage-finder.blocks.result.name",
       "settings": [
         {
-          "type": "select", "id": "coverage", "label": "Suits coverage",
-          "options": [{ "value": "any", "label": "Any" }, { "value": "minimal", "label": "Minimal" }, { "value": "moderate", "label": "Moderate" }, { "value": "full", "label": "Full" }],
+          "type": "select",
+          "id": "coverage",
+          "label": "t:sections.coverage-finder.blocks.result.settings.coverage.label",
+          "options": [
+            {
+              "value": "any",
+              "label": "t:sections.coverage-finder.blocks.result.settings.coverage.options__1.label"
+            },
+            {
+              "value": "minimal",
+              "label": "t:sections.coverage-finder.blocks.result.settings.coverage.options__2.label"
+            },
+            {
+              "value": "moderate",
+              "label": "t:sections.coverage-finder.blocks.result.settings.coverage.options__3.label"
+            },
+            {
+              "value": "full",
+              "label": "t:sections.coverage-finder.blocks.result.settings.coverage.options__4.label"
+            }
+          ],
           "default": "any"
         },
         {
-          "type": "select", "id": "support", "label": "Suits support",
-          "options": [{ "value": "any", "label": "Any" }, { "value": "light", "label": "Light" }, { "value": "medium", "label": "Medium" }, { "value": "high", "label": "High" }],
+          "type": "select",
+          "id": "support",
+          "label": "t:sections.coverage-finder.blocks.result.settings.support.label",
+          "options": [
+            {
+              "value": "any",
+              "label": "t:sections.coverage-finder.blocks.result.settings.support.options__1.label"
+            },
+            {
+              "value": "light",
+              "label": "t:sections.coverage-finder.blocks.result.settings.support.options__2.label"
+            },
+            {
+              "value": "medium",
+              "label": "t:sections.coverage-finder.blocks.result.settings.support.options__3.label"
+            },
+            {
+              "value": "high",
+              "label": "t:sections.coverage-finder.blocks.result.settings.support.options__4.label"
+            }
+          ],
           "default": "any"
         },
-        { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the collection image." },
-        { "type": "text", "id": "heading", "label": "Heading", "default": "The triangle set" },
-        { "type": "richtext", "id": "text", "label": "Text" },
-        { "type": "collection", "id": "collection", "label": "Collection" },
-        { "type": "text", "id": "link_label", "label": "Link label", "default": "Shop the shape" },
-        { "type": "url", "id": "link", "label": "Custom link" }
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.coverage-finder.blocks.result.settings.image.label",
+          "info": "t:sections.coverage-finder.blocks.result.settings.image.info"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "t:sections.coverage-finder.blocks.result.settings.heading.label",
+          "default": "The triangle set"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "t:sections.coverage-finder.blocks.result.settings.text.label"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.coverage-finder.blocks.result.settings.collection.label"
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "t:sections.coverage-finder.blocks.result.settings.link_label.label",
+          "default": "Shop the shape"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.coverage-finder.blocks.result.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Coverage finder",
+      "name": "t:sections.coverage-finder.presets.presets__1.name",
       "blocks": [
-        { "type": "result", "settings": { "coverage": "minimal", "support": "any", "heading": "Triangle tops & cheeky briefs", "text": "<p>Adjustable ties and a barely-there cut for maximum sun.</p>", "link_label": "Shop triangle sets" } },
-        { "type": "result", "settings": { "coverage": "moderate", "support": "high", "heading": "Underwire & balconette tops", "text": "<p>Lift and hold for long swims, with a classic brief.</p>", "link_label": "Shop supportive tops" } },
-        { "type": "result", "settings": { "coverage": "moderate", "support": "any", "heading": "Bralettes & high-cut bottoms", "text": "<p>Soft structure with a sculpting line through the hip.</p>", "link_label": "Shop the edit" } },
-        { "type": "result", "settings": { "coverage": "full", "support": "any", "heading": "One-pieces & high-waist sets", "text": "<p>Smoothing fabrics and full-coverage cuts that stay put.</p>", "link_label": "Shop one-pieces" } }
+        {
+          "type": "result",
+          "settings": {
+            "coverage": "minimal",
+            "support": "any",
+            "heading": "Triangle tops & cheeky briefs",
+            "text": "<p>Adjustable ties and a barely-there cut for maximum sun.</p>",
+            "link_label": "Shop triangle sets"
+          }
+        },
+        {
+          "type": "result",
+          "settings": {
+            "coverage": "moderate",
+            "support": "high",
+            "heading": "Underwire & balconette tops",
+            "text": "<p>Lift and hold for long swims, with a classic brief.</p>",
+            "link_label": "Shop supportive tops"
+          }
+        },
+        {
+          "type": "result",
+          "settings": {
+            "coverage": "moderate",
+            "support": "any",
+            "heading": "Bralettes & high-cut bottoms",
+            "text": "<p>Soft structure with a sculpting line through the hip.</p>",
+            "link_label": "Shop the edit"
+          }
+        },
+        {
+          "type": "result",
+          "settings": {
+            "coverage": "full",
+            "support": "any",
+            "heading": "One-pieces & high-waist sets",
+            "text": "<p>Smoothing fabrics and full-coverage cuts that stay put.</p>",
+            "link_label": "Shop one-pieces"
+          }
+        }
       ]
     }
   ]

@@ -68,55 +68,55 @@
 
 {% schema %}
 {
-  "name": "Complete the look",
+  "name": "t:sections.complete-the-look.name",
   "class": "section-complete-the-look",
   "settings": [
     {
       "type": "text",
       "id": "kicker",
-      "label": "Eyebrow",
+      "label": "t:sections.complete-the-look.settings.kicker.label",
       "default": "Curated companions"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.complete-the-look.settings.heading.label",
       "default": "Complete the look"
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Text"
+      "label": "t:sections.complete-the-look.settings.text.label"
     },
     {
       "type": "text",
       "id": "link_label",
-      "label": "Link label",
+      "label": "t:sections.complete-the-look.settings.link_label.label",
       "default": "Shop the look"
     },
     {
       "type": "url",
       "id": "link",
-      "label": "Link"
+      "label": "t:sections.complete-the-look.settings.link.label"
     },
     {
       "type": "product_list",
       "id": "products",
-      "label": "Products",
+      "label": "t:sections.complete-the-look.settings.products.label",
       "limit": 8,
-      "info": "Used when the product has no custom.complete_the_look metafield (a list of products)."
+      "info": "t:sections.complete-the-look.settings.products.info"
     },
     {
       "type": "checkbox",
       "id": "fallback",
-      "label": "Show store products until products are picked",
+      "label": "t:sections.complete-the-look.settings.fallback.label",
       "default": true,
-      "info": "The custom.complete_the_look metafield or the list above always take priority."
+      "info": "t:sections.complete-the-look.settings.fallback.info"
     },
     {
       "type": "range",
       "id": "limit",
-      "label": "Maximum products",
+      "label": "t:sections.complete-the-look.settings.limit.label",
       "min": 2,
       "max": 8,
       "step": 1,
@@ -125,7 +125,7 @@
     {
       "type": "range",
       "id": "columns",
-      "label": "Products per row (desktop)",
+      "label": "t:sections.complete-the-look.settings.columns.label",
       "min": 2,
       "max": 5,
       "step": 1,
@@ -134,66 +134,70 @@
     {
       "type": "select",
       "id": "image_ratio",
-      "label": "Image ratio",
+      "label": "t:sections.complete-the-look.settings.image_ratio.label",
       "options": [
         {
+          "value": "adapt",
+          "label": "t:sections.complete-the-look.settings.image_ratio.options__1.label"
+        },
+        {
           "value": "portrait34",
-          "label": "Portrait 3:4"
+          "label": "t:sections.complete-the-look.settings.image_ratio.options__2.label"
         },
         {
           "value": "portrait",
-          "label": "Portrait 4:5"
+          "label": "t:sections.complete-the-look.settings.image_ratio.options__3.label"
         },
         {
           "value": "classic",
-          "label": "Classic (4:4.75)"
+          "label": "t:sections.complete-the-look.settings.image_ratio.options__4.label"
         },
         {
           "value": "square",
-          "label": "Square"
+          "label": "t:sections.complete-the-look.settings.image_ratio.options__5.label"
         }
       ],
-      "default": "portrait34"
+      "default": "adapt"
     },
     {
       "type": "header",
-      "content": "Bundle"
+      "content": "t:sections.complete-the-look.settings.header__11.content"
     },
     {
       "type": "checkbox",
       "id": "show_bundle",
-      "label": "Let shoppers add several pieces at once",
+      "label": "t:sections.complete-the-look.settings.show_bundle.label",
       "default": true,
-      "info": "Adds a checkbox to each available product and an 'Add selected to cart' button. Products with options add their first available option."
+      "info": "t:sections.complete-the-look.settings.show_bundle.info"
     },
     {
       "type": "checkbox",
       "id": "include_current",
-      "label": "Include the product being viewed",
+      "label": "t:sections.complete-the-look.settings.include_current.label",
       "default": false
     },
     {
       "type": "checkbox",
       "id": "show_quick_add",
-      "label": "Also show quick add on each card",
+      "label": "t:sections.complete-the-look.settings.show_quick_add.label",
       "default": false
     },
     {
       "type": "text",
       "id": "button_label",
-      "label": "Button label",
+      "label": "t:sections.complete-the-look.settings.button_label.label",
       "default": "Add selected to cart"
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Color scheme",
+      "label": "t:sections.complete-the-look.settings.color_scheme.label",
       "default": "scheme-2"
     }
   ],
   "presets": [
     {
-      "name": "Complete the look"
+      "name": "t:sections.complete-the-look.presets.presets__1.name"
     }
   ]
 }

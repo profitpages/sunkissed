@@ -55,26 +55,26 @@
 
 {% schema %}
 {
-  "name": "Collection tabs",
+  "name": "t:sections.collection-tabs.name",
   "class": "section-collection-tabs",
   "max_blocks": 6,
   "settings": [
     {
       "type": "text",
       "id": "kicker",
-      "label": "Kicker",
+      "label": "t:sections.collection-tabs.settings.kicker.label",
       "default": "Shop the edit"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.collection-tabs.settings.heading.label",
       "default": "Find your category."
     },
     {
       "type": "range",
       "id": "limit",
-      "label": "Products per tab",
+      "label": "t:sections.collection-tabs.settings.limit.label",
       "min": 2,
       "max": 12,
       "step": 1,
@@ -83,7 +83,7 @@
     {
       "type": "range",
       "id": "columns",
-      "label": "Products per row (desktop)",
+      "label": "t:sections.collection-tabs.settings.columns.label",
       "min": 2,
       "max": 5,
       "step": 1,
@@ -92,19 +92,19 @@
     {
       "type": "select",
       "id": "card_style",
-      "label": "Card style",
+      "label": "t:sections.collection-tabs.settings.card_style.label",
       "options": [
         {
           "value": "boxed",
-          "label": "Boxed (paper panel)"
+          "label": "t:sections.collection-tabs.settings.card_style.options__1.label"
         },
         {
           "value": "bordered",
-          "label": "Bordered (hairline outline)"
+          "label": "t:sections.collection-tabs.settings.card_style.options__2.label"
         },
         {
           "value": "plain",
-          "label": "Plain (frameless)"
+          "label": "t:sections.collection-tabs.settings.card_style.options__3.label"
         }
       ],
       "default": "boxed"
@@ -112,38 +112,38 @@
     {
       "type": "text",
       "id": "link_label",
-      "label": "Link prefix",
+      "label": "t:sections.collection-tabs.settings.link_label.label",
       "default": "Shop all"
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Color scheme",
+      "label": "t:sections.collection-tabs.settings.color_scheme.label",
       "default": "scheme-1"
     }
   ],
   "blocks": [
     {
       "type": "collection",
-      "name": "Tab",
+      "name": "t:sections.collection-tabs.blocks.collection.name",
       "settings": [
         {
           "type": "collection",
           "id": "collection",
-          "label": "Collection"
+          "label": "t:sections.collection-tabs.blocks.collection.settings.collection.label"
         },
         {
           "type": "text",
           "id": "label",
-          "label": "Tab label",
-          "info": "Defaults to the collection title."
+          "label": "t:sections.collection-tabs.blocks.collection.settings.label.label",
+          "info": "t:sections.collection-tabs.blocks.collection.settings.label.info"
         }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Collection tabs",
+      "name": "t:sections.collection-tabs.presets.presets__1.name",
       "blocks": [
         {
           "type": "collection",

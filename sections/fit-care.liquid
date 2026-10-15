@@ -76,15 +76,41 @@
 
 {% schema %}
 {
-  "name": "Fit & care",
+  "name": "t:sections.fit-care.name",
   "class": "section-fit-care",
-  "enabled_on": { "templates": ["product"] },
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  },
   "settings": [
-    { "type": "paragraph", "content": "Reads the product metafields custom.fit (runs_small / true_to_size / runs_large), custom.model_info and custom.care_symbols (list). Hidden on products without them." },
-    { "type": "text", "id": "fit_label", "label": "Fit title", "default": "Fit" },
-    { "type": "text", "id": "care_label", "label": "Care title", "default": "Care" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "paragraph",
+      "content": "t:sections.fit-care.settings.paragraph__1.content"
+    },
+    {
+      "type": "text",
+      "id": "fit_label",
+      "label": "t:sections.fit-care.settings.fit_label.label",
+      "default": "Fit"
+    },
+    {
+      "type": "text",
+      "id": "care_label",
+      "label": "t:sections.fit-care.settings.care_label.label",
+      "default": "Care"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.fit-care.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
-  "presets": [{ "name": "Fit & care" }]
+  "presets": [
+    {
+      "name": "t:sections.fit-care.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

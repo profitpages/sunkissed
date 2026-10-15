@@ -61,24 +61,106 @@
 
 {% schema %}
 {
-  "name": "Collection banner",
+  "name": "t:sections.collection-banner.name",
   "class": "section-collection-banner",
   "settings": [
-    { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the collection image." },
-    { "type": "range", "id": "height", "label": "Height", "min": 340, "max": 720, "step": 10, "unit": "px", "default": 500 },
-    { "type": "range", "id": "overlay", "label": "Shade strength", "min": 0, "max": 100, "step": 5, "unit": "%", "default": 75 },
-    { "type": "checkbox", "id": "show_breadcrumb", "label": "Show breadcrumb", "default": true },
-    { "type": "checkbox", "id": "use_description", "label": "Use the collection description", "default": true },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "High summer / 2026" },
-    { "type": "text", "id": "heading", "label": "Heading (outside collection pages)", "default": "The Swim Edit" },
-    { "type": "richtext", "id": "text", "label": "Text (when the collection has no description)", "default": "<p>Sun-washed silhouettes, sculpting fabrics, and separates designed to follow every horizon.</p>" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop the edit" },
-    { "type": "url", "id": "button_link", "label": "Button link", "info": "Defaults to jumping down to the products." },
-    { "type": "checkbox", "id": "show_cutout", "label": "Show tilted cutout photo", "default": true },
-    { "type": "image_picker", "id": "cutout_image", "label": "Cutout image", "info": "Defaults to the second product in the collection." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Panel color scheme", "default": "scheme-6" },
-    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-8" }
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.collection-banner.settings.image.label",
+      "info": "t:sections.collection-banner.settings.image.info"
+    },
+    {
+      "type": "range",
+      "id": "height",
+      "label": "t:sections.collection-banner.settings.height.label",
+      "min": 340,
+      "max": 720,
+      "step": 10,
+      "unit": "px",
+      "default": 500
+    },
+    {
+      "type": "range",
+      "id": "overlay",
+      "label": "t:sections.collection-banner.settings.overlay.label",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 75
+    },
+    {
+      "type": "checkbox",
+      "id": "show_breadcrumb",
+      "label": "t:sections.collection-banner.settings.show_breadcrumb.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "use_description",
+      "label": "t:sections.collection-banner.settings.use_description.label",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.collection-banner.settings.kicker.label",
+      "default": "High summer / 2026"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.collection-banner.settings.heading.label",
+      "default": "The Swim Edit"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.collection-banner.settings.text.label",
+      "default": "<p>Sun-washed silhouettes, sculpting fabrics, and separates designed to follow every horizon.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.collection-banner.settings.button_label.label",
+      "default": "Shop the edit"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.collection-banner.settings.button_link.label",
+      "info": "t:sections.collection-banner.settings.button_link.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_cutout",
+      "label": "t:sections.collection-banner.settings.show_cutout.label",
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "cutout_image",
+      "label": "t:sections.collection-banner.settings.cutout_image.label",
+      "info": "t:sections.collection-banner.settings.cutout_image.info"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.collection-banner.settings.color_scheme.label",
+      "default": "scheme-6"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "t:sections.collection-banner.settings.section_scheme.label",
+      "default": "scheme-8"
+    }
   ],
-  "presets": [{ "name": "Collection banner" }]
+  "presets": [
+    {
+      "name": "t:sections.collection-banner.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

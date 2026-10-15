@@ -33,21 +33,78 @@
 
 {% schema %}
 {
-  "name": "Promo panel",
+  "name": "t:sections.promo-panel.name",
   "class": "section-promo-panel",
   "settings": [
-    { "type": "product", "id": "product", "label": "Product (optional)", "info": "Supplies the image and link when they are left blank." },
-    { "type": "image_picker", "id": "image", "label": "Image" },
-    { "type": "checkbox", "id": "tilt", "label": "Tilt the photo out of the panel", "default": true },
-    { "type": "checkbox", "id": "show_orb", "label": "Show sun orb", "default": true },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "A matching moment" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Meet the set that does the most" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Pair a sculpted top with a clean high-cut bottom for an easy silhouette in our coast-to-cocktail palette.</p>" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop the coordinated set" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Panel color scheme", "default": "scheme-5" },
-    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-2" }
+    {
+      "type": "product",
+      "id": "product",
+      "label": "t:sections.promo-panel.settings.product.label",
+      "info": "t:sections.promo-panel.settings.product.info"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.promo-panel.settings.image.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "tilt",
+      "label": "t:sections.promo-panel.settings.tilt.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_orb",
+      "label": "t:sections.promo-panel.settings.show_orb.label",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.promo-panel.settings.kicker.label",
+      "default": "A matching moment"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.promo-panel.settings.heading.label",
+      "default": "Meet the set that does the most"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.promo-panel.settings.text.label",
+      "default": "<p>Pair a sculpted top with a clean high-cut bottom for an easy silhouette in our coast-to-cocktail palette.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.promo-panel.settings.button_label.label",
+      "default": "Shop the coordinated set"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.promo-panel.settings.button_link.label"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.promo-panel.settings.color_scheme.label",
+      "default": "scheme-5"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "t:sections.promo-panel.settings.section_scheme.label",
+      "default": "scheme-2"
+    }
   ],
-  "presets": [{ "name": "Promo panel" }]
+  "presets": [
+    {
+      "name": "t:sections.promo-panel.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

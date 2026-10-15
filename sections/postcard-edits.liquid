@@ -51,37 +51,117 @@
 
 {% schema %}
 {
-  "name": "Postcard edits",
+  "name": "t:sections.postcard-edits.name",
   "class": "section-postcard-edits",
   "max_blocks": 6,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Wish you were here" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Where are you heading?" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Edits packed for the place, not just the season.</p>" },
-    { "type": "text", "id": "link_label", "label": "Card link label", "default": "Shop the edit" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.postcard-edits.settings.kicker.label",
+      "default": "Wish you were here"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.postcard-edits.settings.heading.label",
+      "default": "Where are you heading?"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.postcard-edits.settings.text.label",
+      "default": "<p>Edits packed for the place, not just the season.</p>"
+    },
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "t:sections.postcard-edits.settings.link_label.label",
+      "default": "Shop the edit"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.postcard-edits.settings.color_scheme.label",
+      "default": "scheme-2"
+    }
   ],
   "blocks": [
     {
-      "type": "postcard", "name": "Postcard",
+      "type": "postcard",
+      "name": "t:sections.postcard-edits.blocks.postcard.name",
       "settings": [
-        { "type": "text", "id": "place", "label": "Place", "default": "Amalfi" },
-        { "type": "text", "id": "note", "label": "Note", "default": "Lemon trees, steep steps, long lunches." },
-        { "type": "text", "id": "postmark", "label": "Postmark line", "default": "Coast edit · No. 01" },
-        { "type": "collection", "id": "collection", "label": "Collection" },
-        { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the collection image." },
-        { "type": "image_picker", "id": "stamp_image", "label": "Stamp image", "info": "Defaults to the card image." },
-        { "type": "url", "id": "link", "label": "Custom link" }
+        {
+          "type": "text",
+          "id": "place",
+          "label": "t:sections.postcard-edits.blocks.postcard.settings.place.label",
+          "default": "Amalfi"
+        },
+        {
+          "type": "text",
+          "id": "note",
+          "label": "t:sections.postcard-edits.blocks.postcard.settings.note.label",
+          "default": "Lemon trees, steep steps, long lunches."
+        },
+        {
+          "type": "text",
+          "id": "postmark",
+          "label": "t:sections.postcard-edits.blocks.postcard.settings.postmark.label",
+          "default": "Coast edit · No. 01"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.postcard-edits.blocks.postcard.settings.collection.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.postcard-edits.blocks.postcard.settings.image.label",
+          "info": "t:sections.postcard-edits.blocks.postcard.settings.image.info"
+        },
+        {
+          "type": "image_picker",
+          "id": "stamp_image",
+          "label": "t:sections.postcard-edits.blocks.postcard.settings.stamp_image.label",
+          "info": "t:sections.postcard-edits.blocks.postcard.settings.stamp_image.info"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.postcard-edits.blocks.postcard.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Postcard edits",
+      "name": "t:sections.postcard-edits.presets.presets__1.name",
       "blocks": [
-        { "type": "postcard", "settings": { "place": "Amalfi", "note": "Lemon trees, steep steps, long lunches.", "postmark": "Coast edit · No. 01" } },
-        { "type": "postcard", "settings": { "place": "Tulum", "note": "Cenote swims and linen at sundown.", "postmark": "Coast edit · No. 02" } },
-        { "type": "postcard", "settings": { "place": "Byron Bay", "note": "Early surf, bare feet, salt hair.", "postmark": "Coast edit · No. 03" } }
+        {
+          "type": "postcard",
+          "settings": {
+            "place": "Amalfi",
+            "note": "Lemon trees, steep steps, long lunches.",
+            "postmark": "Coast edit · No. 01"
+          }
+        },
+        {
+          "type": "postcard",
+          "settings": {
+            "place": "Tulum",
+            "note": "Cenote swims and linen at sundown.",
+            "postmark": "Coast edit · No. 02"
+          }
+        },
+        {
+          "type": "postcard",
+          "settings": {
+            "place": "Byron Bay",
+            "note": "Early surf, bare feet, salt hair.",
+            "postmark": "Coast edit · No. 03"
+          }
+        }
       ]
     }
   ]

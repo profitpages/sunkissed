@@ -2,7 +2,8 @@
   Variant picker (Canva product page): colour options as round swatches with the chosen colour named on the right of
   the "COLOUR" label; other options (size…) as equal square boxes under "SELECT SIZE" with the size-guide link on the right.
   Swatch colours come from Shopify's swatch data when set, otherwise from Theme settings › Colour swatches
-  ("Name: #hex" lines), otherwise from the colour name itself when it is a CSS colour (black, navy, ivory…).
+  ("Name: #hex" lines), otherwise from the variant's own photo, otherwise from the colour name itself as a CSS colour (black, navy, ivory…;
+  an unknown name falls back to a neutral grey in the stylesheet).
   Usage: {% render 'variant-picker', product: product, form_id: 'x', uid: section.id, label_prefix: 'Select',
             guide_id: 'SizeGuide-x', guide_option: 'Size', guide_label: 'Size guide', has_guide: html %}
 {%- endcomment -%}
@@ -48,6 +49,7 @@
             {%- liquid
               assign input_id = uid | append: '-' | append: option.position | append: '-' | append: forloop.index
               assign sw = ''
+              assign sw_img = nil
               if is_colour
                 if value.swatch.color
                   assign sw = value.swatch.color
@@ -61,6 +63,9 @@
                       break
                     endif
                   endfor
+                  if sw == '' and value.variant.featured_media
+                    assign sw_img = value.variant.featured_media.preview_image
+                  endif
                   if sw == ''
                     assign sw = vdown | remove: ' ' | remove: '-'
                   endif
@@ -72,6 +77,8 @@
               {%- if is_colour -%}
                 {%- if value.swatch.image -%}
                   <span class="swatch swatch--image" style="background: url({{ value.swatch.image | image_url: width: 80 }}) center / cover;" aria-hidden="true"></span>
+                {%- elsif sw_img -%}
+                  <span class="swatch swatch--image swatch--photo" style="background: url({{ sw_img | image_url: width: 120 }}) center / cover;" aria-hidden="true"></span>
                 {%- else -%}
                   <span class="swatch swatch--colour" style="--swatch: {{ sw }};" aria-hidden="true"></span>
                 {%- endif -%}

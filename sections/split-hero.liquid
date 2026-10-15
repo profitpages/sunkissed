@@ -37,26 +37,96 @@
 
 {% schema %}
 {
-  "name": "Split hero",
+  "name": "t:sections.split-hero.name",
   "class": "section-split-hero",
   "settings": [
-    { "type": "image_picker", "id": "image", "label": "Image" },
-    { "type": "image_picker", "id": "mobile_image", "label": "Mobile image (optional)" },
     {
-      "type": "select", "id": "image_side", "label": "Image position",
-      "options": [{ "value": "right", "label": "Right" }, { "value": "left", "label": "Left" }],
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.split-hero.settings.image.label"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "t:sections.split-hero.settings.mobile_image.label"
+    },
+    {
+      "type": "select",
+      "id": "image_side",
+      "label": "t:sections.split-hero.settings.image_side.label",
+      "options": [
+        {
+          "value": "right",
+          "label": "t:sections.split-hero.settings.image_side.options__1.label"
+        },
+        {
+          "value": "left",
+          "label": "t:sections.split-hero.settings.image_side.options__2.label"
+        }
+      ],
       "default": "right"
     },
-    { "type": "range", "id": "min_height", "label": "Height (desktop)", "min": 420, "max": 860, "step": 20, "unit": "px", "default": 640 },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Autumn / Winter 2026" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "The New Season Edit" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Considered contemporary fashion, designed for the pieces you reach for again and again.</p>" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop women" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
-    { "type": "text", "id": "button2_label", "label": "Second button label", "default": "Shop men" },
-    { "type": "url", "id": "button2_link", "label": "Second button link" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Copy panel", "default": "scheme-2" }
+    {
+      "type": "range",
+      "id": "min_height",
+      "label": "t:sections.split-hero.settings.min_height.label",
+      "min": 420,
+      "max": 860,
+      "step": 20,
+      "unit": "px",
+      "default": 640
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.split-hero.settings.kicker.label",
+      "default": "Autumn / Winter 2026"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.split-hero.settings.heading.label",
+      "default": "The New Season Edit"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.split-hero.settings.text.label",
+      "default": "<p>Considered contemporary fashion, designed for the pieces you reach for again and again.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.split-hero.settings.button_label.label",
+      "default": "Shop women"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.split-hero.settings.button_link.label"
+    },
+    {
+      "type": "text",
+      "id": "button2_label",
+      "label": "t:sections.split-hero.settings.button2_label.label",
+      "default": "Shop men"
+    },
+    {
+      "type": "url",
+      "id": "button2_link",
+      "label": "t:sections.split-hero.settings.button2_link.label"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.split-hero.settings.color_scheme.label",
+      "default": "scheme-2"
+    }
   ],
-  "presets": [{ "name": "Split hero" }]
+  "presets": [
+    {
+      "name": "t:sections.split-hero.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

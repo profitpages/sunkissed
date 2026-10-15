@@ -28,27 +28,27 @@
 
 {% schema %}
 {
-  "name": "Bespoke process",
+  "name": "t:sections.bespoke-process.name",
   "class": "section-bespoke",
   "max_blocks": 6,
   "settings": [
     {
       "type": "image_picker",
       "id": "image",
-      "label": "Image"
+      "label": "t:sections.bespoke-process.settings.image.label"
     },
     {
       "type": "select",
       "id": "image_side",
-      "label": "Image position",
+      "label": "t:sections.bespoke-process.settings.image_side.label",
       "options": [
         {
           "value": "left",
-          "label": "Left"
+          "label": "t:sections.bespoke-process.settings.image_side.options__1.label"
         },
         {
           "value": "right",
-          "label": "Right"
+          "label": "t:sections.bespoke-process.settings.image_side.options__2.label"
         }
       ],
       "default": "left"
@@ -56,54 +56,54 @@
     {
       "type": "text",
       "id": "kicker",
-      "label": "Eyebrow",
+      "label": "t:sections.bespoke-process.settings.kicker.label",
       "default": "Made in small runs"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.bespoke-process.settings.heading.label",
       "default": "Made in our atelier"
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Text",
+      "label": "t:sections.bespoke-process.settings.text.label",
       "default": "<p>From first sketch to final press, every piece passes through the same small team of pattern cutters and makers.</p>"
     },
     {
       "type": "text",
       "id": "button_label",
-      "label": "Button label",
+      "label": "t:sections.bespoke-process.settings.button_label.label",
       "default": "Book a design consultation"
     },
     {
       "type": "url",
       "id": "button_link",
-      "label": "Button link"
+      "label": "t:sections.bespoke-process.settings.button_link.label"
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Color scheme",
+      "label": "t:sections.bespoke-process.settings.color_scheme.label",
       "default": "scheme-1"
     }
   ],
   "blocks": [
     {
       "type": "step",
-      "name": "Step",
+      "name": "t:sections.bespoke-process.blocks.step.name",
       "settings": [
         {
           "type": "text",
           "id": "title",
-          "label": "Title",
+          "label": "t:sections.bespoke-process.blocks.step.settings.title.label",
           "default": "Consultation"
         },
         {
           "type": "textarea",
           "id": "text",
-          "label": "Text",
+          "label": "t:sections.bespoke-process.blocks.step.settings.text.label",
           "default": "Every collection starts as a sketch and a fabric swatch in our studio."
         }
       ]
@@ -111,7 +111,7 @@
   ],
   "presets": [
     {
-      "name": "Bespoke process",
+      "name": "t:sections.bespoke-process.presets.presets__1.name",
       "blocks": [
         {
           "type": "step"

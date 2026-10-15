@@ -29,18 +29,60 @@
 
 {% schema %}
 {
-  "name": "Brand story",
+  "name": "t:sections.brand-story.name",
   "class": "section-brand-story",
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Our point of view" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Made for your real life, beautifully." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>We create contemporary pieces that sit naturally in a well-lived wardrobe. Thoughtful cuts, tactile fabrics, and an instinct for the unexpected make every collection feel personal.</p>" },
-    { "type": "image_picker", "id": "image", "label": "Round portrait" },
-    { "type": "text", "id": "signature", "label": "Signature", "default": "Sunkissed" },
-    { "type": "text", "id": "link_label", "label": "Link label", "default": "Our story" },
-    { "type": "url", "id": "link", "label": "Link" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.brand-story.settings.kicker.label",
+      "default": "Our point of view"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.brand-story.settings.heading.label",
+      "default": "Made for your real life, beautifully."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.brand-story.settings.text.label",
+      "default": "<p>We create contemporary pieces that sit naturally in a well-lived wardrobe. Thoughtful cuts, tactile fabrics, and an instinct for the unexpected make every collection feel personal.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.brand-story.settings.image.label"
+    },
+    {
+      "type": "text",
+      "id": "signature",
+      "label": "t:sections.brand-story.settings.signature.label",
+      "default": "Sunkissed"
+    },
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "t:sections.brand-story.settings.link_label.label",
+      "default": "Our story"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "t:sections.brand-story.settings.link.label"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.brand-story.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
-  "presets": [{ "name": "Brand story" }]
+  "presets": [
+    {
+      "name": "t:sections.brand-story.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

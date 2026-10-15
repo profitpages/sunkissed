@@ -29,92 +29,92 @@
 
 {% schema %}
 {
-  "name": "Material guide",
+  "name": "t:sections.material-guide.name",
   "class": "section-metal-guide",
   "max_blocks": 4,
   "settings": [
     {
       "type": "text",
       "id": "kicker",
-      "label": "Eyebrow",
+      "label": "t:sections.material-guide.settings.kicker.label",
       "default": "Know your materials"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.material-guide.settings.heading.label",
       "default": "Find your fabric"
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Text",
+      "label": "t:sections.material-guide.settings.text.label",
       "default": "<p>Every fabric is chosen for comfort and everyday durability. Here is how they compare.</p>"
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Color scheme",
+      "label": "t:sections.material-guide.settings.color_scheme.label",
       "default": "scheme-2"
     }
   ],
   "blocks": [
     {
       "type": "metal",
-      "name": "Material",
+      "name": "t:sections.material-guide.blocks.metal.name",
       "settings": [
         {
           "type": "color",
           "id": "color",
-          "label": "Swatch color",
+          "label": "t:sections.material-guide.blocks.metal.settings.color.label",
           "default": "#e8e1d4"
         },
         {
           "type": "image_picker",
           "id": "image",
-          "label": "Swatch image",
-          "info": "Optional close-up of the fabric or finish; replaces the color."
+          "label": "t:sections.material-guide.blocks.metal.settings.image.label",
+          "info": "t:sections.material-guide.blocks.metal.settings.image.info"
         },
         {
           "type": "text",
           "id": "title",
-          "label": "Title",
+          "label": "t:sections.material-guide.blocks.metal.settings.title.label",
           "default": "Satin"
         },
         {
           "type": "text",
           "id": "text",
-          "label": "Text",
+          "label": "t:sections.material-guide.blocks.metal.settings.text.label",
           "default": "Soft, looped and textural — the signature Sunkissed fabric."
         },
         {
           "type": "textarea",
           "id": "facts",
-          "label": "Key facts (one per line)",
+          "label": "t:sections.material-guide.blocks.metal.settings.facts.label",
           "default": "Recycled polyester satin\nFluid, lustrous drape\nBest for evenings"
         },
         {
           "type": "text",
           "id": "link_label",
-          "label": "Link label",
+          "label": "t:sections.material-guide.blocks.metal.settings.link_label.label",
           "default": "Shop satin"
         },
         {
           "type": "collection",
           "id": "collection",
-          "label": "Collection"
+          "label": "t:sections.material-guide.blocks.metal.settings.collection.label"
         },
         {
           "type": "url",
           "id": "link",
-          "label": "Custom link"
+          "label": "t:sections.material-guide.blocks.metal.settings.link.label"
         }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Material guide",
+      "name": "t:sections.material-guide.presets.presets__1.name",
       "blocks": [
         {
           "type": "metal"

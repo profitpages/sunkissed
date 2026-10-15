@@ -365,3 +365,6 @@ media-gallery { grid-template-columns: 88px minmax(0, 1fr); column-gap: 16px; }
 .pdp__info > .variants + .pdp__fitnote, .pdp__info > * + .pdp__fitnote { margin-top: 12px; }
 .gallery__count { font-size: .72rem; border-radius: 999px; }
 .pdp th, .rte th { font-size: .78rem; }
+
+/* Unknown colour names: a neutral grey under the named colour (an invalid name leaves just the grey) */
+.variants__pill--swatch .swatch--colour { background-color: color-mix(in srgb, var(--text) 12%, var(--bg)); background-image: linear-gradient(var(--swatch), var(--swatch)); }

@@ -50,37 +50,124 @@
 
 {% schema %}
 {
-  "name": "Packing list",
+  "name": "t:sections.packing-list.name",
   "class": "section-packing-list",
   "max_blocks": 8,
   "settings": [
-    { "type": "image_picker", "id": "image", "label": "Image" },
     {
-      "type": "select", "id": "image_side", "label": "Image position",
-      "options": [{ "value": "left", "label": "Left" }, { "value": "right", "label": "Right" }],
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.packing-list.settings.image.label"
+    },
+    {
+      "type": "select",
+      "id": "image_side",
+      "label": "t:sections.packing-list.settings.image_side.label",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.packing-list.settings.image_side.options__1.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.packing-list.settings.image_side.options__2.label"
+        }
+      ],
       "default": "left"
     },
-    { "type": "text", "id": "tag", "label": "Luggage tag text", "default": "Carry-on approved" },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Before you fly" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "The holiday packing list" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Everything for a week by the water. Untick what you already have.</p>" },
-    { "type": "text", "id": "count_one", "label": "Count text (one)", "default": "[count] piece" },
-    { "type": "text", "id": "count_other", "label": "Count text (many)", "default": "[count] pieces" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Add checked to bag" },
-    { "type": "range", "id": "fallback_limit", "label": "Products shown before you add your own", "min": 3, "max": 8, "step": 1, "default": 5 },
-    { "type": "color_scheme", "id": "card_scheme", "label": "Card color scheme", "default": "scheme-1" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Section color scheme", "default": "scheme-2" }
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "t:sections.packing-list.settings.tag.label",
+      "default": "Carry-on approved"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.packing-list.settings.kicker.label",
+      "default": "Before you fly"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.packing-list.settings.heading.label",
+      "default": "The holiday packing list"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.packing-list.settings.text.label",
+      "default": "<p>Everything for a week by the water. Untick what you already have.</p>"
+    },
+    {
+      "type": "text",
+      "id": "count_one",
+      "label": "t:sections.packing-list.settings.count_one.label",
+      "default": "[count] piece"
+    },
+    {
+      "type": "text",
+      "id": "count_other",
+      "label": "t:sections.packing-list.settings.count_other.label",
+      "default": "[count] pieces"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.packing-list.settings.button_label.label",
+      "default": "Add checked to bag"
+    },
+    {
+      "type": "range",
+      "id": "fallback_limit",
+      "label": "t:sections.packing-list.settings.fallback_limit.label",
+      "min": 3,
+      "max": 8,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "type": "color_scheme",
+      "id": "card_scheme",
+      "label": "t:sections.packing-list.settings.card_scheme.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.packing-list.settings.color_scheme.label",
+      "default": "scheme-2"
+    }
   ],
   "blocks": [
     {
-      "type": "item", "name": "Product",
+      "type": "item",
+      "name": "t:sections.packing-list.blocks.item.name",
       "settings": [
-        { "type": "product", "id": "product", "label": "Product" },
-        { "type": "text", "id": "note", "label": "Note", "default": "For the first swim" },
-        { "type": "checkbox", "id": "checked", "label": "Ticked to start", "default": true }
+        {
+          "type": "product",
+          "id": "product",
+          "label": "t:sections.packing-list.blocks.item.settings.product.label"
+        },
+        {
+          "type": "text",
+          "id": "note",
+          "label": "t:sections.packing-list.blocks.item.settings.note.label",
+          "default": "For the first swim"
+        },
+        {
+          "type": "checkbox",
+          "id": "checked",
+          "label": "t:sections.packing-list.blocks.item.settings.checked.label",
+          "default": true
+        }
       ]
     }
   ],
-  "presets": [{ "name": "Packing list" }]
+  "presets": [
+    {
+      "name": "t:sections.packing-list.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

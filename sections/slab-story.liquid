@@ -27,24 +27,86 @@
 
 {% schema %}
 {
-  "name": "Slab story",
+  "name": "t:sections.slab-story.name",
   "class": "section-slab-story",
   "settings": [
-    { "type": "image_picker", "id": "image", "label": "Image" },
     {
-      "type": "select", "id": "image_side", "label": "Image position",
-      "options": [{ "value": "left", "label": "Left" }, { "value": "right", "label": "Right" }],
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.slab-story.settings.image.label"
+    },
+    {
+      "type": "select",
+      "id": "image_side",
+      "label": "t:sections.slab-story.settings.image_side.label",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.slab-story.settings.image_side.options__1.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.slab-story.settings.image_side.options__2.label"
+        }
+      ],
       "default": "left"
     },
-    { "type": "range", "id": "image_height", "label": "Image height", "min": 320, "max": 640, "step": 20, "unit": "px", "default": 480 },
-    { "type": "color", "id": "slab_color", "label": "Slab color", "default": "#e96f58" },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "The Sunkissed mood" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Less fuss. More salt on your skin." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>We make sun-ready layers for slow starts, long swims, and last-light dinners. Every cut is considered for a confident, effortless fit.</p>" },
-    { "type": "text", "id": "link_label", "label": "Link label", "default": "Discover our fit philosophy" },
-    { "type": "url", "id": "link_url", "label": "Link" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "range",
+      "id": "image_height",
+      "label": "t:sections.slab-story.settings.image_height.label",
+      "min": 320,
+      "max": 640,
+      "step": 20,
+      "unit": "px",
+      "default": 480
+    },
+    {
+      "type": "color",
+      "id": "slab_color",
+      "label": "t:sections.slab-story.settings.slab_color.label",
+      "default": "#e96f58"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.slab-story.settings.kicker.label",
+      "default": "The Sunkissed mood"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.slab-story.settings.heading.label",
+      "default": "Less fuss. More salt on your skin."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.slab-story.settings.text.label",
+      "default": "<p>We make sun-ready layers for slow starts, long swims, and last-light dinners. Every cut is considered for a confident, effortless fit.</p>"
+    },
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "t:sections.slab-story.settings.link_label.label",
+      "default": "Discover our fit philosophy"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "t:sections.slab-story.settings.link_url.label"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.slab-story.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
-  "presets": [{ "name": "Slab story" }]
+  "presets": [
+    {
+      "name": "t:sections.slab-story.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

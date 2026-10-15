@@ -44,37 +44,119 @@
 
 {% schema %}
 {
-  "name": "Image accordion",
+  "name": "t:sections.image-accordion.name",
   "class": "section-image-accordion",
   "max_blocks": 6,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Endless summer" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Every shade of escape" },
-    { "type": "richtext", "id": "text", "label": "Text" },
-    { "type": "range", "id": "height", "label": "Panel height", "min": 360, "max": 680, "step": 20, "unit": "px", "default": 520 },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.image-accordion.settings.kicker.label",
+      "default": "Endless summer"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.image-accordion.settings.heading.label",
+      "default": "Every shade of escape"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.image-accordion.settings.text.label"
+    },
+    {
+      "type": "range",
+      "id": "height",
+      "label": "t:sections.image-accordion.settings.height.label",
+      "min": 360,
+      "max": 680,
+      "step": 20,
+      "unit": "px",
+      "default": 520
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.image-accordion.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "panel", "name": "Panel",
+      "type": "panel",
+      "name": "t:sections.image-accordion.blocks.panel.name",
       "settings": [
-        { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the collection image." },
-        { "type": "collection", "id": "collection", "label": "Collection" },
-        { "type": "text", "id": "title", "label": "Title", "default": "Swim", "info": "Defaults to the collection title." },
-        { "type": "text", "id": "text", "label": "Text", "default": "Sculpting cuts for long swims." },
-        { "type": "text", "id": "link_label", "label": "Link label", "default": "Shop now" },
-        { "type": "url", "id": "link", "label": "Custom link" }
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.image-accordion.blocks.panel.settings.image.label",
+          "info": "t:sections.image-accordion.blocks.panel.settings.image.info"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.image-accordion.blocks.panel.settings.collection.label"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:sections.image-accordion.blocks.panel.settings.title.label",
+          "default": "Swim",
+          "info": "t:sections.image-accordion.blocks.panel.settings.title.info"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "t:sections.image-accordion.blocks.panel.settings.text.label",
+          "default": "Sculpting cuts for long swims."
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "t:sections.image-accordion.blocks.panel.settings.link_label.label",
+          "default": "Shop now"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.image-accordion.blocks.panel.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Image accordion",
+      "name": "t:sections.image-accordion.presets.presets__1.name",
       "blocks": [
-        { "type": "panel", "settings": { "title": "Swim", "text": "Sculpting cuts for long swims." } },
-        { "type": "panel", "settings": { "title": "Intimates", "text": "Seamless layers that disappear under linen." } },
-        { "type": "panel", "settings": { "title": "Resort", "text": "Kaftans, shirts and sarongs for last light." } },
-        { "type": "panel", "settings": { "title": "Accessories", "text": "Totes, hats and everything for the sand." } }
+        {
+          "type": "panel",
+          "settings": {
+            "title": "Swim",
+            "text": "Sculpting cuts for long swims."
+          }
+        },
+        {
+          "type": "panel",
+          "settings": {
+            "title": "Intimates",
+            "text": "Seamless layers that disappear under linen."
+          }
+        },
+        {
+          "type": "panel",
+          "settings": {
+            "title": "Resort",
+            "text": "Kaftans, shirts and sarongs for last light."
+          }
+        },
+        {
+          "type": "panel",
+          "settings": {
+            "title": "Accessories",
+            "text": "Totes, hats and everything for the sand."
+          }
+        }
       ]
     }
   ]

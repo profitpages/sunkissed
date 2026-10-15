@@ -28,34 +28,93 @@
 
 {% schema %}
 {
-  "name": "Category bar",
+  "name": "t:sections.category-bar.name",
   "class": "section-category-bar",
   "max_blocks": 12,
   "settings": [
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.category-bar.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "link", "name": "Category",
+      "type": "link",
+      "name": "t:sections.category-bar.blocks.link.name",
       "settings": [
-        { "type": "collection", "id": "collection", "label": "Collection" },
-        { "type": "text", "id": "label", "label": "Label", "info": "Defaults to the collection title." },
-        { "type": "url", "id": "link", "label": "Or a custom link" },
-        { "type": "checkbox", "id": "highlight", "label": "Highlight in rose (e.g. Sale)", "default": false }
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.category-bar.blocks.link.settings.collection.label"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.category-bar.blocks.link.settings.label.label",
+          "info": "t:sections.category-bar.blocks.link.settings.label.info"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.category-bar.blocks.link.settings.link.label"
+        },
+        {
+          "type": "checkbox",
+          "id": "highlight",
+          "label": "t:sections.category-bar.blocks.link.settings.highlight.label",
+          "default": false
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Category bar",
+      "name": "t:sections.category-bar.presets.presets__1.name",
       "blocks": [
-        { "type": "link", "settings": { "label": "All Women" } },
-        { "type": "link", "settings": { "label": "New In" } },
-        { "type": "link", "settings": { "label": "Bikinis" } },
-        { "type": "link", "settings": { "label": "Tops" } },
-        { "type": "link", "settings": { "label": "Shoes" } },
-        { "type": "link", "settings": { "label": "Bags" } },
-        { "type": "link", "settings": { "label": "Sale" } }
+        {
+          "type": "link",
+          "settings": {
+            "label": "All Women"
+          }
+        },
+        {
+          "type": "link",
+          "settings": {
+            "label": "New In"
+          }
+        },
+        {
+          "type": "link",
+          "settings": {
+            "label": "Bikinis"
+          }
+        },
+        {
+          "type": "link",
+          "settings": {
+            "label": "Tops"
+          }
+        },
+        {
+          "type": "link",
+          "settings": {
+            "label": "Shoes"
+          }
+        },
+        {
+          "type": "link",
+          "settings": {
+            "label": "Bags"
+          }
+        },
+        {
+          "type": "link",
+          "settings": {
+            "label": "Sale"
+          }
+        }
       ]
     }
   ]

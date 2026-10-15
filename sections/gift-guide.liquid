@@ -31,87 +31,87 @@
 
 {% schema %}
 {
-  "name": "Gift guide",
+  "name": "t:sections.gift-guide.name",
   "class": "section-gift-guide",
   "max_blocks": 4,
   "settings": [
     {
       "type": "text",
       "id": "kicker",
-      "label": "Eyebrow",
+      "label": "t:sections.gift-guide.settings.kicker.label",
       "default": "Shop by budget"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.gift-guide.settings.heading.label",
       "default": "Something for everyone"
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Text",
+      "label": "t:sections.gift-guide.settings.text.label",
       "default": "<p>From small treasures to statement pieces — find the perfect present.</p>"
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Color scheme",
+      "label": "t:sections.gift-guide.settings.color_scheme.label",
       "default": "scheme-1"
     }
   ],
   "blocks": [
     {
       "type": "tier",
-      "name": "Gift card",
+      "name": "t:sections.gift-guide.blocks.tier.name",
       "settings": [
         {
           "type": "image_picker",
           "id": "image",
-          "label": "Image",
-          "info": "Defaults to the collection image."
+          "label": "t:sections.gift-guide.blocks.tier.settings.image.label",
+          "info": "t:sections.gift-guide.blocks.tier.settings.image.info"
         },
         {
           "type": "text",
           "id": "label",
-          "label": "Label",
+          "label": "t:sections.gift-guide.blocks.tier.settings.label.label",
           "default": "Under $100"
         },
         {
           "type": "text",
           "id": "title",
-          "label": "Title",
+          "label": "t:sections.gift-guide.blocks.tier.settings.title.label",
           "default": "Finishing touches"
         },
         {
           "type": "text",
           "id": "text",
-          "label": "Text",
+          "label": "t:sections.gift-guide.blocks.tier.settings.text.label",
           "default": "Scarves, jewellery and small leather goods."
         },
         {
           "type": "text",
           "id": "link_label",
-          "label": "Link label",
+          "label": "t:sections.gift-guide.blocks.tier.settings.link_label.label",
           "default": "Shop now"
         },
         {
           "type": "collection",
           "id": "collection",
-          "label": "Collection"
+          "label": "t:sections.gift-guide.blocks.tier.settings.collection.label"
         },
         {
           "type": "url",
           "id": "link",
-          "label": "Custom link",
-          "info": "E.g. /collections/all?filter.v.price.lte=100"
+          "label": "t:sections.gift-guide.blocks.tier.settings.link.label",
+          "info": "t:sections.gift-guide.blocks.tier.settings.link.info"
         }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Gift guide",
+      "name": "t:sections.gift-guide.presets.presets__1.name",
       "blocks": [
         {
           "type": "tier"

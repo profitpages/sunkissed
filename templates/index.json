@@ -45,7 +45,7 @@
         "columns": 4,
         "layout": "carousel",
         "card_style": "boxed",
-        "image_ratio": "portrait",
+        "image_ratio": "adapt",
         "card_button": "solid",
         "quick_add_position": "below",
         "show_rating": false,

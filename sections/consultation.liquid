@@ -36,108 +36,108 @@
 
 {% schema %}
 {
-  "name": "Consultation / atelier",
+  "name": "t:sections.consultation.name",
   "class": "section-consultation",
   "max_blocks": 5,
   "settings": [
     {
       "type": "image_picker",
       "id": "image",
-      "label": "Image"
+      "label": "t:sections.consultation.settings.image.label"
     },
     {
       "type": "checkbox",
       "id": "image_right",
-      "label": "Image on the right",
+      "label": "t:sections.consultation.settings.image_right.label",
       "default": false
     },
     {
       "type": "text",
       "id": "caption",
-      "label": "Caption chip",
+      "label": "t:sections.consultation.settings.caption.label",
       "default": "Complimentary, by appointment."
     },
     {
       "type": "text",
       "id": "kicker",
-      "label": "Kicker",
+      "label": "t:sections.consultation.settings.kicker.label",
       "default": "One-to-one"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.consultation.settings.heading.label",
       "default": "Book a free design appointment."
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Text",
+      "label": "t:sections.consultation.settings.text.label",
       "default": "<p>Thirty unhurried minutes with our fit team — in store or by video — to find the swim that feels most like you.</p>"
     },
     {
       "type": "text",
       "id": "button_label",
-      "label": "Primary button",
+      "label": "t:sections.consultation.settings.button_label.label",
       "default": "Book a time"
     },
     {
       "type": "url",
       "id": "button_link",
-      "label": "Primary link",
-      "info": "Your booking app or contact page."
+      "label": "t:sections.consultation.settings.button_link.label",
+      "info": "t:sections.consultation.settings.button_link.info"
     },
     {
       "type": "text",
       "id": "button2_label",
-      "label": "Secondary button",
+      "label": "t:sections.consultation.settings.button2_label.label",
       "default": "Get directions"
     },
     {
       "type": "url",
       "id": "button2_link",
-      "label": "Secondary link"
+      "label": "t:sections.consultation.settings.button2_link.label"
     },
     {
       "type": "color_scheme",
       "id": "color_scheme",
-      "label": "Color scheme",
+      "label": "t:sections.consultation.settings.color_scheme.label",
       "default": "scheme-5"
     }
   ],
   "blocks": [
     {
       "type": "detail",
-      "name": "Detail row",
+      "name": "t:sections.consultation.blocks.detail.name",
       "settings": [
         {
           "type": "select",
           "id": "icon",
-          "label": "Icon",
+          "label": "t:sections.consultation.blocks.detail.settings.icon.label",
           "options": [
             {
               "value": "clock",
-              "label": "Hours"
+              "label": "t:sections.consultation.blocks.detail.settings.icon.options__1.label"
             },
             {
               "value": "user",
-              "label": "Person"
+              "label": "t:sections.consultation.blocks.detail.settings.icon.options__2.label"
             },
             {
               "value": "mail",
-              "label": "Email"
+              "label": "t:sections.consultation.blocks.detail.settings.icon.options__3.label"
             },
             {
               "value": "gift",
-              "label": "Gift"
+              "label": "t:sections.consultation.blocks.detail.settings.icon.options__4.label"
             },
             {
               "value": "sparkle",
-              "label": "Sparkle"
+              "label": "t:sections.consultation.blocks.detail.settings.icon.options__5.label"
             },
             {
               "value": "hand",
-              "label": "Hand"
+              "label": "t:sections.consultation.blocks.detail.settings.icon.options__6.label"
             }
           ],
           "default": "clock"
@@ -145,13 +145,13 @@
         {
           "type": "text",
           "id": "label",
-          "label": "Label",
+          "label": "t:sections.consultation.blocks.detail.settings.label.label",
           "default": "Hours"
         },
         {
           "type": "richtext",
           "id": "value",
-          "label": "Details",
+          "label": "t:sections.consultation.blocks.detail.settings.value.label",
           "default": "<p>Tuesday – Saturday, 10am – 6pm</p>"
         }
       ]
@@ -159,7 +159,7 @@
   ],
   "presets": [
     {
-      "name": "Consultation / atelier",
+      "name": "t:sections.consultation.presets.presets__1.name",
       "blocks": [
         {
           "type": "detail"
